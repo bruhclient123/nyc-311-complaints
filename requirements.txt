@@ -1,0 +1,5 @@
+pandas
+requests
+altair>=5
+vl-convert-python
+jupyter
