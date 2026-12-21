@@ -6,7 +6,7 @@
 
 - **Animation (exported HTML):** [`observable/index.html`](observable/index.html). Download and open it in any browser.
 - **Published Observable notebook:** [https://observablehq.com/@bruhclient123/nyc-311-complaints](https://observablehq.com/@bruhclient123/nyc-311-complaints)
-- **Video presentation:** _add your YouTube (unlisted) link_
+- **Video presentation:** [https://go.screenpal.com/watch/cOlrhXnasIa](https://go.screenpal.com/watch/cOlrhXnasIa)
 - **Report:** [`REPORT.pdf`](REPORT.pdf) · [`REPORT.md`](REPORT.md)
 - **Slide deck:** [What New York Complains About](https://claude.ai/artifact/UvF8w3Knuf5WRmF7Ywc363) (see [Slide deck](#slide-deck) below)
 
