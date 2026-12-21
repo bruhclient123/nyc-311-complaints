@@ -1,8 +1,8 @@
 # What New York Complains About: 311 Calls from 2023 to 2026
 
-**Elhadji Keita** (individual project)
+**Team:** Elhadji Keita (individual project)
 
-**Insight:** Illegal Parking is NYC's #1 311 complaint in 38 of 46 months. Heat / Hot Water is the only complaint that beats it, swinging from last place (#15) every summer to the top three every October. That winter takeover keeps getting longer: heat complaints grew 46% from the 2023–24 to the 2025–26 heating season, and Heat held #1 citywide for four straight months (Nov 2025 – Feb 2026). Queens never changes leaders, while the Bronx and Manhattan swap between heat and street noise with the seasons.
+**Insight:** Illegal Parking is NYC's #1 311 complaint in 38 of 46 months, and only Heat / Hot Water ever beats it, jumping from last place (#15) to the top three every October and holding #1 for four straight months in the 2025–26 winter, when heat complaints were up 46% from two winters earlier.
 
 - **Animation (exported HTML):** [`observable/index.html`](observable/index.html). Download and open it in any browser.
 - **Published Observable notebook:** _add the link after you publish on observablehq.com_
