@@ -31,7 +31,7 @@
 
 ## Slide deck
 
-The [presentation deck](https://claude.ai/artifact/UvF8w3Knuf5WRmF7Ywc363) (10 slides, about 5 minutes) follows the video presentation's structure:
+The [presentation deck](https://claude.ai/artifact/UvF8w3Knuf5WRmF7Ywc363) (12 slides, about 6 minutes) follows the video presentation's structure:
 
 | # | Slide | What it covers |
 | --- | --- | --- |
@@ -39,12 +39,14 @@ The [presentation deck](https://claude.ai/artifact/UvF8w3Knuf5WRmF7Ywc363) (10 s
 | 2 | The question and the data | 8.65M requests, 46 months, 5 boroughs, 4,140 processed rows |
 | 3 | Static attempt 1: bump chart | Citywide rank of every complaint; the audience is asked what they see |
 | 4 | Static attempt 2: heatmap | The #1 complaint in every borough, every month |
-| 5 | Why static isn't enough | Rank, place and time can't all be read from one static chart |
-| 6 | Design decision | Key function (object constancy) and 10 interpolated frames per month with linear easing |
-| 7 | A limitation | One Bronx building's 167,000+ noise reports; 311 counts reports, not problems |
-| 8 | The animation | The full screen recording (`observable/race_animation.mp4`) |
-| 9 | The insight | 38 of 46 months, #15 → #3 every October, +46% winter heat complaints, Queens vs. the Bronx |
-| 10 | Live demo | Scrubber, borough switch, click-to-map, single-building toggle |
+| 5 | Static attempt 3: line chart | Monthly volumes of the four complaints that drive the swaps |
+| 6 | Why static isn't enough | Rank, place and time can't all be read from one static chart |
+| 7 | Design decision | Key function (object constancy) and 10 interpolated frames per month with linear easing |
+| 8 | A limitation | One Bronx building's 167,000+ noise reports; 311 counts reports, not problems |
+| 9 | The animation | The full screen recording (`observable/race_animation.mp4`) |
+| 10 | The insight | 38 of 46 months, #15 → #3 every October, +46% winter heat complaints, Queens vs. the Bronx |
+| 11 | Live demo | The published Observable notebook: scrubber, borough switch, click-to-map, single-building toggle |
+| 12 | Everything is public | Links to the notebook, the repository and the report |
 
 Every slide has speaker notes with a timed script.
 
