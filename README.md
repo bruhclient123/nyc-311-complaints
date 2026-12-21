@@ -7,7 +7,8 @@
 - **Animation (exported HTML):** [`observable/index.html`](observable/index.html). Download and open it in any browser.
 - **Published Observable notebook:** _add the link after you publish on observablehq.com_
 - **Video presentation:** _add your YouTube (unlisted) link_
-- **Report:** [`REPORT.md`](REPORT.md) · [PDF](report/REPORT.pdf)
+- **Report:** [`REPORT.pdf`](REPORT.pdf) · [`REPORT.md`](REPORT.md)
+- **Slide deck:** [What New York Complains About](https://claude.ai/artifact/UvF8w3Knuf5WRmF7Ywc363) (see [Slide deck](#slide-deck) below)
 
 ![The animation in January 2026](report/figures/anim_2026-01_citywide.png)
 
@@ -24,7 +25,27 @@
 | `observable/race.js` | The D3 animation (bar chart race + linked borough map) |
 | `observable/index.html` | The animation exported as one self-contained HTML file |
 | `observable/race_animation.mp4` | A screen recording of the full animation |
-| `REPORT.md`, `report/` | The project report, its PDF and figures |
+| `REPORT.pdf`, `REPORT.md` | The project report (PDF and Markdown) |
+| `report/figures/` | Figures used in the report |
+
+## Slide deck
+
+The [presentation deck](https://claude.ai/artifact/UvF8w3Knuf5WRmF7Ywc363) (10 slides, about 5 minutes) follows the video presentation's structure:
+
+| # | Slide | What it covers |
+| --- | --- | --- |
+| 1 | What New York Complains About | Title |
+| 2 | The question and the data | 8.65M requests, 46 months, 5 boroughs, 4,140 processed rows |
+| 3 | Static attempt 1: bump chart | Citywide rank of every complaint; the audience is asked what they see |
+| 4 | Static attempt 2: heatmap | The #1 complaint in every borough, every month |
+| 5 | Why static isn't enough | Rank, place and time can't all be read from one static chart |
+| 6 | Design decision | Key function (object constancy) and 10 interpolated frames per month with linear easing |
+| 7 | A limitation | One Bronx building's 167,000+ noise reports; 311 counts reports, not problems |
+| 8 | The animation | The full screen recording (`observable/race_animation.mp4`) |
+| 9 | The insight | 38 of 46 months, #15 → #3 every October, +46% winter heat complaints, Queens vs. the Bronx |
+| 10 | Live demo | Scrubber, borough switch, click-to-map, single-building toggle |
+
+Every slide has speaker notes with a timed script.
 
 ## Reproduce
 
