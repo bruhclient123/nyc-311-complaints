@@ -5,7 +5,7 @@
 **Insight:** Illegal Parking is NYC's #1 311 complaint in 38 of 46 months, and only Heat / Hot Water ever beats it, jumping from last place (#15) to the top three every October and holding #1 for four straight months in the 2025–26 winter, when heat complaints were up 46% from two winters earlier.
 
 - **Animation (exported HTML):** [`observable/index.html`](observable/index.html). Download and open it in any browser.
-- **Published Observable notebook:** _add the link after you publish on observablehq.com_
+- **Published Observable notebook:** [https://observablehq.com/@bruhclient123/nyc-311-complaints](https://observablehq.com/@bruhclient123/nyc-311-complaints)
 - **Video presentation:** _add your YouTube (unlisted) link_
 - **Report:** [`REPORT.pdf`](REPORT.pdf) · [`REPORT.md`](REPORT.md)
 - **Slide deck:** [What New York Complains About](https://claude.ai/artifact/UvF8w3Knuf5WRmF7Ywc363) (see [Slide deck](#slide-deck) below)

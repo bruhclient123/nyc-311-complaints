@@ -3,7 +3,7 @@
 - **`index.html`**: the finished animation, exported as one self-contained HTML file (D3, data and map are inlined). Open it in any browser; no server needed.
 - **`notebook/`**: the Observable notebook as a file you can upload or open in Observable: `nyc-311-race.html` (Observable Notebooks 2.0 format) plus its two data files.
 - **`race.js`**: the D3 code for the animation. The same `createRace()` function runs in the HTML export and in the Observable notebook.
-- **Published notebook:** _add the link after you publish on observablehq.com_
+- **Published notebook:** [https://observablehq.com/@bruhclient123/nyc-311-complaints](https://observablehq.com/@bruhclient123/nyc-311-complaints)
 
 ## Opening the notebook file
 
