@@ -1,0 +1,4141 @@
+month,area,complaint,agency,count,count_adj
+2023-01,Bronx,Heat / Hot Water,HPD,11914,11914
+2023-01,Bronx,Illegal Parking,NYPD,6334,6334
+2023-01,Bronx,Residential Noise,NYPD,5921,5912
+2023-01,Bronx,Unsanitary Condition,HPD,2985,2985
+2023-01,Bronx,Blocked Driveway,NYPD,2185,2185
+2023-01,Bronx,Plumbing,HPD,1992,1992
+2023-01,Bronx,Paint / Plaster,HPD,1751,1751
+2023-01,Bronx,Street Noise,NYPD,957,957
+2023-01,Bronx,Abandoned Vehicle,NYPD,882,882
+2023-01,Bronx,Street Condition,DOT,737,737
+2023-01,Bronx,Dirty Condition,DSNY,504,504
+2023-01,Bronx,Water System,DEP,488,488
+2023-01,Bronx,Commercial Noise,NYPD,457,457
+2023-01,Bronx,Vehicle Noise,NYPD,441,441
+2023-01,Bronx,Noise (DEP),DEP,368,368
+2023-01,Brooklyn,Illegal Parking,NYPD,15100,15100
+2023-01,Brooklyn,Heat / Hot Water,HPD,7704,7704
+2023-01,Brooklyn,Residential Noise,NYPD,6013,6013
+2023-01,Brooklyn,Blocked Driveway,NYPD,4902,4902
+2023-01,Brooklyn,Unsanitary Condition,HPD,2507,2507
+2023-01,Brooklyn,Abandoned Vehicle,NYPD,1834,1834
+2023-01,Brooklyn,Street Condition,DOT,1540,1540
+2023-01,Brooklyn,Plumbing,HPD,1507,1507
+2023-01,Brooklyn,Water System,DEP,1471,1471
+2023-01,Brooklyn,Commercial Noise,NYPD,1440,1440
+2023-01,Brooklyn,Noise (DEP),DEP,1229,1229
+2023-01,Brooklyn,Paint / Plaster,HPD,1220,1220
+2023-01,Brooklyn,Dirty Condition,DSNY,1133,1133
+2023-01,Brooklyn,Street Noise,NYPD,1108,1108
+2023-01,Brooklyn,Vehicle Noise,NYPD,710,710
+2023-01,Citywide,Illegal Parking,NYPD,37791,37791
+2023-01,Citywide,Heat / Hot Water,HPD,30210,30210
+2023-01,Citywide,Residential Noise,NYPD,21770,21761
+2023-01,Citywide,Blocked Driveway,NYPD,13304,13304
+2023-01,Citywide,Unsanitary Condition,HPD,8511,8511
+2023-01,Citywide,Street Condition,DOT,6986,6986
+2023-01,Citywide,Abandoned Vehicle,NYPD,5497,5497
+2023-01,Citywide,Plumbing,HPD,5358,5358
+2023-01,Citywide,Street Noise,NYPD,5051,5051
+2023-01,Citywide,Paint / Plaster,HPD,4425,4425
+2023-01,Citywide,Commercial Noise,NYPD,4303,4303
+2023-01,Citywide,Water System,DEP,4175,4175
+2023-01,Citywide,Noise (DEP),DEP,4094,4094
+2023-01,Citywide,Dirty Condition,DSNY,3473,3473
+2023-01,Citywide,Vehicle Noise,NYPD,2861,2861
+2023-01,Manhattan,Heat / Hot Water,HPD,6463,6463
+2023-01,Manhattan,Residential Noise,NYPD,5109,5109
+2023-01,Manhattan,Illegal Parking,NYPD,4332,4332
+2023-01,Manhattan,Street Noise,NYPD,2299,2299
+2023-01,Manhattan,Unsanitary Condition,HPD,1705,1705
+2023-01,Manhattan,Noise (DEP),DEP,1657,1657
+2023-01,Manhattan,Commercial Noise,NYPD,1400,1400
+2023-01,Manhattan,Plumbing,HPD,1094,1094
+2023-01,Manhattan,Street Condition,DOT,1057,1057
+2023-01,Manhattan,Vehicle Noise,NYPD,909,909
+2023-01,Manhattan,Paint / Plaster,HPD,878,878
+2023-01,Manhattan,Dirty Condition,DSNY,659,659
+2023-01,Manhattan,Blocked Driveway,NYPD,385,385
+2023-01,Manhattan,Water System,DEP,340,340
+2023-01,Manhattan,Abandoned Vehicle,NYPD,213,213
+2023-01,Queens,Illegal Parking,NYPD,11022,11022
+2023-01,Queens,Blocked Driveway,NYPD,5490,5490
+2023-01,Queens,Residential Noise,NYPD,4160,4160
+2023-01,Queens,Heat / Hot Water,HPD,3746,3746
+2023-01,Queens,Street Condition,DOT,2542,2542
+2023-01,Queens,Abandoned Vehicle,NYPD,2230,2230
+2023-01,Queens,Water System,DEP,1389,1389
+2023-01,Queens,Unsanitary Condition,HPD,1002,1002
+2023-01,Queens,Commercial Noise,NYPD,811,811
+2023-01,Queens,Dirty Condition,DSNY,787,787
+2023-01,Queens,Noise (DEP),DEP,732,732
+2023-01,Queens,Vehicle Noise,NYPD,728,728
+2023-01,Queens,Street Noise,NYPD,624,624
+2023-01,Queens,Plumbing,HPD,621,621
+2023-01,Queens,Paint / Plaster,HPD,430,430
+2023-01,Staten Island,Street Condition,DOT,1094,1094
+2023-01,Staten Island,Illegal Parking,NYPD,857,857
+2023-01,Staten Island,Residential Noise,NYPD,499,499
+2023-01,Staten Island,Water System,DEP,487,487
+2023-01,Staten Island,Dirty Condition,DSNY,385,385
+2023-01,Staten Island,Heat / Hot Water,HPD,383,383
+2023-01,Staten Island,Unsanitary Condition,HPD,312,312
+2023-01,Staten Island,Abandoned Vehicle,NYPD,307,307
+2023-01,Staten Island,Blocked Driveway,NYPD,299,299
+2023-01,Staten Island,Commercial Noise,NYPD,189,189
+2023-01,Staten Island,Paint / Plaster,HPD,146,146
+2023-01,Staten Island,Plumbing,HPD,144,144
+2023-01,Staten Island,Noise (DEP),DEP,107,107
+2023-01,Staten Island,Vehicle Noise,NYPD,62,62
+2023-01,Staten Island,Street Noise,NYPD,48,48
+2023-02,Bronx,Heat / Hot Water,HPD,12565,12565
+2023-02,Bronx,Residential Noise,NYPD,6178,5256
+2023-02,Bronx,Illegal Parking,NYPD,5697,5697
+2023-02,Bronx,Unsanitary Condition,HPD,2677,2677
+2023-02,Bronx,Blocked Driveway,NYPD,1934,1934
+2023-02,Bronx,Plumbing,HPD,1787,1787
+2023-02,Bronx,Paint / Plaster,HPD,1575,1575
+2023-02,Bronx,Street Noise,NYPD,758,758
+2023-02,Bronx,Street Condition,DOT,716,716
+2023-02,Bronx,Abandoned Vehicle,NYPD,634,634
+2023-02,Bronx,Commercial Noise,NYPD,563,563
+2023-02,Bronx,Vehicle Noise,NYPD,462,462
+2023-02,Bronx,Water System,DEP,426,426
+2023-02,Bronx,Dirty Condition,DSNY,372,372
+2023-02,Bronx,Noise (DEP),DEP,325,325
+2023-02,Brooklyn,Illegal Parking,NYPD,12744,12744
+2023-02,Brooklyn,Heat / Hot Water,HPD,8597,8597
+2023-02,Brooklyn,Residential Noise,NYPD,5772,5772
+2023-02,Brooklyn,Blocked Driveway,NYPD,4506,4506
+2023-02,Brooklyn,Abandoned Vehicle,NYPD,2178,2178
+2023-02,Brooklyn,Unsanitary Condition,HPD,2059,2059
+2023-02,Brooklyn,Street Condition,DOT,1729,1729
+2023-02,Brooklyn,Plumbing,HPD,1628,1628
+2023-02,Brooklyn,Commercial Noise,NYPD,1249,1249
+2023-02,Brooklyn,Water System,DEP,1200,1200
+2023-02,Brooklyn,Noise (DEP),DEP,1194,1194
+2023-02,Brooklyn,Paint / Plaster,HPD,1166,1166
+2023-02,Brooklyn,Street Noise,NYPD,975,975
+2023-02,Brooklyn,Dirty Condition,DSNY,870,870
+2023-02,Brooklyn,Vehicle Noise,NYPD,665,665
+2023-02,Citywide,Illegal Parking,NYPD,33047,33047
+2023-02,Citywide,Heat / Hot Water,HPD,32929,32929
+2023-02,Citywide,Residential Noise,NYPD,20821,19899
+2023-02,Citywide,Blocked Driveway,NYPD,11763,11763
+2023-02,Citywide,Unsanitary Condition,HPD,7561,7561
+2023-02,Citywide,Street Condition,DOT,6465,6465
+2023-02,Citywide,Plumbing,HPD,5286,5286
+2023-02,Citywide,Abandoned Vehicle,NYPD,5262,5262
+2023-02,Citywide,Street Noise,NYPD,4367,4367
+2023-02,Citywide,Paint / Plaster,HPD,4203,4203
+2023-02,Citywide,Commercial Noise,NYPD,3993,3993
+2023-02,Citywide,Noise (DEP),DEP,3865,3865
+2023-02,Citywide,Water System,DEP,3568,3568
+2023-02,Citywide,Dirty Condition,DSNY,2834,2834
+2023-02,Citywide,Vehicle Noise,NYPD,2822,2822
+2023-02,Manhattan,Heat / Hot Water,HPD,7235,7235
+2023-02,Manhattan,Residential Noise,NYPD,4711,4711
+2023-02,Manhattan,Illegal Parking,NYPD,3957,3957
+2023-02,Manhattan,Street Noise,NYPD,2108,2108
+2023-02,Manhattan,Unsanitary Condition,HPD,1561,1561
+2023-02,Manhattan,Noise (DEP),DEP,1483,1483
+2023-02,Manhattan,Commercial Noise,NYPD,1229,1229
+2023-02,Manhattan,Plumbing,HPD,1152,1152
+2023-02,Manhattan,Street Condition,DOT,905,905
+2023-02,Manhattan,Paint / Plaster,HPD,891,891
+2023-02,Manhattan,Vehicle Noise,NYPD,864,864
+2023-02,Manhattan,Dirty Condition,DSNY,600,600
+2023-02,Manhattan,Water System,DEP,376,376
+2023-02,Manhattan,Blocked Driveway,NYPD,295,295
+2023-02,Manhattan,Abandoned Vehicle,NYPD,174,174
+2023-02,Queens,Illegal Parking,NYPD,9833,9833
+2023-02,Queens,Blocked Driveway,NYPD,4774,4774
+2023-02,Queens,Heat / Hot Water,HPD,4119,4119
+2023-02,Queens,Residential Noise,NYPD,3603,3603
+2023-02,Queens,Street Condition,DOT,2227,2227
+2023-02,Queens,Abandoned Vehicle,NYPD,1966,1966
+2023-02,Queens,Water System,DEP,1197,1197
+2023-02,Queens,Unsanitary Condition,HPD,1075,1075
+2023-02,Queens,Vehicle Noise,NYPD,762,762
+2023-02,Queens,Noise (DEP),DEP,750,750
+2023-02,Queens,Commercial Noise,NYPD,731,731
+2023-02,Queens,Dirty Condition,DSNY,663,663
+2023-02,Queens,Plumbing,HPD,599,599
+2023-02,Queens,Street Noise,NYPD,481,481
+2023-02,Queens,Paint / Plaster,HPD,475,475
+2023-02,Staten Island,Street Condition,DOT,877,877
+2023-02,Staten Island,Illegal Parking,NYPD,815,815
+2023-02,Staten Island,Residential Noise,NYPD,557,557
+2023-02,Staten Island,Heat / Hot Water,HPD,413,413
+2023-02,Staten Island,Water System,DEP,368,368
+2023-02,Staten Island,Dirty Condition,DSNY,329,329
+2023-02,Staten Island,Abandoned Vehicle,NYPD,310,310
+2023-02,Staten Island,Blocked Driveway,NYPD,254,254
+2023-02,Staten Island,Commercial Noise,NYPD,221,221
+2023-02,Staten Island,Unsanitary Condition,HPD,189,189
+2023-02,Staten Island,Plumbing,HPD,120,120
+2023-02,Staten Island,Noise (DEP),DEP,112,112
+2023-02,Staten Island,Paint / Plaster,HPD,96,96
+2023-02,Staten Island,Vehicle Noise,NYPD,69,69
+2023-02,Staten Island,Street Noise,NYPD,45,45
+2023-03,Bronx,Heat / Hot Water,HPD,10162,10162
+2023-03,Bronx,Illegal Parking,NYPD,6235,6235
+2023-03,Bronx,Residential Noise,NYPD,5896,5656
+2023-03,Bronx,Unsanitary Condition,HPD,2845,2845
+2023-03,Bronx,Blocked Driveway,NYPD,2304,2304
+2023-03,Bronx,Paint / Plaster,HPD,1754,1754
+2023-03,Bronx,Plumbing,HPD,1662,1662
+2023-03,Bronx,Street Noise,NYPD,1162,1162
+2023-03,Bronx,Street Condition,DOT,718,718
+2023-03,Bronx,Abandoned Vehicle,NYPD,698,698
+2023-03,Bronx,Vehicle Noise,NYPD,690,690
+2023-03,Bronx,Commercial Noise,NYPD,549,549
+2023-03,Bronx,Dirty Condition,DSNY,472,472
+2023-03,Bronx,Noise (DEP),DEP,403,403
+2023-03,Bronx,Water System,DEP,370,370
+2023-03,Brooklyn,Illegal Parking,NYPD,14800,14800
+2023-03,Brooklyn,Heat / Hot Water,HPD,6875,6875
+2023-03,Brooklyn,Residential Noise,NYPD,6561,6561
+2023-03,Brooklyn,Blocked Driveway,NYPD,5323,5323
+2023-03,Brooklyn,Unsanitary Condition,HPD,2418,2418
+2023-03,Brooklyn,Street Condition,DOT,1807,1807
+2023-03,Brooklyn,Plumbing,HPD,1590,1590
+2023-03,Brooklyn,Commercial Noise,NYPD,1566,1566
+2023-03,Brooklyn,Abandoned Vehicle,NYPD,1553,1553
+2023-03,Brooklyn,Street Noise,NYPD,1410,1410
+2023-03,Brooklyn,Noise (DEP),DEP,1301,1301
+2023-03,Brooklyn,Paint / Plaster,HPD,1294,1294
+2023-03,Brooklyn,Water System,DEP,1072,1072
+2023-03,Brooklyn,Dirty Condition,DSNY,1037,1037
+2023-03,Brooklyn,Vehicle Noise,NYPD,1001,1001
+2023-03,Citywide,Illegal Parking,NYPD,39427,39427
+2023-03,Citywide,Heat / Hot Water,HPD,26574,26574
+2023-03,Citywide,Residential Noise,NYPD,22519,22279
+2023-03,Citywide,Blocked Driveway,NYPD,13986,13986
+2023-03,Citywide,Unsanitary Condition,HPD,8398,8398
+2023-03,Citywide,Street Condition,DOT,6894,6894
+2023-03,Citywide,Street Noise,NYPD,5669,5669
+2023-03,Citywide,Plumbing,HPD,5173,5173
+2023-03,Citywide,Abandoned Vehicle,NYPD,4995,4995
+2023-03,Citywide,Paint / Plaster,HPD,4694,4694
+2023-03,Citywide,Noise (DEP),DEP,4520,4520
+2023-03,Citywide,Commercial Noise,NYPD,4504,4504
+2023-03,Citywide,Vehicle Noise,NYPD,3932,3932
+2023-03,Citywide,Water System,DEP,3502,3502
+2023-03,Citywide,Dirty Condition,DSNY,3414,3414
+2023-03,Manhattan,Heat / Hot Water,HPD,5636,5636
+2023-03,Manhattan,Residential Noise,NYPD,5231,5231
+2023-03,Manhattan,Illegal Parking,NYPD,5130,5130
+2023-03,Manhattan,Street Noise,NYPD,2308,2308
+2023-03,Manhattan,Noise (DEP),DEP,1789,1789
+2023-03,Manhattan,Unsanitary Condition,HPD,1735,1735
+2023-03,Manhattan,Commercial Noise,NYPD,1464,1464
+2023-03,Manhattan,Street Condition,DOT,1304,1304
+2023-03,Manhattan,Plumbing,HPD,1238,1238
+2023-03,Manhattan,Vehicle Noise,NYPD,1200,1200
+2023-03,Manhattan,Paint / Plaster,HPD,1022,1022
+2023-03,Manhattan,Dirty Condition,DSNY,727,727
+2023-03,Manhattan,Blocked Driveway,NYPD,399,399
+2023-03,Manhattan,Water System,DEP,393,393
+2023-03,Manhattan,Abandoned Vehicle,NYPD,265,265
+2023-03,Queens,Illegal Parking,NYPD,12072,12072
+2023-03,Queens,Blocked Driveway,NYPD,5646,5646
+2023-03,Queens,Residential Noise,NYPD,4283,4283
+2023-03,Queens,Heat / Hot Water,HPD,3526,3526
+2023-03,Queens,Street Condition,DOT,2128,2128
+2023-03,Queens,Abandoned Vehicle,NYPD,2116,2116
+2023-03,Queens,Water System,DEP,1222,1222
+2023-03,Queens,Unsanitary Condition,HPD,1151,1151
+2023-03,Queens,Vehicle Noise,NYPD,973,973
+2023-03,Queens,Noise (DEP),DEP,891,891
+2023-03,Queens,Dirty Condition,DSNY,849,849
+2023-03,Queens,Commercial Noise,NYPD,823,823
+2023-03,Queens,Street Noise,NYPD,726,726
+2023-03,Queens,Plumbing,HPD,544,544
+2023-03,Queens,Paint / Plaster,HPD,504,504
+2023-03,Staten Island,Illegal Parking,NYPD,1184,1184
+2023-03,Staten Island,Street Condition,DOT,925,925
+2023-03,Staten Island,Residential Noise,NYPD,546,546
+2023-03,Staten Island,Water System,DEP,444,444
+2023-03,Staten Island,Heat / Hot Water,HPD,375,375
+2023-03,Staten Island,Abandoned Vehicle,NYPD,361,361
+2023-03,Staten Island,Dirty Condition,DSNY,328,328
+2023-03,Staten Island,Blocked Driveway,NYPD,314,314
+2023-03,Staten Island,Unsanitary Condition,HPD,249,249
+2023-03,Staten Island,Plumbing,HPD,139,139
+2023-03,Staten Island,Noise (DEP),DEP,136,136
+2023-03,Staten Island,Paint / Plaster,HPD,120,120
+2023-03,Staten Island,Commercial Noise,NYPD,102,102
+2023-03,Staten Island,Vehicle Noise,NYPD,68,68
+2023-03,Staten Island,Street Noise,NYPD,63,63
+2023-04,Bronx,Residential Noise,NYPD,6651,6356
+2023-04,Bronx,Illegal Parking,NYPD,5876,5876
+2023-04,Bronx,Heat / Hot Water,HPD,4879,4879
+2023-04,Bronx,Street Noise,NYPD,3008,3008
+2023-04,Bronx,Unsanitary Condition,HPD,2497,2497
+2023-04,Bronx,Blocked Driveway,NYPD,2081,2081
+2023-04,Bronx,Paint / Plaster,HPD,1504,1504
+2023-04,Bronx,Plumbing,HPD,1451,1451
+2023-04,Bronx,Vehicle Noise,NYPD,1324,1324
+2023-04,Bronx,Abandoned Vehicle,NYPD,725,725
+2023-04,Bronx,Commercial Noise,NYPD,721,721
+2023-04,Bronx,Dirty Condition,DSNY,539,539
+2023-04,Bronx,Noise (DEP),DEP,477,477
+2023-04,Bronx,Water System,DEP,430,430
+2023-04,Bronx,Street Condition,DOT,390,390
+2023-04,Brooklyn,Illegal Parking,NYPD,13675,13675
+2023-04,Brooklyn,Residential Noise,NYPD,7234,7234
+2023-04,Brooklyn,Blocked Driveway,NYPD,4779,4779
+2023-04,Brooklyn,Heat / Hot Water,HPD,3702,3702
+2023-04,Brooklyn,Street Noise,NYPD,2641,2641
+2023-04,Brooklyn,Unsanitary Condition,HPD,2238,2238
+2023-04,Brooklyn,Commercial Noise,NYPD,1988,1988
+2023-04,Brooklyn,Abandoned Vehicle,NYPD,1749,1749
+2023-04,Brooklyn,Noise (DEP),DEP,1384,1384
+2023-04,Brooklyn,Plumbing,HPD,1332,1332
+2023-04,Brooklyn,Vehicle Noise,NYPD,1302,1302
+2023-04,Brooklyn,Street Condition,DOT,1287,1287
+2023-04,Brooklyn,Paint / Plaster,HPD,1242,1242
+2023-04,Brooklyn,Dirty Condition,DSNY,1091,1091
+2023-04,Brooklyn,Water System,DEP,1019,1019
+2023-04,Citywide,Illegal Parking,NYPD,37356,37356
+2023-04,Citywide,Residential Noise,NYPD,25220,24925
+2023-04,Citywide,Heat / Hot Water,HPD,14556,14556
+2023-04,Citywide,Blocked Driveway,NYPD,12680,12680
+2023-04,Citywide,Street Noise,NYPD,11371,11371
+2023-04,Citywide,Unsanitary Condition,HPD,7468,7468
+2023-04,Citywide,Commercial Noise,NYPD,6154,6154
+2023-04,Citywide,Vehicle Noise,NYPD,5203,5203
+2023-04,Citywide,Abandoned Vehicle,NYPD,4969,4969
+2023-04,Citywide,Street Condition,DOT,4739,4739
+2023-04,Citywide,Noise (DEP),DEP,4678,4678
+2023-04,Citywide,Plumbing,HPD,4444,4444
+2023-04,Citywide,Paint / Plaster,HPD,4196,4196
+2023-04,Citywide,Water System,DEP,3481,3481
+2023-04,Citywide,Dirty Condition,DSNY,3477,3477
+2023-04,Manhattan,Illegal Parking,NYPD,5378,5378
+2023-04,Manhattan,Residential Noise,NYPD,5243,5243
+2023-04,Manhattan,Street Noise,NYPD,3994,3994
+2023-04,Manhattan,Heat / Hot Water,HPD,3827,3827
+2023-04,Manhattan,Commercial Noise,NYPD,2285,2285
+2023-04,Manhattan,Noise (DEP),DEP,1765,1765
+2023-04,Manhattan,Unsanitary Condition,HPD,1481,1481
+2023-04,Manhattan,Vehicle Noise,NYPD,1260,1260
+2023-04,Manhattan,Street Condition,DOT,1018,1018
+2023-04,Manhattan,Plumbing,HPD,970,970
+2023-04,Manhattan,Paint / Plaster,HPD,880,880
+2023-04,Manhattan,Dirty Condition,DSNY,792,792
+2023-04,Manhattan,Water System,DEP,427,427
+2023-04,Manhattan,Blocked Driveway,NYPD,371,371
+2023-04,Manhattan,Abandoned Vehicle,NYPD,227,227
+2023-04,Queens,Illegal Parking,NYPD,11249,11249
+2023-04,Queens,Residential Noise,NYPD,5422,5422
+2023-04,Queens,Blocked Driveway,NYPD,5127,5127
+2023-04,Queens,Heat / Hot Water,HPD,2006,2006
+2023-04,Queens,Abandoned Vehicle,NYPD,1952,1952
+2023-04,Queens,Street Noise,NYPD,1597,1597
+2023-04,Queens,Street Condition,DOT,1482,1482
+2023-04,Queens,Vehicle Noise,NYPD,1222,1222
+2023-04,Queens,Water System,DEP,1110,1110
+2023-04,Queens,Unsanitary Condition,HPD,1058,1058
+2023-04,Queens,Commercial Noise,NYPD,1045,1045
+2023-04,Queens,Noise (DEP),DEP,874,874
+2023-04,Queens,Dirty Condition,DSNY,760,760
+2023-04,Queens,Plumbing,HPD,584,584
+2023-04,Queens,Paint / Plaster,HPD,479,479
+2023-04,Staten Island,Illegal Parking,NYPD,1139,1139
+2023-04,Staten Island,Residential Noise,NYPD,666,666
+2023-04,Staten Island,Street Condition,DOT,552,552
+2023-04,Staten Island,Water System,DEP,495,495
+2023-04,Staten Island,Abandoned Vehicle,NYPD,312,312
+2023-04,Staten Island,Blocked Driveway,NYPD,312,312
+2023-04,Staten Island,Dirty Condition,DSNY,294,294
+2023-04,Staten Island,Unsanitary Condition,HPD,194,194
+2023-04,Staten Island,Noise (DEP),DEP,178,178
+2023-04,Staten Island,Heat / Hot Water,HPD,142,142
+2023-04,Staten Island,Street Noise,NYPD,128,128
+2023-04,Staten Island,Commercial Noise,NYPD,115,115
+2023-04,Staten Island,Plumbing,HPD,107,107
+2023-04,Staten Island,Vehicle Noise,NYPD,92,92
+2023-04,Staten Island,Paint / Plaster,HPD,91,91
+2023-05,Bronx,Residential Noise,NYPD,7691,7133
+2023-05,Bronx,Illegal Parking,NYPD,6514,6514
+2023-05,Bronx,Street Noise,NYPD,5498,5498
+2023-05,Bronx,Unsanitary Condition,HPD,2817,2817
+2023-05,Bronx,Heat / Hot Water,HPD,2315,2315
+2023-05,Bronx,Blocked Driveway,NYPD,2246,2246
+2023-05,Bronx,Vehicle Noise,NYPD,1852,1852
+2023-05,Bronx,Paint / Plaster,HPD,1622,1622
+2023-05,Bronx,Plumbing,HPD,1401,1401
+2023-05,Bronx,Commercial Noise,NYPD,981,981
+2023-05,Bronx,Abandoned Vehicle,NYPD,824,824
+2023-05,Bronx,Water System,DEP,643,643
+2023-05,Bronx,Dirty Condition,DSNY,615,615
+2023-05,Bronx,Street Condition,DOT,560,560
+2023-05,Bronx,Noise (DEP),DEP,510,510
+2023-05,Brooklyn,Illegal Parking,NYPD,16494,16494
+2023-05,Brooklyn,Residential Noise,NYPD,8520,8520
+2023-05,Brooklyn,Blocked Driveway,NYPD,5084,5084
+2023-05,Brooklyn,Street Noise,NYPD,4207,4207
+2023-05,Brooklyn,Unsanitary Condition,HPD,2507,2507
+2023-05,Brooklyn,Commercial Noise,NYPD,2241,2241
+2023-05,Brooklyn,Heat / Hot Water,HPD,1905,1905
+2023-05,Brooklyn,Noise (DEP),DEP,1656,1656
+2023-05,Brooklyn,Abandoned Vehicle,NYPD,1590,1590
+2023-05,Brooklyn,Vehicle Noise,NYPD,1457,1457
+2023-05,Brooklyn,Street Condition,DOT,1414,1414
+2023-05,Brooklyn,Dirty Condition,DSNY,1342,1342
+2023-05,Brooklyn,Plumbing,HPD,1338,1338
+2023-05,Brooklyn,Paint / Plaster,HPD,1322,1322
+2023-05,Brooklyn,Water System,DEP,1304,1304
+2023-05,Citywide,Illegal Parking,NYPD,43291,43291
+2023-05,Citywide,Residential Noise,NYPD,29931,29373
+2023-05,Citywide,Street Noise,NYPD,17966,17966
+2023-05,Citywide,Blocked Driveway,NYPD,13806,13806
+2023-05,Citywide,Unsanitary Condition,HPD,8553,8553
+2023-05,Citywide,Heat / Hot Water,HPD,7103,7103
+2023-05,Citywide,Commercial Noise,NYPD,6705,6705
+2023-05,Citywide,Vehicle Noise,NYPD,6446,6446
+2023-05,Citywide,Street Condition,DOT,5652,5652
+2023-05,Citywide,Abandoned Vehicle,NYPD,5467,5467
+2023-05,Citywide,Noise (DEP),DEP,5019,5019
+2023-05,Citywide,Paint / Plaster,HPD,4634,4634
+2023-05,Citywide,Water System,DEP,4447,4447
+2023-05,Citywide,Plumbing,HPD,4410,4410
+2023-05,Citywide,Dirty Condition,DSNY,4060,4060
+2023-05,Manhattan,Illegal Parking,NYPD,6514,6514
+2023-05,Manhattan,Street Noise,NYPD,5576,5576
+2023-05,Manhattan,Residential Noise,NYPD,5051,5051
+2023-05,Manhattan,Commercial Noise,NYPD,2095,2095
+2023-05,Manhattan,Unsanitary Condition,HPD,1804,1804
+2023-05,Manhattan,Heat / Hot Water,HPD,1792,1792
+2023-05,Manhattan,Vehicle Noise,NYPD,1681,1681
+2023-05,Manhattan,Noise (DEP),DEP,1635,1635
+2023-05,Manhattan,Street Condition,DOT,1085,1085
+2023-05,Manhattan,Paint / Plaster,HPD,1026,1026
+2023-05,Manhattan,Plumbing,HPD,914,914
+2023-05,Manhattan,Dirty Condition,DSNY,838,838
+2023-05,Manhattan,Water System,DEP,508,508
+2023-05,Manhattan,Blocked Driveway,NYPD,427,427
+2023-05,Manhattan,Abandoned Vehicle,NYPD,265,265
+2023-05,Queens,Illegal Parking,NYPD,12557,12557
+2023-05,Queens,Residential Noise,NYPD,7681,7681
+2023-05,Queens,Blocked Driveway,NYPD,5695,5695
+2023-05,Queens,Street Noise,NYPD,2538,2538
+2023-05,Queens,Abandoned Vehicle,NYPD,2344,2344
+2023-05,Queens,Street Condition,DOT,1990,1990
+2023-05,Queens,Water System,DEP,1628,1628
+2023-05,Queens,Vehicle Noise,NYPD,1368,1368
+2023-05,Queens,Commercial Noise,NYPD,1265,1265
+2023-05,Queens,Unsanitary Condition,HPD,1215,1215
+2023-05,Queens,Noise (DEP),DEP,1030,1030
+2023-05,Queens,Heat / Hot Water,HPD,981,981
+2023-05,Queens,Dirty Condition,DSNY,900,900
+2023-05,Queens,Plumbing,HPD,650,650
+2023-05,Queens,Paint / Plaster,HPD,558,558
+2023-05,Staten Island,Illegal Parking,NYPD,1156,1156
+2023-05,Staten Island,Residential Noise,NYPD,954,954
+2023-05,Staten Island,Street Condition,DOT,593,593
+2023-05,Staten Island,Abandoned Vehicle,NYPD,432,432
+2023-05,Staten Island,Water System,DEP,364,364
+2023-05,Staten Island,Dirty Condition,DSNY,361,361
+2023-05,Staten Island,Blocked Driveway,NYPD,332,332
+2023-05,Staten Island,Unsanitary Condition,HPD,210,210
+2023-05,Staten Island,Noise (DEP),DEP,188,188
+2023-05,Staten Island,Street Noise,NYPD,129,129
+2023-05,Staten Island,Commercial Noise,NYPD,117,117
+2023-05,Staten Island,Heat / Hot Water,HPD,110,110
+2023-05,Staten Island,Paint / Plaster,HPD,106,106
+2023-05,Staten Island,Plumbing,HPD,105,105
+2023-05,Staten Island,Vehicle Noise,NYPD,79,79
+2023-06,Bronx,Residential Noise,NYPD,6630,6342
+2023-06,Bronx,Illegal Parking,NYPD,6420,6420
+2023-06,Bronx,Street Noise,NYPD,4872,4872
+2023-06,Bronx,Unsanitary Condition,HPD,3003,3003
+2023-06,Bronx,Blocked Driveway,NYPD,2204,2204
+2023-06,Bronx,Paint / Plaster,HPD,1514,1514
+2023-06,Bronx,Plumbing,HPD,1493,1493
+2023-06,Bronx,Vehicle Noise,NYPD,1372,1372
+2023-06,Bronx,Heat / Hot Water,HPD,1149,1149
+2023-06,Bronx,Street Condition,DOT,936,936
+2023-06,Bronx,Commercial Noise,NYPD,878,878
+2023-06,Bronx,Abandoned Vehicle,NYPD,730,730
+2023-06,Bronx,Water System,DEP,710,710
+2023-06,Bronx,Dirty Condition,DSNY,697,697
+2023-06,Bronx,Noise (DEP),DEP,441,441
+2023-06,Brooklyn,Illegal Parking,NYPD,15277,15277
+2023-06,Brooklyn,Residential Noise,NYPD,8187,8187
+2023-06,Brooklyn,Blocked Driveway,NYPD,4913,4913
+2023-06,Brooklyn,Street Noise,NYPD,4362,4362
+2023-06,Brooklyn,Unsanitary Condition,HPD,2661,2661
+2023-06,Brooklyn,Commercial Noise,NYPD,2303,2303
+2023-06,Brooklyn,Abandoned Vehicle,NYPD,1646,1646
+2023-06,Brooklyn,Dirty Condition,DSNY,1493,1493
+2023-06,Brooklyn,Street Condition,DOT,1434,1434
+2023-06,Brooklyn,Noise (DEP),DEP,1392,1392
+2023-06,Brooklyn,Vehicle Noise,NYPD,1391,1391
+2023-06,Brooklyn,Plumbing,HPD,1337,1337
+2023-06,Brooklyn,Paint / Plaster,HPD,1238,1238
+2023-06,Brooklyn,Water System,DEP,986,986
+2023-06,Brooklyn,Heat / Hot Water,HPD,766,766
+2023-06,Citywide,Illegal Parking,NYPD,41617,41617
+2023-06,Citywide,Residential Noise,NYPD,28333,28045
+2023-06,Citywide,Street Noise,NYPD,17089,17089
+2023-06,Citywide,Blocked Driveway,NYPD,13487,13487
+2023-06,Citywide,Unsanitary Condition,HPD,8868,8868
+2023-06,Citywide,Commercial Noise,NYPD,6563,6563
+2023-06,Citywide,Street Condition,DOT,5881,5881
+2023-06,Citywide,Vehicle Noise,NYPD,5377,5377
+2023-06,Citywide,Abandoned Vehicle,NYPD,5308,5308
+2023-06,Citywide,Dirty Condition,DSNY,4597,4597
+2023-06,Citywide,Noise (DEP),DEP,4553,4553
+2023-06,Citywide,Plumbing,HPD,4501,4501
+2023-06,Citywide,Water System,DEP,4312,4312
+2023-06,Citywide,Paint / Plaster,HPD,4227,4227
+2023-06,Citywide,Heat / Hot Water,HPD,3236,3236
+2023-06,Manhattan,Illegal Parking,NYPD,6060,6060
+2023-06,Manhattan,Street Noise,NYPD,5155,5155
+2023-06,Manhattan,Residential Noise,NYPD,4415,4415
+2023-06,Manhattan,Commercial Noise,NYPD,1915,1915
+2023-06,Manhattan,Unsanitary Condition,HPD,1764,1764
+2023-06,Manhattan,Noise (DEP),DEP,1558,1558
+2023-06,Manhattan,Vehicle Noise,NYPD,1335,1335
+2023-06,Manhattan,Plumbing,HPD,980,980
+2023-06,Manhattan,Dirty Condition,DSNY,925,925
+2023-06,Manhattan,Paint / Plaster,HPD,922,922
+2023-06,Manhattan,Street Condition,DOT,884,884
+2023-06,Manhattan,Heat / Hot Water,HPD,790,790
+2023-06,Manhattan,Water System,DEP,475,475
+2023-06,Manhattan,Blocked Driveway,NYPD,365,365
+2023-06,Manhattan,Abandoned Vehicle,NYPD,247,247
+2023-06,Queens,Illegal Parking,NYPD,12753,12753
+2023-06,Queens,Residential Noise,NYPD,8074,8074
+2023-06,Queens,Blocked Driveway,NYPD,5678,5678
+2023-06,Queens,Street Noise,NYPD,2491,2491
+2023-06,Queens,Abandoned Vehicle,NYPD,2341,2341
+2023-06,Queens,Street Condition,DOT,2218,2218
+2023-06,Queens,Commercial Noise,NYPD,1353,1353
+2023-06,Queens,Unsanitary Condition,HPD,1200,1200
+2023-06,Queens,Vehicle Noise,NYPD,1197,1197
+2023-06,Queens,Dirty Condition,DSNY,1136,1136
+2023-06,Queens,Noise (DEP),DEP,1016,1016
+2023-06,Queens,Water System,DEP,938,938
+2023-06,Queens,Plumbing,HPD,570,570
+2023-06,Queens,Heat / Hot Water,HPD,492,492
+2023-06,Queens,Paint / Plaster,HPD,473,473
+2023-06,Staten Island,Water System,DEP,1203,1203
+2023-06,Staten Island,Illegal Parking,NYPD,1107,1107
+2023-06,Staten Island,Residential Noise,NYPD,1027,1027
+2023-06,Staten Island,Street Condition,DOT,400,400
+2023-06,Staten Island,Dirty Condition,DSNY,344,344
+2023-06,Staten Island,Abandoned Vehicle,NYPD,343,343
+2023-06,Staten Island,Blocked Driveway,NYPD,327,327
+2023-06,Staten Island,Unsanitary Condition,HPD,240,240
+2023-06,Staten Island,Street Noise,NYPD,206,206
+2023-06,Staten Island,Noise (DEP),DEP,146,146
+2023-06,Staten Island,Plumbing,HPD,121,121
+2023-06,Staten Island,Commercial Noise,NYPD,114,114
+2023-06,Staten Island,Vehicle Noise,NYPD,82,82
+2023-06,Staten Island,Paint / Plaster,HPD,80,80
+2023-06,Staten Island,Heat / Hot Water,HPD,39,39
+2023-07,Bronx,Street Noise,NYPD,7149,7149
+2023-07,Bronx,Illegal Parking,NYPD,6963,6963
+2023-07,Bronx,Residential Noise,NYPD,6011,6010
+2023-07,Bronx,Water System,DEP,4083,4083
+2023-07,Bronx,Unsanitary Condition,HPD,3570,3570
+2023-07,Bronx,Blocked Driveway,NYPD,2228,2228
+2023-07,Bronx,Plumbing,HPD,1890,1890
+2023-07,Bronx,Paint / Plaster,HPD,1841,1841
+2023-07,Bronx,Vehicle Noise,NYPD,1796,1796
+2023-07,Bronx,Heat / Hot Water,HPD,1131,1131
+2023-07,Bronx,Dirty Condition,DSNY,844,844
+2023-07,Bronx,Abandoned Vehicle,NYPD,702,702
+2023-07,Bronx,Commercial Noise,NYPD,678,678
+2023-07,Bronx,Street Condition,DOT,449,449
+2023-07,Bronx,Noise (DEP),DEP,345,345
+2023-07,Brooklyn,Illegal Parking,NYPD,13457,13457
+2023-07,Brooklyn,Residential Noise,NYPD,7114,7114
+2023-07,Brooklyn,Blocked Driveway,NYPD,4781,4781
+2023-07,Brooklyn,Street Noise,NYPD,4665,4665
+2023-07,Brooklyn,Unsanitary Condition,HPD,3534,3534
+2023-07,Brooklyn,Water System,DEP,2051,2051
+2023-07,Brooklyn,Dirty Condition,DSNY,1956,1956
+2023-07,Brooklyn,Abandoned Vehicle,NYPD,1895,1895
+2023-07,Brooklyn,Commercial Noise,NYPD,1693,1693
+2023-07,Brooklyn,Street Condition,DOT,1525,1525
+2023-07,Brooklyn,Plumbing,HPD,1452,1452
+2023-07,Brooklyn,Paint / Plaster,HPD,1446,1446
+2023-07,Brooklyn,Vehicle Noise,NYPD,1123,1123
+2023-07,Brooklyn,Noise (DEP),DEP,1037,1037
+2023-07,Brooklyn,Heat / Hot Water,HPD,807,807
+2023-07,Citywide,Illegal Parking,NYPD,38932,38932
+2023-07,Citywide,Residential Noise,NYPD,24968,24967
+2023-07,Citywide,Street Noise,NYPD,20645,20645
+2023-07,Citywide,Blocked Driveway,NYPD,13200,13200
+2023-07,Citywide,Unsanitary Condition,HPD,11198,11198
+2023-07,Citywide,Water System,DEP,10600,10600
+2023-07,Citywide,Abandoned Vehicle,NYPD,5610,5610
+2023-07,Citywide,Dirty Condition,DSNY,5504,5504
+2023-07,Citywide,Plumbing,HPD,5135,5135
+2023-07,Citywide,Paint / Plaster,HPD,5060,5060
+2023-07,Citywide,Vehicle Noise,NYPD,4984,4984
+2023-07,Citywide,Street Condition,DOT,4884,4884
+2023-07,Citywide,Commercial Noise,NYPD,4739,4739
+2023-07,Citywide,Heat / Hot Water,HPD,3292,3292
+2023-07,Citywide,Noise (DEP),DEP,3281,3281
+2023-07,Manhattan,Street Noise,NYPD,5744,5744
+2023-07,Manhattan,Illegal Parking,NYPD,5076,5076
+2023-07,Manhattan,Residential Noise,NYPD,3262,3262
+2023-07,Manhattan,Unsanitary Condition,HPD,2306,2306
+2023-07,Manhattan,Water System,DEP,2263,2263
+2023-07,Manhattan,Commercial Noise,NYPD,1401,1401
+2023-07,Manhattan,Noise (DEP),DEP,1129,1129
+2023-07,Manhattan,Paint / Plaster,HPD,1113,1113
+2023-07,Manhattan,Dirty Condition,DSNY,1102,1102
+2023-07,Manhattan,Plumbing,HPD,1087,1087
+2023-07,Manhattan,Vehicle Noise,NYPD,939,939
+2023-07,Manhattan,Heat / Hot Water,HPD,832,832
+2023-07,Manhattan,Street Condition,DOT,802,802
+2023-07,Manhattan,Blocked Driveway,NYPD,310,310
+2023-07,Manhattan,Abandoned Vehicle,NYPD,271,271
+2023-07,Queens,Illegal Parking,NYPD,12417,12417
+2023-07,Queens,Residential Noise,NYPD,7603,7603
+2023-07,Queens,Blocked Driveway,NYPD,5542,5542
+2023-07,Queens,Street Noise,NYPD,2869,2869
+2023-07,Queens,Abandoned Vehicle,NYPD,2342,2342
+2023-07,Queens,Water System,DEP,1804,1804
+2023-07,Queens,Street Condition,DOT,1757,1757
+2023-07,Queens,Unsanitary Condition,HPD,1505,1505
+2023-07,Queens,Dirty Condition,DSNY,1234,1234
+2023-07,Queens,Vehicle Noise,NYPD,1074,1074
+2023-07,Queens,Commercial Noise,NYPD,897,897
+2023-07,Queens,Noise (DEP),DEP,636,636
+2023-07,Queens,Plumbing,HPD,590,590
+2023-07,Queens,Paint / Plaster,HPD,546,546
+2023-07,Queens,Heat / Hot Water,HPD,473,473
+2023-07,Staten Island,Illegal Parking,NYPD,1018,1018
+2023-07,Staten Island,Residential Noise,NYPD,978,978
+2023-07,Staten Island,Abandoned Vehicle,NYPD,400,400
+2023-07,Staten Island,Water System,DEP,398,398
+2023-07,Staten Island,Dirty Condition,DSNY,368,368
+2023-07,Staten Island,Street Condition,DOT,345,345
+2023-07,Staten Island,Blocked Driveway,NYPD,339,339
+2023-07,Staten Island,Unsanitary Condition,HPD,283,283
+2023-07,Staten Island,Street Noise,NYPD,217,217
+2023-07,Staten Island,Noise (DEP),DEP,133,133
+2023-07,Staten Island,Plumbing,HPD,116,116
+2023-07,Staten Island,Paint / Plaster,HPD,114,114
+2023-07,Staten Island,Commercial Noise,NYPD,70,70
+2023-07,Staten Island,Vehicle Noise,NYPD,52,52
+2023-07,Staten Island,Heat / Hot Water,HPD,49,49
+2023-08,Bronx,Street Noise,NYPD,6650,6650
+2023-08,Bronx,Illegal Parking,NYPD,6196,6196
+2023-08,Bronx,Residential Noise,NYPD,6187,5849
+2023-08,Bronx,Unsanitary Condition,HPD,3780,3780
+2023-08,Bronx,Blocked Driveway,NYPD,2113,2113
+2023-08,Bronx,Paint / Plaster,HPD,1975,1975
+2023-08,Bronx,Plumbing,HPD,1930,1930
+2023-08,Bronx,Vehicle Noise,NYPD,1367,1367
+2023-08,Bronx,Water System,DEP,1366,1366
+2023-08,Bronx,Heat / Hot Water,HPD,915,915
+2023-08,Bronx,Abandoned Vehicle,NYPD,818,818
+2023-08,Bronx,Commercial Noise,NYPD,790,790
+2023-08,Bronx,Dirty Condition,DSNY,695,695
+2023-08,Bronx,Street Condition,DOT,458,458
+2023-08,Bronx,Noise (DEP),DEP,453,453
+2023-08,Brooklyn,Illegal Parking,NYPD,14002,14002
+2023-08,Brooklyn,Residential Noise,NYPD,7327,7327
+2023-08,Brooklyn,Street Noise,NYPD,4784,4784
+2023-08,Brooklyn,Blocked Driveway,NYPD,4652,4652
+2023-08,Brooklyn,Unsanitary Condition,HPD,3647,3647
+2023-08,Brooklyn,Abandoned Vehicle,NYPD,2308,2308
+2023-08,Brooklyn,Dirty Condition,DSNY,2075,2075
+2023-08,Brooklyn,Commercial Noise,NYPD,1643,1643
+2023-08,Brooklyn,Paint / Plaster,HPD,1565,1565
+2023-08,Brooklyn,Plumbing,HPD,1488,1488
+2023-08,Brooklyn,Street Condition,DOT,1393,1393
+2023-08,Brooklyn,Water System,DEP,1334,1334
+2023-08,Brooklyn,Vehicle Noise,NYPD,1238,1238
+2023-08,Brooklyn,Noise (DEP),DEP,1187,1187
+2023-08,Brooklyn,Heat / Hot Water,HPD,768,768
+2023-08,Citywide,Illegal Parking,NYPD,39334,39334
+2023-08,Citywide,Residential Noise,NYPD,25099,24761
+2023-08,Citywide,Street Noise,NYPD,20833,20833
+2023-08,Citywide,Blocked Driveway,NYPD,13079,13079
+2023-08,Citywide,Unsanitary Condition,HPD,11804,11804
+2023-08,Citywide,Abandoned Vehicle,NYPD,6325,6325
+2023-08,Citywide,Dirty Condition,DSNY,5513,5513
+2023-08,Citywide,Paint / Plaster,HPD,5284,5284
+2023-08,Citywide,Plumbing,HPD,5247,5247
+2023-08,Citywide,Commercial Noise,NYPD,5167,5167
+2023-08,Citywide,Street Condition,DOT,4996,4996
+2023-08,Citywide,Water System,DEP,4974,4974
+2023-08,Citywide,Vehicle Noise,NYPD,4720,4720
+2023-08,Citywide,Noise (DEP),DEP,3900,3900
+2023-08,Citywide,Heat / Hot Water,HPD,2799,2799
+2023-08,Manhattan,Street Noise,NYPD,6103,6103
+2023-08,Manhattan,Illegal Parking,NYPD,5756,5756
+2023-08,Manhattan,Residential Noise,NYPD,3783,3783
+2023-08,Manhattan,Unsanitary Condition,HPD,2514,2514
+2023-08,Manhattan,Commercial Noise,NYPD,1507,1507
+2023-08,Manhattan,Noise (DEP),DEP,1322,1322
+2023-08,Manhattan,Vehicle Noise,NYPD,1087,1087
+2023-08,Manhattan,Dirty Condition,DSNY,1074,1074
+2023-08,Manhattan,Paint / Plaster,HPD,1067,1067
+2023-08,Manhattan,Plumbing,HPD,1034,1034
+2023-08,Manhattan,Street Condition,DOT,940,940
+2023-08,Manhattan,Heat / Hot Water,HPD,740,740
+2023-08,Manhattan,Water System,DEP,726,726
+2023-08,Manhattan,Blocked Driveway,NYPD,342,342
+2023-08,Manhattan,Abandoned Vehicle,NYPD,256,256
+2023-08,Queens,Illegal Parking,NYPD,12323,12323
+2023-08,Queens,Residential Noise,NYPD,6869,6869
+2023-08,Queens,Blocked Driveway,NYPD,5659,5659
+2023-08,Queens,Street Noise,NYPD,2938,2938
+2023-08,Queens,Abandoned Vehicle,NYPD,2580,2580
+2023-08,Queens,Street Condition,DOT,1773,1773
+2023-08,Queens,Unsanitary Condition,HPD,1548,1548
+2023-08,Queens,Dirty Condition,DSNY,1279,1279
+2023-08,Queens,Water System,DEP,1187,1187
+2023-08,Queens,Commercial Noise,NYPD,1153,1153
+2023-08,Queens,Vehicle Noise,NYPD,953,953
+2023-08,Queens,Noise (DEP),DEP,797,797
+2023-08,Queens,Plumbing,HPD,668,668
+2023-08,Queens,Paint / Plaster,HPD,561,561
+2023-08,Queens,Heat / Hot Water,HPD,345,345
+2023-08,Staten Island,Illegal Parking,NYPD,1056,1056
+2023-08,Staten Island,Residential Noise,NYPD,933,933
+2023-08,Staten Island,Street Condition,DOT,425,425
+2023-08,Staten Island,Dirty Condition,DSNY,389,389
+2023-08,Staten Island,Abandoned Vehicle,NYPD,363,363
+2023-08,Staten Island,Water System,DEP,361,361
+2023-08,Staten Island,Street Noise,NYPD,358,358
+2023-08,Staten Island,Unsanitary Condition,HPD,315,315
+2023-08,Staten Island,Blocked Driveway,NYPD,313,313
+2023-08,Staten Island,Noise (DEP),DEP,140,140
+2023-08,Staten Island,Plumbing,HPD,127,127
+2023-08,Staten Island,Paint / Plaster,HPD,116,116
+2023-08,Staten Island,Vehicle Noise,NYPD,75,75
+2023-08,Staten Island,Commercial Noise,NYPD,74,74
+2023-08,Staten Island,Heat / Hot Water,HPD,31,31
+2023-09,Bronx,Illegal Parking,NYPD,5969,5969
+2023-09,Bronx,Residential Noise,NYPD,5844,5843
+2023-09,Bronx,Street Noise,NYPD,4374,4374
+2023-09,Bronx,Unsanitary Condition,HPD,3378,3378
+2023-09,Bronx,Blocked Driveway,NYPD,2233,2233
+2023-09,Bronx,Paint / Plaster,HPD,1922,1922
+2023-09,Bronx,Plumbing,HPD,1738,1738
+2023-09,Bronx,Heat / Hot Water,HPD,1163,1163
+2023-09,Bronx,Water System,DEP,1128,1128
+2023-09,Bronx,Vehicle Noise,NYPD,968,968
+2023-09,Bronx,Commercial Noise,NYPD,788,788
+2023-09,Bronx,Dirty Condition,DSNY,662,662
+2023-09,Bronx,Abandoned Vehicle,NYPD,642,642
+2023-09,Bronx,Street Condition,DOT,544,544
+2023-09,Bronx,Noise (DEP),DEP,379,379
+2023-09,Brooklyn,Illegal Parking,NYPD,15169,15169
+2023-09,Brooklyn,Residential Noise,NYPD,7766,7766
+2023-09,Brooklyn,Blocked Driveway,NYPD,5394,5394
+2023-09,Brooklyn,Street Noise,NYPD,4320,4320
+2023-09,Brooklyn,Unsanitary Condition,HPD,3462,3462
+2023-09,Brooklyn,Commercial Noise,NYPD,2123,2123
+2023-09,Brooklyn,Abandoned Vehicle,NYPD,1818,1818
+2023-09,Brooklyn,Dirty Condition,DSNY,1725,1725
+2023-09,Brooklyn,Paint / Plaster,HPD,1633,1633
+2023-09,Brooklyn,Plumbing,HPD,1516,1516
+2023-09,Brooklyn,Water System,DEP,1419,1419
+2023-09,Brooklyn,Noise (DEP),DEP,1334,1334
+2023-09,Brooklyn,Street Condition,DOT,1181,1181
+2023-09,Brooklyn,Vehicle Noise,NYPD,1164,1164
+2023-09,Brooklyn,Heat / Hot Water,HPD,1119,1119
+2023-09,Citywide,Illegal Parking,NYPD,40555,40555
+2023-09,Citywide,Residential Noise,NYPD,25952,25951
+2023-09,Citywide,Street Noise,NYPD,17072,17072
+2023-09,Citywide,Blocked Driveway,NYPD,14602,14602
+2023-09,Citywide,Unsanitary Condition,HPD,11270,11270
+2023-09,Citywide,Commercial Noise,NYPD,6342,6342
+2023-09,Citywide,Paint / Plaster,HPD,5447,5447
+2023-09,Citywide,Abandoned Vehicle,NYPD,5429,5429
+2023-09,Citywide,Dirty Condition,DSNY,5224,5224
+2023-09,Citywide,Plumbing,HPD,5076,5076
+2023-09,Citywide,Water System,DEP,4743,4743
+2023-09,Citywide,Vehicle Noise,NYPD,4558,4558
+2023-09,Citywide,Noise (DEP),DEP,4442,4442
+2023-09,Citywide,Street Condition,DOT,4307,4307
+2023-09,Citywide,Heat / Hot Water,HPD,3832,3832
+2023-09,Manhattan,Illegal Parking,NYPD,5681,5681
+2023-09,Manhattan,Street Noise,NYPD,5403,5403
+2023-09,Manhattan,Residential Noise,NYPD,4346,4346
+2023-09,Manhattan,Unsanitary Condition,HPD,2401,2401
+2023-09,Manhattan,Commercial Noise,NYPD,2029,2029
+2023-09,Manhattan,Noise (DEP),DEP,1877,1877
+2023-09,Manhattan,Vehicle Noise,NYPD,1298,1298
+2023-09,Manhattan,Dirty Condition,DSNY,1203,1203
+2023-09,Manhattan,Paint / Plaster,HPD,1145,1145
+2023-09,Manhattan,Plumbing,HPD,1094,1094
+2023-09,Manhattan,Heat / Hot Water,HPD,1008,1008
+2023-09,Manhattan,Street Condition,DOT,833,833
+2023-09,Manhattan,Water System,DEP,762,762
+2023-09,Manhattan,Blocked Driveway,NYPD,409,409
+2023-09,Manhattan,Abandoned Vehicle,NYPD,208,208
+2023-09,Queens,Illegal Parking,NYPD,11808,11808
+2023-09,Queens,Residential Noise,NYPD,7002,7002
+2023-09,Queens,Blocked Driveway,NYPD,5938,5938
+2023-09,Queens,Street Noise,NYPD,2680,2680
+2023-09,Queens,Abandoned Vehicle,NYPD,2271,2271
+2023-09,Queens,Unsanitary Condition,HPD,1665,1665
+2023-09,Queens,Street Condition,DOT,1386,1386
+2023-09,Queens,Commercial Noise,NYPD,1281,1281
+2023-09,Queens,Dirty Condition,DSNY,1149,1149
+2023-09,Queens,Water System,DEP,1083,1083
+2023-09,Queens,Vehicle Noise,NYPD,1003,1003
+2023-09,Queens,Noise (DEP),DEP,706,706
+2023-09,Queens,Paint / Plaster,HPD,623,623
+2023-09,Queens,Plumbing,HPD,604,604
+2023-09,Queens,Heat / Hot Water,HPD,455,455
+2023-09,Staten Island,Illegal Parking,NYPD,1079,1079
+2023-09,Staten Island,Residential Noise,NYPD,848,848
+2023-09,Staten Island,Unsanitary Condition,HPD,364,364
+2023-09,Staten Island,Abandoned Vehicle,NYPD,360,360
+2023-09,Staten Island,Dirty Condition,DSNY,351,351
+2023-09,Staten Island,Blocked Driveway,NYPD,349,349
+2023-09,Staten Island,Water System,DEP,345,345
+2023-09,Staten Island,Street Condition,DOT,334,334
+2023-09,Staten Island,Street Noise,NYPD,200,200
+2023-09,Staten Island,Noise (DEP),DEP,146,146
+2023-09,Staten Island,Paint / Plaster,HPD,124,124
+2023-09,Staten Island,Plumbing,HPD,124,124
+2023-09,Staten Island,Commercial Noise,NYPD,96,96
+2023-09,Staten Island,Vehicle Noise,NYPD,89,89
+2023-09,Staten Island,Heat / Hot Water,HPD,87,87
+2023-10,Bronx,Heat / Hot Water,HPD,6699,6699
+2023-10,Bronx,Illegal Parking,NYPD,6238,6238
+2023-10,Bronx,Residential Noise,NYPD,6098,6097
+2023-10,Bronx,Unsanitary Condition,HPD,4041,4041
+2023-10,Bronx,Street Noise,NYPD,2841,2841
+2023-10,Bronx,Blocked Driveway,NYPD,2287,2287
+2023-10,Bronx,Paint / Plaster,HPD,2280,2280
+2023-10,Bronx,Plumbing,HPD,1946,1946
+2023-10,Bronx,Vehicle Noise,NYPD,857,857
+2023-10,Bronx,Commercial Noise,NYPD,790,790
+2023-10,Bronx,Abandoned Vehicle,NYPD,686,686
+2023-10,Bronx,Dirty Condition,DSNY,675,675
+2023-10,Bronx,Water System,DEP,536,536
+2023-10,Bronx,Street Condition,DOT,469,469
+2023-10,Bronx,Noise (DEP),DEP,463,463
+2023-10,Brooklyn,Illegal Parking,NYPD,17222,17222
+2023-10,Brooklyn,Residential Noise,NYPD,7920,7920
+2023-10,Brooklyn,Heat / Hot Water,HPD,6414,6414
+2023-10,Brooklyn,Blocked Driveway,NYPD,5889,5889
+2023-10,Brooklyn,Unsanitary Condition,HPD,3912,3912
+2023-10,Brooklyn,Street Noise,NYPD,3475,3475
+2023-10,Brooklyn,Commercial Noise,NYPD,2244,2244
+2023-10,Brooklyn,Abandoned Vehicle,NYPD,2049,2049
+2023-10,Brooklyn,Paint / Plaster,HPD,1961,1961
+2023-10,Brooklyn,Noise (DEP),DEP,1651,1651
+2023-10,Brooklyn,Plumbing,HPD,1612,1612
+2023-10,Brooklyn,Dirty Condition,DSNY,1551,1551
+2023-10,Brooklyn,Water System,DEP,1459,1459
+2023-10,Brooklyn,Street Condition,DOT,1392,1392
+2023-10,Brooklyn,Vehicle Noise,NYPD,1040,1040
+2023-10,Citywide,Illegal Parking,NYPD,42600,42600
+2023-10,Citywide,Residential Noise,NYPD,26396,26395
+2023-10,Citywide,Heat / Hot Water,HPD,22135,22135
+2023-10,Citywide,Blocked Driveway,NYPD,15258,15258
+2023-10,Citywide,Street Noise,NYPD,14657,14657
+2023-10,Citywide,Unsanitary Condition,HPD,12367,12367
+2023-10,Citywide,Commercial Noise,NYPD,7271,7271
+2023-10,Citywide,Paint / Plaster,HPD,6294,6294
+2023-10,Citywide,Noise (DEP),DEP,5883,5883
+2023-10,Citywide,Abandoned Vehicle,NYPD,5773,5773
+2023-10,Citywide,Plumbing,HPD,5575,5575
+2023-10,Citywide,Street Condition,DOT,4890,4890
+2023-10,Citywide,Dirty Condition,DSNY,4634,4634
+2023-10,Citywide,Vehicle Noise,NYPD,4468,4468
+2023-10,Citywide,Water System,DEP,3955,3955
+2023-10,Manhattan,Illegal Parking,NYPD,6239,6239
+2023-10,Manhattan,Heat / Hot Water,HPD,5759,5759
+2023-10,Manhattan,Residential Noise,NYPD,5395,5395
+2023-10,Manhattan,Street Noise,NYPD,5310,5310
+2023-10,Manhattan,Unsanitary Condition,HPD,2448,2448
+2023-10,Manhattan,Commercial Noise,NYPD,2359,2359
+2023-10,Manhattan,Noise (DEP),DEP,2246,2246
+2023-10,Manhattan,Vehicle Noise,NYPD,1352,1352
+2023-10,Manhattan,Paint / Plaster,HPD,1241,1241
+2023-10,Manhattan,Plumbing,HPD,1215,1215
+2023-10,Manhattan,Dirty Condition,DSNY,1089,1089
+2023-10,Manhattan,Street Condition,DOT,1049,1049
+2023-10,Manhattan,Water System,DEP,474,474
+2023-10,Manhattan,Blocked Driveway,NYPD,424,424
+2023-10,Manhattan,Abandoned Vehicle,NYPD,249,249
+2023-10,Queens,Illegal Parking,NYPD,11731,11731
+2023-10,Queens,Blocked Driveway,NYPD,6282,6282
+2023-10,Queens,Residential Noise,NYPD,6107,6107
+2023-10,Queens,Heat / Hot Water,HPD,2891,2891
+2023-10,Queens,Street Noise,NYPD,2812,2812
+2023-10,Queens,Abandoned Vehicle,NYPD,2355,2355
+2023-10,Queens,Commercial Noise,NYPD,1747,1747
+2023-10,Queens,Street Condition,DOT,1595,1595
+2023-10,Queens,Unsanitary Condition,HPD,1592,1592
+2023-10,Queens,Noise (DEP),DEP,1350,1350
+2023-10,Queens,Water System,DEP,1138,1138
+2023-10,Queens,Vehicle Noise,NYPD,1099,1099
+2023-10,Queens,Dirty Condition,DSNY,955,955
+2023-10,Queens,Paint / Plaster,HPD,684,684
+2023-10,Queens,Plumbing,HPD,630,630
+2023-10,Staten Island,Illegal Parking,NYPD,1154,1154
+2023-10,Staten Island,Residential Noise,NYPD,875,875
+2023-10,Staten Island,Abandoned Vehicle,NYPD,430,430
+2023-10,Staten Island,Unsanitary Condition,HPD,374,374
+2023-10,Staten Island,Street Condition,DOT,373,373
+2023-10,Staten Island,Heat / Hot Water,HPD,372,372
+2023-10,Staten Island,Blocked Driveway,NYPD,369,369
+2023-10,Staten Island,Dirty Condition,DSNY,362,362
+2023-10,Staten Island,Water System,DEP,348,348
+2023-10,Staten Island,Street Noise,NYPD,217,217
+2023-10,Staten Island,Noise (DEP),DEP,173,173
+2023-10,Staten Island,Plumbing,HPD,172,172
+2023-10,Staten Island,Commercial Noise,NYPD,131,131
+2023-10,Staten Island,Paint / Plaster,HPD,128,128
+2023-10,Staten Island,Vehicle Noise,NYPD,120,120
+2023-11,Bronx,Heat / Hot Water,HPD,16214,16214
+2023-11,Bronx,Residential Noise,NYPD,6004,6004
+2023-11,Bronx,Illegal Parking,NYPD,5891,5891
+2023-11,Bronx,Unsanitary Condition,HPD,3512,3512
+2023-11,Bronx,Blocked Driveway,NYPD,2306,2306
+2023-11,Bronx,Paint / Plaster,HPD,2020,2020
+2023-11,Bronx,Plumbing,HPD,1925,1925
+2023-11,Bronx,Street Noise,NYPD,1183,1183
+2023-11,Bronx,Abandoned Vehicle,NYPD,662,662
+2023-11,Bronx,Commercial Noise,NYPD,524,524
+2023-11,Bronx,Dirty Condition,DSNY,480,480
+2023-11,Bronx,Water System,DEP,424,424
+2023-11,Bronx,Noise (DEP),DEP,411,411
+2023-11,Bronx,Vehicle Noise,NYPD,397,397
+2023-11,Bronx,Street Condition,DOT,361,361
+2023-11,Brooklyn,Illegal Parking,NYPD,16948,16948
+2023-11,Brooklyn,Heat / Hot Water,HPD,12531,12531
+2023-11,Brooklyn,Residential Noise,NYPD,6559,6559
+2023-11,Brooklyn,Blocked Driveway,NYPD,6002,6002
+2023-11,Brooklyn,Unsanitary Condition,HPD,2946,2946
+2023-11,Brooklyn,Abandoned Vehicle,NYPD,1830,1830
+2023-11,Brooklyn,Commercial Noise,NYPD,1661,1661
+2023-11,Brooklyn,Plumbing,HPD,1580,1580
+2023-11,Brooklyn,Noise (DEP),DEP,1503,1503
+2023-11,Brooklyn,Paint / Plaster,HPD,1499,1499
+2023-11,Brooklyn,Street Noise,NYPD,1453,1453
+2023-11,Brooklyn,Dirty Condition,DSNY,1119,1119
+2023-11,Brooklyn,Street Condition,DOT,1059,1059
+2023-11,Brooklyn,Water System,DEP,972,972
+2023-11,Brooklyn,Vehicle Noise,NYPD,726,726
+2023-11,Citywide,Heat / Hot Water,HPD,47298,47298
+2023-11,Citywide,Illegal Parking,NYPD,41126,41126
+2023-11,Citywide,Residential Noise,NYPD,23027,23027
+2023-11,Citywide,Blocked Driveway,NYPD,15491,15491
+2023-11,Citywide,Unsanitary Condition,HPD,10136,10136
+2023-11,Citywide,Street Noise,NYPD,7065,7065
+2023-11,Citywide,Commercial Noise,NYPD,5688,5688
+2023-11,Citywide,Plumbing,HPD,5491,5491
+2023-11,Citywide,Paint / Plaster,HPD,5209,5209
+2023-11,Citywide,Abandoned Vehicle,NYPD,4962,4962
+2023-11,Citywide,Noise (DEP),DEP,4673,4673
+2023-11,Citywide,Street Condition,DOT,3986,3986
+2023-11,Citywide,Dirty Condition,DSNY,3435,3435
+2023-11,Citywide,Water System,DEP,3044,3044
+2023-11,Citywide,Vehicle Noise,NYPD,2836,2836
+2023-11,Manhattan,Heat / Hot Water,HPD,11050,11050
+2023-11,Manhattan,Illegal Parking,NYPD,5892,5892
+2023-11,Manhattan,Residential Noise,NYPD,5014,5014
+2023-11,Manhattan,Street Noise,NYPD,3032,3032
+2023-11,Manhattan,Unsanitary Condition,HPD,1994,1994
+2023-11,Manhattan,Noise (DEP),DEP,1765,1765
+2023-11,Manhattan,Commercial Noise,NYPD,1751,1751
+2023-11,Manhattan,Plumbing,HPD,1206,1206
+2023-11,Manhattan,Paint / Plaster,HPD,1033,1033
+2023-11,Manhattan,Street Condition,DOT,974,974
+2023-11,Manhattan,Vehicle Noise,NYPD,951,951
+2023-11,Manhattan,Dirty Condition,DSNY,827,827
+2023-11,Manhattan,Blocked Driveway,NYPD,443,443
+2023-11,Manhattan,Water System,DEP,363,363
+2023-11,Manhattan,Abandoned Vehicle,NYPD,231,231
+2023-11,Queens,Illegal Parking,NYPD,11402,11402
+2023-11,Queens,Heat / Hot Water,HPD,6940,6940
+2023-11,Queens,Blocked Driveway,NYPD,6374,6374
+2023-11,Queens,Residential Noise,NYPD,4890,4890
+2023-11,Queens,Abandoned Vehicle,NYPD,1951,1951
+2023-11,Queens,Commercial Noise,NYPD,1649,1649
+2023-11,Queens,Unsanitary Condition,HPD,1398,1398
+2023-11,Queens,Street Noise,NYPD,1316,1316
+2023-11,Queens,Street Condition,DOT,1308,1308
+2023-11,Queens,Water System,DEP,959,959
+2023-11,Queens,Noise (DEP),DEP,866,866
+2023-11,Queens,Dirty Condition,DSNY,745,745
+2023-11,Queens,Vehicle Noise,NYPD,702,702
+2023-11,Queens,Plumbing,HPD,640,640
+2023-11,Queens,Paint / Plaster,HPD,568,568
+2023-11,Staten Island,Illegal Parking,NYPD,991,991
+2023-11,Staten Island,Heat / Hot Water,HPD,563,563
+2023-11,Staten Island,Residential Noise,NYPD,559,559
+2023-11,Staten Island,Blocked Driveway,NYPD,366,366
+2023-11,Staten Island,Water System,DEP,326,326
+2023-11,Staten Island,Abandoned Vehicle,NYPD,288,288
+2023-11,Staten Island,Unsanitary Condition,HPD,286,286
+2023-11,Staten Island,Street Condition,DOT,276,276
+2023-11,Staten Island,Dirty Condition,DSNY,264,264
+2023-11,Staten Island,Plumbing,HPD,140,140
+2023-11,Staten Island,Noise (DEP),DEP,128,128
+2023-11,Staten Island,Commercial Noise,NYPD,103,103
+2023-11,Staten Island,Paint / Plaster,HPD,89,89
+2023-11,Staten Island,Street Noise,NYPD,81,81
+2023-11,Staten Island,Vehicle Noise,NYPD,60,60
+2023-12,Bronx,Heat / Hot Water,HPD,13373,13373
+2023-12,Bronx,Residential Noise,NYPD,6307,6306
+2023-12,Bronx,Illegal Parking,NYPD,5968,5968
+2023-12,Bronx,Unsanitary Condition,HPD,3157,3157
+2023-12,Bronx,Blocked Driveway,NYPD,2204,2204
+2023-12,Bronx,Paint / Plaster,HPD,2154,2154
+2023-12,Bronx,Plumbing,HPD,2046,2046
+2023-12,Bronx,Street Noise,NYPD,811,811
+2023-12,Bronx,Abandoned Vehicle,NYPD,632,632
+2023-12,Bronx,Street Condition,DOT,535,535
+2023-12,Bronx,Dirty Condition,DSNY,523,523
+2023-12,Bronx,Commercial Noise,NYPD,500,500
+2023-12,Bronx,Vehicle Noise,NYPD,387,387
+2023-12,Bronx,Noise (DEP),DEP,378,378
+2023-12,Bronx,Water System,DEP,370,370
+2023-12,Brooklyn,Illegal Parking,NYPD,16896,16896
+2023-12,Brooklyn,Heat / Hot Water,HPD,8834,8834
+2023-12,Brooklyn,Residential Noise,NYPD,7067,7067
+2023-12,Brooklyn,Blocked Driveway,NYPD,6119,6119
+2023-12,Brooklyn,Unsanitary Condition,HPD,2794,2794
+2023-12,Brooklyn,Abandoned Vehicle,NYPD,2166,2166
+2023-12,Brooklyn,Commercial Noise,NYPD,1797,1797
+2023-12,Brooklyn,Paint / Plaster,HPD,1588,1588
+2023-12,Brooklyn,Plumbing,HPD,1583,1583
+2023-12,Brooklyn,Street Noise,NYPD,1350,1350
+2023-12,Brooklyn,Street Condition,DOT,1229,1229
+2023-12,Brooklyn,Noise (DEP),DEP,1221,1221
+2023-12,Brooklyn,Dirty Condition,DSNY,1195,1195
+2023-12,Brooklyn,Water System,DEP,1178,1178
+2023-12,Brooklyn,Vehicle Noise,NYPD,761,761
+2023-12,Citywide,Illegal Parking,NYPD,41733,41733
+2023-12,Citywide,Heat / Hot Water,HPD,35545,35545
+2023-12,Citywide,Residential Noise,NYPD,24417,24416
+2023-12,Citywide,Blocked Driveway,NYPD,15774,15774
+2023-12,Citywide,Unsanitary Condition,HPD,9305,9305
+2023-12,Citywide,Commercial Noise,NYPD,6320,6320
+2023-12,Citywide,Street Noise,NYPD,5664,5664
+2023-12,Citywide,Plumbing,HPD,5648,5648
+2023-12,Citywide,Paint / Plaster,HPD,5534,5534
+2023-12,Citywide,Abandoned Vehicle,NYPD,5349,5349
+2023-12,Citywide,Street Condition,DOT,4413,4413
+2023-12,Citywide,Noise (DEP),DEP,3790,3790
+2023-12,Citywide,Dirty Condition,DSNY,3492,3492
+2023-12,Citywide,Water System,DEP,3218,3218
+2023-12,Citywide,Vehicle Noise,NYPD,3049,3049
+2023-12,Manhattan,Heat / Hot Water,HPD,8070,8070
+2023-12,Manhattan,Illegal Parking,NYPD,5650,5650
+2023-12,Manhattan,Residential Noise,NYPD,5240,5240
+2023-12,Manhattan,Street Noise,NYPD,2384,2384
+2023-12,Manhattan,Commercial Noise,NYPD,1934,1934
+2023-12,Manhattan,Unsanitary Condition,HPD,1789,1789
+2023-12,Manhattan,Noise (DEP),DEP,1408,1408
+2023-12,Manhattan,Plumbing,HPD,1251,1251
+2023-12,Manhattan,Paint / Plaster,HPD,1109,1109
+2023-12,Manhattan,Vehicle Noise,NYPD,1080,1080
+2023-12,Manhattan,Street Condition,DOT,744,744
+2023-12,Manhattan,Dirty Condition,DSNY,721,721
+2023-12,Manhattan,Blocked Driveway,NYPD,444,444
+2023-12,Manhattan,Water System,DEP,327,327
+2023-12,Manhattan,Abandoned Vehicle,NYPD,209,209
+2023-12,Queens,Illegal Parking,NYPD,12109,12109
+2023-12,Queens,Blocked Driveway,NYPD,6633,6633
+2023-12,Queens,Residential Noise,NYPD,5130,5130
+2023-12,Queens,Heat / Hot Water,HPD,4867,4867
+2023-12,Queens,Abandoned Vehicle,NYPD,1986,1986
+2023-12,Queens,Commercial Noise,NYPD,1980,1980
+2023-12,Queens,Street Condition,DOT,1559,1559
+2023-12,Queens,Unsanitary Condition,HPD,1349,1349
+2023-12,Queens,Street Noise,NYPD,1045,1045
+2023-12,Queens,Water System,DEP,916,916
+2023-12,Queens,Dirty Condition,DSNY,772,772
+2023-12,Queens,Vehicle Noise,NYPD,734,734
+2023-12,Queens,Noise (DEP),DEP,689,689
+2023-12,Queens,Plumbing,HPD,668,668
+2023-12,Queens,Paint / Plaster,HPD,618,618
+2023-12,Staten Island,Illegal Parking,NYPD,1110,1110
+2023-12,Staten Island,Residential Noise,NYPD,673,673
+2023-12,Staten Island,Water System,DEP,427,427
+2023-12,Staten Island,Heat / Hot Water,HPD,401,401
+2023-12,Staten Island,Blocked Driveway,NYPD,374,374
+2023-12,Staten Island,Abandoned Vehicle,NYPD,355,355
+2023-12,Staten Island,Street Condition,DOT,339,339
+2023-12,Staten Island,Dirty Condition,DSNY,281,281
+2023-12,Staten Island,Unsanitary Condition,HPD,216,216
+2023-12,Staten Island,Commercial Noise,NYPD,108,108
+2023-12,Staten Island,Plumbing,HPD,100,100
+2023-12,Staten Island,Noise (DEP),DEP,94,94
+2023-12,Staten Island,Vehicle Noise,NYPD,87,87
+2023-12,Staten Island,Street Noise,NYPD,74,74
+2023-12,Staten Island,Paint / Plaster,HPD,65,65
+2024-01,Bronx,Heat / Hot Water,HPD,18483,18483
+2024-01,Bronx,Residential Noise,NYPD,5945,5944
+2024-01,Bronx,Illegal Parking,NYPD,5897,5897
+2024-01,Bronx,Unsanitary Condition,HPD,3628,3628
+2024-01,Bronx,Paint / Plaster,HPD,2395,2395
+2024-01,Bronx,Plumbing,HPD,2274,2274
+2024-01,Bronx,Blocked Driveway,NYPD,2072,2072
+2024-01,Bronx,Abandoned Vehicle,NYPD,718,718
+2024-01,Bronx,Street Condition,DOT,661,661
+2024-01,Bronx,Dirty Condition,DSNY,621,621
+2024-01,Bronx,Street Noise,NYPD,526,526
+2024-01,Bronx,Water System,DEP,477,477
+2024-01,Bronx,Commercial Noise,NYPD,363,363
+2024-01,Bronx,Noise (DEP),DEP,348,348
+2024-01,Bronx,Vehicle Noise,NYPD,328,328
+2024-01,Brooklyn,Illegal Parking,NYPD,16897,16897
+2024-01,Brooklyn,Heat / Hot Water,HPD,13233,13233
+2024-01,Brooklyn,Residential Noise,NYPD,6656,6656
+2024-01,Brooklyn,Blocked Driveway,NYPD,5740,5740
+2024-01,Brooklyn,Unsanitary Condition,HPD,3332,3332
+2024-01,Brooklyn,Abandoned Vehicle,NYPD,2406,2406
+2024-01,Brooklyn,Plumbing,HPD,2175,2175
+2024-01,Brooklyn,Paint / Plaster,HPD,2054,2054
+2024-01,Brooklyn,Water System,DEP,1558,1558
+2024-01,Brooklyn,Commercial Noise,NYPD,1491,1491
+2024-01,Brooklyn,Dirty Condition,DSNY,1313,1313
+2024-01,Brooklyn,Noise (DEP),DEP,1300,1300
+2024-01,Brooklyn,Street Condition,DOT,1221,1221
+2024-01,Brooklyn,Street Noise,NYPD,862,862
+2024-01,Brooklyn,Vehicle Noise,NYPD,655,655
+2024-01,Citywide,Heat / Hot Water,HPD,51325,51325
+2024-01,Citywide,Illegal Parking,NYPD,41124,41124
+2024-01,Citywide,Residential Noise,NYPD,22091,22090
+2024-01,Citywide,Blocked Driveway,NYPD,14966,14966
+2024-01,Citywide,Unsanitary Condition,HPD,10720,10720
+2024-01,Citywide,Plumbing,HPD,6800,6800
+2024-01,Citywide,Paint / Plaster,HPD,6755,6755
+2024-01,Citywide,Abandoned Vehicle,NYPD,6079,6079
+2024-01,Citywide,Street Condition,DOT,4980,4980
+2024-01,Citywide,Commercial Noise,NYPD,4237,4237
+2024-01,Citywide,Noise (DEP),DEP,4209,4209
+2024-01,Citywide,Water System,DEP,3928,3928
+2024-01,Citywide,Dirty Condition,DSNY,3829,3829
+2024-01,Citywide,Street Noise,NYPD,3647,3647
+2024-01,Citywide,Vehicle Noise,NYPD,2415,2415
+2024-01,Manhattan,Heat / Hot Water,HPD,11196,11196
+2024-01,Manhattan,Illegal Parking,NYPD,5336,5336
+2024-01,Manhattan,Residential Noise,NYPD,4794,4794
+2024-01,Manhattan,Unsanitary Condition,HPD,1939,1939
+2024-01,Manhattan,Noise (DEP),DEP,1831,1831
+2024-01,Manhattan,Street Noise,NYPD,1559,1559
+2024-01,Manhattan,Commercial Noise,NYPD,1498,1498
+2024-01,Manhattan,Plumbing,HPD,1359,1359
+2024-01,Manhattan,Paint / Plaster,HPD,1349,1349
+2024-01,Manhattan,Vehicle Noise,NYPD,783,783
+2024-01,Manhattan,Street Condition,DOT,780,780
+2024-01,Manhattan,Dirty Condition,DSNY,765,765
+2024-01,Manhattan,Blocked Driveway,NYPD,428,428
+2024-01,Manhattan,Water System,DEP,372,372
+2024-01,Manhattan,Abandoned Vehicle,NYPD,252,252
+2024-01,Queens,Illegal Parking,NYPD,11888,11888
+2024-01,Queens,Heat / Hot Water,HPD,7859,7859
+2024-01,Queens,Blocked Driveway,NYPD,6308,6308
+2024-01,Queens,Residential Noise,NYPD,4235,4235
+2024-01,Queens,Abandoned Vehicle,NYPD,2290,2290
+2024-01,Queens,Street Condition,DOT,1664,1664
+2024-01,Queens,Unsanitary Condition,HPD,1543,1543
+2024-01,Queens,Water System,DEP,1114,1114
+2024-01,Queens,Dirty Condition,DSNY,899,899
+2024-01,Queens,Plumbing,HPD,857,857
+2024-01,Queens,Commercial Noise,NYPD,820,820
+2024-01,Queens,Paint / Plaster,HPD,812,812
+2024-01,Queens,Street Noise,NYPD,646,646
+2024-01,Queens,Noise (DEP),DEP,645,645
+2024-01,Queens,Vehicle Noise,NYPD,554,554
+2024-01,Staten Island,Illegal Parking,NYPD,1106,1106
+2024-01,Staten Island,Street Condition,DOT,645,645
+2024-01,Staten Island,Heat / Hot Water,HPD,554,554
+2024-01,Staten Island,Residential Noise,NYPD,460,460
+2024-01,Staten Island,Blocked Driveway,NYPD,418,418
+2024-01,Staten Island,Abandoned Vehicle,NYPD,413,413
+2024-01,Staten Island,Water System,DEP,407,407
+2024-01,Staten Island,Unsanitary Condition,HPD,278,278
+2024-01,Staten Island,Dirty Condition,DSNY,231,231
+2024-01,Staten Island,Paint / Plaster,HPD,145,145
+2024-01,Staten Island,Plumbing,HPD,135,135
+2024-01,Staten Island,Vehicle Noise,NYPD,95,95
+2024-01,Staten Island,Noise (DEP),DEP,85,85
+2024-01,Staten Island,Commercial Noise,NYPD,65,65
+2024-01,Staten Island,Street Noise,NYPD,52,52
+2024-02,Bronx,Heat / Hot Water,HPD,11656,11656
+2024-02,Bronx,Illegal Parking,NYPD,5939,5939
+2024-02,Bronx,Residential Noise,NYPD,5628,5627
+2024-02,Bronx,Unsanitary Condition,HPD,2802,2802
+2024-02,Bronx,Blocked Driveway,NYPD,2026,2026
+2024-02,Bronx,Plumbing,HPD,1892,1892
+2024-02,Bronx,Paint / Plaster,HPD,1882,1882
+2024-02,Bronx,Abandoned Vehicle,NYPD,715,715
+2024-02,Bronx,Street Noise,NYPD,593,593
+2024-02,Bronx,Street Condition,DOT,592,592
+2024-02,Bronx,Dirty Condition,DSNY,539,539
+2024-02,Bronx,Noise (DEP),DEP,376,376
+2024-02,Bronx,Vehicle Noise,NYPD,373,373
+2024-02,Bronx,Commercial Noise,NYPD,368,368
+2024-02,Bronx,Water System,DEP,339,339
+2024-02,Brooklyn,Illegal Parking,NYPD,14805,14805
+2024-02,Brooklyn,Heat / Hot Water,HPD,7682,7682
+2024-02,Brooklyn,Residential Noise,NYPD,6256,6256
+2024-02,Brooklyn,Blocked Driveway,NYPD,5230,5230
+2024-02,Brooklyn,Unsanitary Condition,HPD,2518,2518
+2024-02,Brooklyn,Abandoned Vehicle,NYPD,1981,1981
+2024-02,Brooklyn,Commercial Noise,NYPD,1510,1510
+2024-02,Brooklyn,Plumbing,HPD,1493,1493
+2024-02,Brooklyn,Noise (DEP),DEP,1437,1437
+2024-02,Brooklyn,Street Condition,DOT,1422,1422
+2024-02,Brooklyn,Paint / Plaster,HPD,1419,1419
+2024-02,Brooklyn,Water System,DEP,1289,1289
+2024-02,Brooklyn,Dirty Condition,DSNY,1276,1276
+2024-02,Brooklyn,Street Noise,NYPD,1017,1017
+2024-02,Brooklyn,Vehicle Noise,NYPD,715,715
+2024-02,Citywide,Illegal Parking,NYPD,38792,38792
+2024-02,Citywide,Heat / Hot Water,HPD,30316,30316
+2024-02,Citywide,Residential Noise,NYPD,21511,21510
+2024-02,Citywide,Blocked Driveway,NYPD,13642,13642
+2024-02,Citywide,Unsanitary Condition,HPD,8488,8488
+2024-02,Citywide,Street Condition,DOT,5839,5839
+2024-02,Citywide,Abandoned Vehicle,NYPD,5387,5387
+2024-02,Citywide,Plumbing,HPD,5260,5260
+2024-02,Citywide,Paint / Plaster,HPD,4970,4970
+2024-02,Citywide,Commercial Noise,NYPD,4552,4552
+2024-02,Citywide,Street Noise,NYPD,4466,4466
+2024-02,Citywide,Noise (DEP),DEP,4402,4402
+2024-02,Citywide,Dirty Condition,DSNY,3738,3738
+2024-02,Citywide,Water System,DEP,3426,3426
+2024-02,Citywide,Vehicle Noise,NYPD,2580,2580
+2024-02,Manhattan,Heat / Hot Water,HPD,6408,6408
+2024-02,Manhattan,Illegal Parking,NYPD,5536,5536
+2024-02,Manhattan,Residential Noise,NYPD,4806,4806
+2024-02,Manhattan,Street Noise,NYPD,2074,2074
+2024-02,Manhattan,Commercial Noise,NYPD,1775,1775
+2024-02,Manhattan,Noise (DEP),DEP,1740,1740
+2024-02,Manhattan,Unsanitary Condition,HPD,1612,1612
+2024-02,Manhattan,Plumbing,HPD,1134,1134
+2024-02,Manhattan,Street Condition,DOT,1018,1018
+2024-02,Manhattan,Paint / Plaster,HPD,1014,1014
+2024-02,Manhattan,Vehicle Noise,NYPD,855,855
+2024-02,Manhattan,Dirty Condition,DSNY,742,742
+2024-02,Manhattan,Blocked Driveway,NYPD,404,404
+2024-02,Manhattan,Water System,DEP,300,300
+2024-02,Manhattan,Abandoned Vehicle,NYPD,218,218
+2024-02,Queens,Illegal Parking,NYPD,11367,11367
+2024-02,Queens,Blocked Driveway,NYPD,5654,5654
+2024-02,Queens,Residential Noise,NYPD,4345,4345
+2024-02,Queens,Heat / Hot Water,HPD,4258,4258
+2024-02,Queens,Abandoned Vehicle,NYPD,2121,2121
+2024-02,Queens,Street Condition,DOT,2065,2065
+2024-02,Queens,Unsanitary Condition,HPD,1358,1358
+2024-02,Queens,Water System,DEP,1265,1265
+2024-02,Queens,Dirty Condition,DSNY,921,921
+2024-02,Queens,Commercial Noise,NYPD,827,827
+2024-02,Queens,Street Noise,NYPD,735,735
+2024-02,Queens,Noise (DEP),DEP,719,719
+2024-02,Queens,Plumbing,HPD,649,649
+2024-02,Queens,Paint / Plaster,HPD,556,556
+2024-02,Queens,Vehicle Noise,NYPD,548,548
+2024-02,Staten Island,Illegal Parking,NYPD,1139,1139
+2024-02,Staten Island,Street Condition,DOT,731,731
+2024-02,Staten Island,Residential Noise,NYPD,475,475
+2024-02,Staten Island,Abandoned Vehicle,NYPD,352,352
+2024-02,Staten Island,Blocked Driveway,NYPD,328,328
+2024-02,Staten Island,Heat / Hot Water,HPD,312,312
+2024-02,Staten Island,Dirty Condition,DSNY,260,260
+2024-02,Staten Island,Water System,DEP,232,232
+2024-02,Staten Island,Unsanitary Condition,HPD,198,198
+2024-02,Staten Island,Noise (DEP),DEP,130,130
+2024-02,Staten Island,Paint / Plaster,HPD,99,99
+2024-02,Staten Island,Plumbing,HPD,92,92
+2024-02,Staten Island,Vehicle Noise,NYPD,89,89
+2024-02,Staten Island,Commercial Noise,NYPD,72,72
+2024-02,Staten Island,Street Noise,NYPD,47,47
+2024-03,Bronx,Heat / Hot Water,HPD,9172,9172
+2024-03,Bronx,Illegal Parking,NYPD,6630,6630
+2024-03,Bronx,Residential Noise,NYPD,6371,6337
+2024-03,Bronx,Unsanitary Condition,HPD,3088,3088
+2024-03,Bronx,Blocked Driveway,NYPD,2269,2269
+2024-03,Bronx,Paint / Plaster,HPD,2024,2024
+2024-03,Bronx,Plumbing,HPD,1892,1892
+2024-03,Bronx,Street Noise,NYPD,1240,1240
+2024-03,Bronx,Abandoned Vehicle,NYPD,790,790
+2024-03,Bronx,Street Condition,DOT,700,700
+2024-03,Bronx,Commercial Noise,NYPD,611,611
+2024-03,Bronx,Vehicle Noise,NYPD,601,601
+2024-03,Bronx,Dirty Condition,DSNY,536,536
+2024-03,Bronx,Noise (DEP),DEP,488,488
+2024-03,Bronx,Water System,DEP,348,348
+2024-03,Brooklyn,Illegal Parking,NYPD,15897,15897
+2024-03,Brooklyn,Residential Noise,NYPD,7588,7588
+2024-03,Brooklyn,Heat / Hot Water,HPD,5991,5991
+2024-03,Brooklyn,Blocked Driveway,NYPD,5466,5466
+2024-03,Brooklyn,Unsanitary Condition,HPD,2605,2605
+2024-03,Brooklyn,Abandoned Vehicle,NYPD,2170,2170
+2024-03,Brooklyn,Street Condition,DOT,1924,1924
+2024-03,Brooklyn,Commercial Noise,NYPD,1877,1877
+2024-03,Brooklyn,Street Noise,NYPD,1683,1683
+2024-03,Brooklyn,Paint / Plaster,HPD,1643,1643
+2024-03,Brooklyn,Noise (DEP),DEP,1479,1479
+2024-03,Brooklyn,Plumbing,HPD,1472,1472
+2024-03,Brooklyn,Dirty Condition,DSNY,1244,1244
+2024-03,Brooklyn,Vehicle Noise,NYPD,1146,1146
+2024-03,Brooklyn,Water System,DEP,1082,1082
+2024-03,Citywide,Illegal Parking,NYPD,43167,43167
+2024-03,Citywide,Residential Noise,NYPD,24896,24862
+2024-03,Citywide,Heat / Hot Water,HPD,24805,24805
+2024-03,Citywide,Blocked Driveway,NYPD,14459,14459
+2024-03,Citywide,Unsanitary Condition,HPD,8975,8975
+2024-03,Citywide,Street Condition,DOT,8102,8102
+2024-03,Citywide,Street Noise,NYPD,7609,7609
+2024-03,Citywide,Commercial Noise,NYPD,6376,6376
+2024-03,Citywide,Abandoned Vehicle,NYPD,6159,6159
+2024-03,Citywide,Paint / Plaster,HPD,5594,5594
+2024-03,Citywide,Plumbing,HPD,5342,5342
+2024-03,Citywide,Noise (DEP),DEP,4744,4744
+2024-03,Citywide,Vehicle Noise,NYPD,4098,4098
+2024-03,Citywide,Dirty Condition,DSNY,3790,3790
+2024-03,Citywide,Water System,DEP,3304,3304
+2024-03,Manhattan,Illegal Parking,NYPD,6200,6200
+2024-03,Manhattan,Heat / Hot Water,HPD,5736,5736
+2024-03,Manhattan,Residential Noise,NYPD,5208,5208
+2024-03,Manhattan,Street Noise,NYPD,2905,2905
+2024-03,Manhattan,Commercial Noise,NYPD,2097,2097
+2024-03,Manhattan,Noise (DEP),DEP,1792,1792
+2024-03,Manhattan,Unsanitary Condition,HPD,1783,1783
+2024-03,Manhattan,Street Condition,DOT,1348,1348
+2024-03,Manhattan,Paint / Plaster,HPD,1149,1149
+2024-03,Manhattan,Plumbing,HPD,1148,1148
+2024-03,Manhattan,Vehicle Noise,NYPD,1053,1053
+2024-03,Manhattan,Dirty Condition,DSNY,777,777
+2024-03,Manhattan,Water System,DEP,390,390
+2024-03,Manhattan,Blocked Driveway,NYPD,354,354
+2024-03,Manhattan,Abandoned Vehicle,NYPD,253,253
+2024-03,Queens,Illegal Parking,NYPD,13103,13103
+2024-03,Queens,Blocked Driveway,NYPD,5985,5985
+2024-03,Queens,Residential Noise,NYPD,5140,5140
+2024-03,Queens,Heat / Hot Water,HPD,3637,3637
+2024-03,Queens,Street Condition,DOT,3015,3015
+2024-03,Queens,Abandoned Vehicle,NYPD,2569,2569
+2024-03,Queens,Street Noise,NYPD,1701,1701
+2024-03,Queens,Commercial Noise,NYPD,1693,1693
+2024-03,Queens,Unsanitary Condition,HPD,1306,1306
+2024-03,Queens,Vehicle Noise,NYPD,1187,1187
+2024-03,Queens,Water System,DEP,1079,1079
+2024-03,Queens,Dirty Condition,DSNY,908,908
+2024-03,Queens,Noise (DEP),DEP,827,827
+2024-03,Queens,Paint / Plaster,HPD,698,698
+2024-03,Queens,Plumbing,HPD,695,695
+2024-03,Staten Island,Illegal Parking,NYPD,1335,1335
+2024-03,Staten Island,Street Condition,DOT,1090,1090
+2024-03,Staten Island,Residential Noise,NYPD,589,589
+2024-03,Staten Island,Water System,DEP,405,405
+2024-03,Staten Island,Blocked Driveway,NYPD,385,385
+2024-03,Staten Island,Abandoned Vehicle,NYPD,377,377
+2024-03,Staten Island,Dirty Condition,DSNY,325,325
+2024-03,Staten Island,Heat / Hot Water,HPD,269,269
+2024-03,Staten Island,Unsanitary Condition,HPD,193,193
+2024-03,Staten Island,Noise (DEP),DEP,155,155
+2024-03,Staten Island,Plumbing,HPD,135,135
+2024-03,Staten Island,Vehicle Noise,NYPD,111,111
+2024-03,Staten Island,Commercial Noise,NYPD,98,98
+2024-03,Staten Island,Paint / Plaster,HPD,80,80
+2024-03,Staten Island,Street Noise,NYPD,78,78
+2024-04,Bronx,Residential Noise,NYPD,6973,6827
+2024-04,Bronx,Illegal Parking,NYPD,6560,6560
+2024-04,Bronx,Heat / Hot Water,HPD,5864,5864
+2024-04,Bronx,Unsanitary Condition,HPD,2992,2992
+2024-04,Bronx,Street Noise,NYPD,2117,2117
+2024-04,Bronx,Paint / Plaster,HPD,2075,2075
+2024-04,Bronx,Blocked Driveway,NYPD,1968,1968
+2024-04,Bronx,Plumbing,HPD,1750,1750
+2024-04,Bronx,Vehicle Noise,NYPD,972,972
+2024-04,Bronx,Commercial Noise,NYPD,814,814
+2024-04,Bronx,Street Condition,DOT,766,766
+2024-04,Bronx,Abandoned Vehicle,NYPD,741,741
+2024-04,Bronx,Noise (DEP),DEP,547,547
+2024-04,Bronx,Dirty Condition,DSNY,533,533
+2024-04,Bronx,Water System,DEP,452,452
+2024-04,Brooklyn,Illegal Parking,NYPD,15569,15569
+2024-04,Brooklyn,Residential Noise,NYPD,6991,6991
+2024-04,Brooklyn,Blocked Driveway,NYPD,4845,4845
+2024-04,Brooklyn,Heat / Hot Water,HPD,4100,4100
+2024-04,Brooklyn,Unsanitary Condition,HPD,2682,2682
+2024-04,Brooklyn,Abandoned Vehicle,NYPD,2354,2354
+2024-04,Brooklyn,Street Noise,NYPD,2134,2134
+2024-04,Brooklyn,Commercial Noise,NYPD,2030,2030
+2024-04,Brooklyn,Street Condition,DOT,1654,1654
+2024-04,Brooklyn,Noise (DEP),DEP,1636,1636
+2024-04,Brooklyn,Paint / Plaster,HPD,1592,1592
+2024-04,Brooklyn,Plumbing,HPD,1407,1407
+2024-04,Brooklyn,Dirty Condition,DSNY,1371,1371
+2024-04,Brooklyn,Vehicle Noise,NYPD,1241,1241
+2024-04,Brooklyn,Water System,DEP,1098,1098
+2024-04,Citywide,Illegal Parking,NYPD,42717,42717
+2024-04,Citywide,Residential Noise,NYPD,25261,25115
+2024-04,Citywide,Heat / Hot Water,HPD,16199,16199
+2024-04,Citywide,Blocked Driveway,NYPD,13045,13045
+2024-04,Citywide,Street Noise,NYPD,9820,9820
+2024-04,Citywide,Unsanitary Condition,HPD,8811,8811
+2024-04,Citywide,Street Condition,DOT,8428,8428
+2024-04,Citywide,Commercial Noise,NYPD,6380,6380
+2024-04,Citywide,Abandoned Vehicle,NYPD,6156,6156
+2024-04,Citywide,Vehicle Noise,NYPD,5523,5523
+2024-04,Citywide,Paint / Plaster,HPD,5334,5334
+2024-04,Citywide,Noise (DEP),DEP,5323,5323
+2024-04,Citywide,Plumbing,HPD,4910,4910
+2024-04,Citywide,Dirty Condition,DSNY,3961,3961
+2024-04,Citywide,Water System,DEP,3646,3646
+2024-04,Manhattan,Illegal Parking,NYPD,6770,6770
+2024-04,Manhattan,Residential Noise,NYPD,5389,5389
+2024-04,Manhattan,Heat / Hot Water,HPD,3780,3780
+2024-04,Manhattan,Street Noise,NYPD,3589,3589
+2024-04,Manhattan,Noise (DEP),DEP,2043,2043
+2024-04,Manhattan,Commercial Noise,NYPD,2011,2011
+2024-04,Manhattan,Unsanitary Condition,HPD,1767,1767
+2024-04,Manhattan,Street Condition,DOT,1487,1487
+2024-04,Manhattan,Vehicle Noise,NYPD,1198,1198
+2024-04,Manhattan,Paint / Plaster,HPD,1038,1038
+2024-04,Manhattan,Plumbing,HPD,1038,1038
+2024-04,Manhattan,Dirty Condition,DSNY,859,859
+2024-04,Manhattan,Water System,DEP,507,507
+2024-04,Manhattan,Blocked Driveway,NYPD,349,349
+2024-04,Manhattan,Abandoned Vehicle,NYPD,246,246
+2024-04,Queens,Illegal Parking,NYPD,12635,12635
+2024-04,Queens,Blocked Driveway,NYPD,5553,5553
+2024-04,Queens,Residential Noise,NYPD,5291,5291
+2024-04,Queens,Street Condition,DOT,3516,3516
+2024-04,Queens,Abandoned Vehicle,NYPD,2459,2459
+2024-04,Queens,Heat / Hot Water,HPD,2314,2314
+2024-04,Queens,Vehicle Noise,NYPD,2014,2014
+2024-04,Queens,Street Noise,NYPD,1879,1879
+2024-04,Queens,Commercial Noise,NYPD,1406,1406
+2024-04,Queens,Water System,DEP,1195,1195
+2024-04,Queens,Unsanitary Condition,HPD,1182,1182
+2024-04,Queens,Dirty Condition,DSNY,965,965
+2024-04,Queens,Noise (DEP),DEP,892,892
+2024-04,Queens,Plumbing,HPD,628,628
+2024-04,Queens,Paint / Plaster,HPD,549,549
+2024-04,Staten Island,Illegal Parking,NYPD,1180,1180
+2024-04,Staten Island,Street Condition,DOT,990,990
+2024-04,Staten Island,Residential Noise,NYPD,617,617
+2024-04,Staten Island,Water System,DEP,393,393
+2024-04,Staten Island,Abandoned Vehicle,NYPD,356,356
+2024-04,Staten Island,Blocked Driveway,NYPD,330,330
+2024-04,Staten Island,Dirty Condition,DSNY,233,233
+2024-04,Staten Island,Noise (DEP),DEP,205,205
+2024-04,Staten Island,Unsanitary Condition,HPD,188,188
+2024-04,Staten Island,Heat / Hot Water,HPD,141,141
+2024-04,Staten Island,Commercial Noise,NYPD,119,119
+2024-04,Staten Island,Street Noise,NYPD,100,100
+2024-04,Staten Island,Vehicle Noise,NYPD,98,98
+2024-04,Staten Island,Plumbing,HPD,87,87
+2024-04,Staten Island,Paint / Plaster,HPD,80,80
+2024-05,Bronx,Residential Noise,NYPD,7194,7018
+2024-05,Bronx,Illegal Parking,NYPD,6928,6928
+2024-05,Bronx,Street Noise,NYPD,4090,4090
+2024-05,Bronx,Unsanitary Condition,HPD,3094,3094
+2024-05,Bronx,Heat / Hot Water,HPD,2250,2250
+2024-05,Bronx,Blocked Driveway,NYPD,2123,2123
+2024-05,Bronx,Paint / Plaster,HPD,1847,1847
+2024-05,Bronx,Plumbing,HPD,1781,1781
+2024-05,Bronx,Vehicle Noise,NYPD,1469,1469
+2024-05,Bronx,Commercial Noise,NYPD,876,876
+2024-05,Bronx,Abandoned Vehicle,NYPD,741,741
+2024-05,Bronx,Dirty Condition,DSNY,722,722
+2024-05,Bronx,Street Condition,DOT,662,662
+2024-05,Bronx,Water System,DEP,583,583
+2024-05,Bronx,Noise (DEP),DEP,523,523
+2024-05,Brooklyn,Illegal Parking,NYPD,17964,17964
+2024-05,Brooklyn,Residential Noise,NYPD,8503,8503
+2024-05,Brooklyn,Blocked Driveway,NYPD,5196,5196
+2024-05,Brooklyn,Street Noise,NYPD,3762,3762
+2024-05,Brooklyn,Unsanitary Condition,HPD,3042,3042
+2024-05,Brooklyn,Commercial Noise,NYPD,2491,2491
+2024-05,Brooklyn,Abandoned Vehicle,NYPD,2316,2316
+2024-05,Brooklyn,Noise (DEP),DEP,1864,1864
+2024-05,Brooklyn,Dirty Condition,DSNY,1736,1736
+2024-05,Brooklyn,Heat / Hot Water,HPD,1729,1729
+2024-05,Brooklyn,Street Condition,DOT,1677,1677
+2024-05,Brooklyn,Vehicle Noise,NYPD,1589,1589
+2024-05,Brooklyn,Paint / Plaster,HPD,1460,1460
+2024-05,Brooklyn,Plumbing,HPD,1410,1410
+2024-05,Brooklyn,Water System,DEP,1163,1163
+2024-05,Citywide,Illegal Parking,NYPD,46663,46663
+2024-05,Citywide,Residential Noise,NYPD,29848,29672
+2024-05,Citywide,Street Noise,NYPD,15457,15457
+2024-05,Citywide,Blocked Driveway,NYPD,14002,14002
+2024-05,Citywide,Unsanitary Condition,HPD,9566,9566
+2024-05,Citywide,Commercial Noise,NYPD,7162,7162
+2024-05,Citywide,Street Condition,DOT,7147,7147
+2024-05,Citywide,Heat / Hot Water,HPD,6821,6821
+2024-05,Citywide,Vehicle Noise,NYPD,6169,6169
+2024-05,Citywide,Abandoned Vehicle,NYPD,6047,6047
+2024-05,Citywide,Noise (DEP),DEP,5704,5704
+2024-05,Citywide,Paint / Plaster,HPD,5025,5025
+2024-05,Citywide,Plumbing,HPD,4989,4989
+2024-05,Citywide,Dirty Condition,DSNY,4875,4875
+2024-05,Citywide,Water System,DEP,3767,3767
+2024-05,Manhattan,Illegal Parking,NYPD,7312,7312
+2024-05,Manhattan,Residential Noise,NYPD,6610,6610
+2024-05,Manhattan,Street Noise,NYPD,4934,4934
+2024-05,Manhattan,Noise (DEP),DEP,2058,2058
+2024-05,Manhattan,Commercial Noise,NYPD,2003,2003
+2024-05,Manhattan,Heat / Hot Water,HPD,1927,1927
+2024-05,Manhattan,Unsanitary Condition,HPD,1884,1884
+2024-05,Manhattan,Vehicle Noise,NYPD,1389,1389
+2024-05,Manhattan,Street Condition,DOT,1213,1213
+2024-05,Manhattan,Paint / Plaster,HPD,1083,1083
+2024-05,Manhattan,Plumbing,HPD,1082,1082
+2024-05,Manhattan,Dirty Condition,DSNY,1034,1034
+2024-05,Manhattan,Water System,DEP,524,524
+2024-05,Manhattan,Blocked Driveway,NYPD,343,343
+2024-05,Manhattan,Abandoned Vehicle,NYPD,262,262
+2024-05,Queens,Illegal Parking,NYPD,13092,13092
+2024-05,Queens,Residential Noise,NYPD,6662,6662
+2024-05,Queens,Blocked Driveway,NYPD,5942,5942
+2024-05,Queens,Street Condition,DOT,2930,2930
+2024-05,Queens,Street Noise,NYPD,2519,2519
+2024-05,Queens,Abandoned Vehicle,NYPD,2384,2384
+2024-05,Queens,Commercial Noise,NYPD,1623,1623
+2024-05,Queens,Vehicle Noise,NYPD,1593,1593
+2024-05,Queens,Unsanitary Condition,HPD,1371,1371
+2024-05,Queens,Water System,DEP,1157,1157
+2024-05,Queens,Dirty Condition,DSNY,1103,1103
+2024-05,Queens,Noise (DEP),DEP,1079,1079
+2024-05,Queens,Heat / Hot Water,HPD,834,834
+2024-05,Queens,Plumbing,HPD,630,630
+2024-05,Queens,Paint / Plaster,HPD,567,567
+2024-05,Staten Island,Illegal Parking,NYPD,1364,1364
+2024-05,Staten Island,Residential Noise,NYPD,878,878
+2024-05,Staten Island,Street Condition,DOT,656,656
+2024-05,Staten Island,Blocked Driveway,NYPD,398,398
+2024-05,Staten Island,Abandoned Vehicle,NYPD,344,344
+2024-05,Staten Island,Water System,DEP,340,340
+2024-05,Staten Island,Dirty Condition,DSNY,280,280
+2024-05,Staten Island,Noise (DEP),DEP,179,179
+2024-05,Staten Island,Unsanitary Condition,HPD,175,175
+2024-05,Staten Island,Commercial Noise,NYPD,169,169
+2024-05,Staten Island,Street Noise,NYPD,150,150
+2024-05,Staten Island,Vehicle Noise,NYPD,129,129
+2024-05,Staten Island,Plumbing,HPD,86,86
+2024-05,Staten Island,Heat / Hot Water,HPD,81,81
+2024-05,Staten Island,Paint / Plaster,HPD,68,68
+2024-06,Bronx,Street Noise,NYPD,8457,8457
+2024-06,Bronx,Residential Noise,NYPD,8195,6753
+2024-06,Bronx,Illegal Parking,NYPD,6914,6914
+2024-06,Bronx,Unsanitary Condition,HPD,3185,3185
+2024-06,Bronx,Water System,DEP,2858,2858
+2024-06,Bronx,Blocked Driveway,NYPD,2190,2190
+2024-06,Bronx,Paint / Plaster,HPD,1870,1870
+2024-06,Bronx,Vehicle Noise,NYPD,1812,1812
+2024-06,Bronx,Plumbing,HPD,1747,1747
+2024-06,Bronx,Heat / Hot Water,HPD,1175,1175
+2024-06,Bronx,Dirty Condition,DSNY,924,924
+2024-06,Bronx,Street Condition,DOT,770,770
+2024-06,Bronx,Commercial Noise,NYPD,755,755
+2024-06,Bronx,Abandoned Vehicle,NYPD,754,754
+2024-06,Bronx,Noise (DEP),DEP,369,369
+2024-06,Brooklyn,Illegal Parking,NYPD,17370,17370
+2024-06,Brooklyn,Residential Noise,NYPD,8840,8840
+2024-06,Brooklyn,Street Noise,NYPD,5457,5457
+2024-06,Brooklyn,Blocked Driveway,NYPD,5127,5127
+2024-06,Brooklyn,Unsanitary Condition,HPD,3275,3275
+2024-06,Brooklyn,Water System,DEP,2481,2481
+2024-06,Brooklyn,Abandoned Vehicle,NYPD,2377,2377
+2024-06,Brooklyn,Commercial Noise,NYPD,2188,2188
+2024-06,Brooklyn,Dirty Condition,DSNY,2073,2073
+2024-06,Brooklyn,Street Condition,DOT,1894,1894
+2024-06,Brooklyn,Plumbing,HPD,1506,1506
+2024-06,Brooklyn,Paint / Plaster,HPD,1485,1485
+2024-06,Brooklyn,Noise (DEP),DEP,1385,1385
+2024-06,Brooklyn,Vehicle Noise,NYPD,1293,1293
+2024-06,Brooklyn,Heat / Hot Water,HPD,1004,1004
+2024-06,Citywide,Illegal Parking,NYPD,46368,46368
+2024-06,Citywide,Residential Noise,NYPD,31057,29615
+2024-06,Citywide,Street Noise,NYPD,24780,24780
+2024-06,Citywide,Blocked Driveway,NYPD,14076,14076
+2024-06,Citywide,Water System,DEP,10156,10156
+2024-06,Citywide,Unsanitary Condition,HPD,10071,10071
+2024-06,Citywide,Street Condition,DOT,6747,6747
+2024-06,Citywide,Abandoned Vehicle,NYPD,6138,6138
+2024-06,Citywide,Commercial Noise,NYPD,6014,6014
+2024-06,Citywide,Dirty Condition,DSNY,5874,5874
+2024-06,Citywide,Vehicle Noise,NYPD,5195,5195
+2024-06,Citywide,Plumbing,HPD,5106,5106
+2024-06,Citywide,Paint / Plaster,HPD,4983,4983
+2024-06,Citywide,Noise (DEP),DEP,4027,4027
+2024-06,Citywide,Heat / Hot Water,HPD,3514,3514
+2024-06,Manhattan,Street Noise,NYPD,6937,6937
+2024-06,Manhattan,Illegal Parking,NYPD,6761,6761
+2024-06,Manhattan,Residential Noise,NYPD,4787,4787
+2024-06,Manhattan,Unsanitary Condition,HPD,1835,1835
+2024-06,Manhattan,Water System,DEP,1733,1733
+2024-06,Manhattan,Commercial Noise,NYPD,1667,1667
+2024-06,Manhattan,Noise (DEP),DEP,1318,1318
+2024-06,Manhattan,Dirty Condition,DSNY,1239,1239
+2024-06,Manhattan,Vehicle Noise,NYPD,1072,1072
+2024-06,Manhattan,Street Condition,DOT,1020,1020
+2024-06,Manhattan,Plumbing,HPD,971,971
+2024-06,Manhattan,Paint / Plaster,HPD,906,906
+2024-06,Manhattan,Heat / Hot Water,HPD,857,857
+2024-06,Manhattan,Blocked Driveway,NYPD,279,279
+2024-06,Manhattan,Abandoned Vehicle,NYPD,248,248
+2024-06,Queens,Illegal Parking,NYPD,13825,13825
+2024-06,Queens,Residential Noise,NYPD,8000,8000
+2024-06,Queens,Blocked Driveway,NYPD,6072,6072
+2024-06,Queens,Street Noise,NYPD,3614,3614
+2024-06,Queens,Water System,DEP,2696,2696
+2024-06,Queens,Street Condition,DOT,2474,2474
+2024-06,Queens,Abandoned Vehicle,NYPD,2383,2383
+2024-06,Queens,Unsanitary Condition,HPD,1553,1553
+2024-06,Queens,Dirty Condition,DSNY,1287,1287
+2024-06,Queens,Commercial Noise,NYPD,1259,1259
+2024-06,Queens,Vehicle Noise,NYPD,924,924
+2024-06,Queens,Noise (DEP),DEP,813,813
+2024-06,Queens,Plumbing,HPD,797,797
+2024-06,Queens,Paint / Plaster,HPD,618,618
+2024-06,Queens,Heat / Hot Water,HPD,438,438
+2024-06,Staten Island,Illegal Parking,NYPD,1494,1494
+2024-06,Staten Island,Residential Noise,NYPD,1235,1235
+2024-06,Staten Island,Street Condition,DOT,576,576
+2024-06,Staten Island,Blocked Driveway,NYPD,408,408
+2024-06,Staten Island,Water System,DEP,387,387
+2024-06,Staten Island,Abandoned Vehicle,NYPD,375,375
+2024-06,Staten Island,Dirty Condition,DSNY,351,351
+2024-06,Staten Island,Street Noise,NYPD,315,315
+2024-06,Staten Island,Unsanitary Condition,HPD,223,223
+2024-06,Staten Island,Commercial Noise,NYPD,145,145
+2024-06,Staten Island,Noise (DEP),DEP,142,142
+2024-06,Staten Island,Paint / Plaster,HPD,104,104
+2024-06,Staten Island,Vehicle Noise,NYPD,94,94
+2024-06,Staten Island,Plumbing,HPD,85,85
+2024-06,Staten Island,Heat / Hot Water,HPD,40,40
+2024-07,Bronx,Street Noise,NYPD,8380,8380
+2024-07,Bronx,Residential Noise,NYPD,8148,7155
+2024-07,Bronx,Illegal Parking,NYPD,6275,6275
+2024-07,Bronx,Water System,DEP,4515,4515
+2024-07,Bronx,Unsanitary Condition,HPD,3777,3777
+2024-07,Bronx,Plumbing,HPD,2138,2138
+2024-07,Bronx,Paint / Plaster,HPD,2084,2084
+2024-07,Bronx,Blocked Driveway,NYPD,2066,2066
+2024-07,Bronx,Vehicle Noise,NYPD,1526,1526
+2024-07,Bronx,Dirty Condition,DSNY,1081,1081
+2024-07,Bronx,Heat / Hot Water,HPD,1054,1054
+2024-07,Bronx,Abandoned Vehicle,NYPD,744,744
+2024-07,Bronx,Commercial Noise,NYPD,695,695
+2024-07,Bronx,Street Condition,DOT,553,553
+2024-07,Bronx,Noise (DEP),DEP,378,378
+2024-07,Brooklyn,Illegal Parking,NYPD,14708,14708
+2024-07,Brooklyn,Residential Noise,NYPD,7551,7551
+2024-07,Brooklyn,Street Noise,NYPD,5015,5015
+2024-07,Brooklyn,Blocked Driveway,NYPD,4707,4707
+2024-07,Brooklyn,Unsanitary Condition,HPD,3532,3532
+2024-07,Brooklyn,Dirty Condition,DSNY,2212,2212
+2024-07,Brooklyn,Water System,DEP,2210,2210
+2024-07,Brooklyn,Abandoned Vehicle,NYPD,2139,2139
+2024-07,Brooklyn,Street Condition,DOT,1903,1903
+2024-07,Brooklyn,Commercial Noise,NYPD,1689,1689
+2024-07,Brooklyn,Plumbing,HPD,1685,1685
+2024-07,Brooklyn,Paint / Plaster,HPD,1673,1673
+2024-07,Brooklyn,Noise (DEP),DEP,1204,1204
+2024-07,Brooklyn,Vehicle Noise,NYPD,1019,1019
+2024-07,Brooklyn,Heat / Hot Water,HPD,926,926
+2024-07,Citywide,Illegal Parking,NYPD,39868,39868
+2024-07,Citywide,Residential Noise,NYPD,27139,26146
+2024-07,Citywide,Street Noise,NYPD,22539,22539
+2024-07,Citywide,Blocked Driveway,NYPD,13117,13117
+2024-07,Citywide,Water System,DEP,11533,11533
+2024-07,Citywide,Unsanitary Condition,HPD,11493,11493
+2024-07,Citywide,Dirty Condition,DSNY,6523,6523
+2024-07,Citywide,Abandoned Vehicle,NYPD,6097,6097
+2024-07,Citywide,Street Condition,DOT,6091,6091
+2024-07,Citywide,Plumbing,HPD,5796,5796
+2024-07,Citywide,Paint / Plaster,HPD,5576,5576
+2024-07,Citywide,Commercial Noise,NYPD,4655,4655
+2024-07,Citywide,Vehicle Noise,NYPD,4085,4085
+2024-07,Citywide,Noise (DEP),DEP,3468,3468
+2024-07,Citywide,Heat / Hot Water,HPD,3379,3379
+2024-07,Manhattan,Street Noise,NYPD,6025,6025
+2024-07,Manhattan,Illegal Parking,NYPD,5601,5601
+2024-07,Manhattan,Residential Noise,NYPD,4369,4369
+2024-07,Manhattan,Water System,DEP,2359,2359
+2024-07,Manhattan,Unsanitary Condition,HPD,2178,2178
+2024-07,Manhattan,Dirty Condition,DSNY,1364,1364
+2024-07,Manhattan,Commercial Noise,NYPD,1324,1324
+2024-07,Manhattan,Noise (DEP),DEP,1111,1111
+2024-07,Manhattan,Plumbing,HPD,1078,1078
+2024-07,Manhattan,Paint / Plaster,HPD,1066,1066
+2024-07,Manhattan,Street Condition,DOT,991,991
+2024-07,Manhattan,Heat / Hot Water,HPD,921,921
+2024-07,Manhattan,Vehicle Noise,NYPD,779,779
+2024-07,Manhattan,Blocked Driveway,NYPD,289,289
+2024-07,Manhattan,Abandoned Vehicle,NYPD,195,195
+2024-07,Queens,Illegal Parking,NYPD,12038,12038
+2024-07,Queens,Residential Noise,NYPD,6203,6203
+2024-07,Queens,Blocked Driveway,NYPD,5712,5712
+2024-07,Queens,Street Noise,NYPD,2841,2841
+2024-07,Queens,Abandoned Vehicle,NYPD,2536,2536
+2024-07,Queens,Street Condition,DOT,2156,2156
+2024-07,Queens,Water System,DEP,2089,2089
+2024-07,Queens,Unsanitary Condition,HPD,1724,1724
+2024-07,Queens,Dirty Condition,DSNY,1508,1508
+2024-07,Queens,Commercial Noise,NYPD,845,845
+2024-07,Queens,Plumbing,HPD,766,766
+2024-07,Queens,Vehicle Noise,NYPD,696,696
+2024-07,Queens,Noise (DEP),DEP,679,679
+2024-07,Queens,Paint / Plaster,HPD,678,678
+2024-07,Queens,Heat / Hot Water,HPD,397,397
+2024-07,Staten Island,Illegal Parking,NYPD,1240,1240
+2024-07,Staten Island,Residential Noise,NYPD,867,867
+2024-07,Staten Island,Abandoned Vehicle,NYPD,483,483
+2024-07,Staten Island,Street Condition,DOT,481,481
+2024-07,Staten Island,Water System,DEP,357,357
+2024-07,Staten Island,Dirty Condition,DSNY,355,355
+2024-07,Staten Island,Blocked Driveway,NYPD,343,343
+2024-07,Staten Island,Unsanitary Condition,HPD,282,282
+2024-07,Staten Island,Street Noise,NYPD,277,277
+2024-07,Staten Island,Plumbing,HPD,129,129
+2024-07,Staten Island,Commercial Noise,NYPD,102,102
+2024-07,Staten Island,Noise (DEP),DEP,96,96
+2024-07,Staten Island,Heat / Hot Water,HPD,81,81
+2024-07,Staten Island,Paint / Plaster,HPD,75,75
+2024-07,Staten Island,Vehicle Noise,NYPD,65,65
+2024-08,Bronx,Residential Noise,NYPD,8207,6434
+2024-08,Bronx,Street Noise,NYPD,6370,6370
+2024-08,Bronx,Illegal Parking,NYPD,5784,5784
+2024-08,Bronx,Unsanitary Condition,HPD,4004,4004
+2024-08,Bronx,Paint / Plaster,HPD,2291,2291
+2024-08,Bronx,Blocked Driveway,NYPD,2000,2000
+2024-08,Bronx,Plumbing,HPD,1935,1935
+2024-08,Bronx,Water System,DEP,1850,1850
+2024-08,Bronx,Vehicle Noise,NYPD,1308,1308
+2024-08,Bronx,Dirty Condition,DSNY,1195,1195
+2024-08,Bronx,Heat / Hot Water,HPD,1087,1087
+2024-08,Bronx,Abandoned Vehicle,NYPD,724,724
+2024-08,Bronx,Street Condition,DOT,632,632
+2024-08,Bronx,Commercial Noise,NYPD,615,615
+2024-08,Bronx,Noise (DEP),DEP,443,443
+2024-08,Brooklyn,Illegal Parking,NYPD,13940,13940
+2024-08,Brooklyn,Residential Noise,NYPD,7652,7652
+2024-08,Brooklyn,Street Noise,NYPD,5130,5130
+2024-08,Brooklyn,Blocked Driveway,NYPD,4364,4364
+2024-08,Brooklyn,Unsanitary Condition,HPD,3773,3773
+2024-08,Brooklyn,Dirty Condition,DSNY,2161,2161
+2024-08,Brooklyn,Abandoned Vehicle,NYPD,2140,2140
+2024-08,Brooklyn,Water System,DEP,1981,1981
+2024-08,Brooklyn,Paint / Plaster,HPD,1708,1708
+2024-08,Brooklyn,Commercial Noise,NYPD,1703,1703
+2024-08,Brooklyn,Street Condition,DOT,1592,1592
+2024-08,Brooklyn,Plumbing,HPD,1582,1582
+2024-08,Brooklyn,Noise (DEP),DEP,1289,1289
+2024-08,Brooklyn,Vehicle Noise,NYPD,1153,1153
+2024-08,Brooklyn,Heat / Hot Water,HPD,763,763
+2024-08,Citywide,Illegal Parking,NYPD,38506,38506
+2024-08,Citywide,Residential Noise,NYPD,26797,25024
+2024-08,Citywide,Street Noise,NYPD,20595,20595
+2024-08,Citywide,Blocked Driveway,NYPD,12422,12422
+2024-08,Citywide,Unsanitary Condition,HPD,12392,12392
+2024-08,Citywide,Water System,DEP,6892,6892
+2024-08,Citywide,Dirty Condition,DSNY,6365,6365
+2024-08,Citywide,Paint / Plaster,HPD,6129,6129
+2024-08,Citywide,Abandoned Vehicle,NYPD,6070,6070
+2024-08,Citywide,Street Condition,DOT,5608,5608
+2024-08,Citywide,Plumbing,HPD,5432,5432
+2024-08,Citywide,Commercial Noise,NYPD,5203,5203
+2024-08,Citywide,Vehicle Noise,NYPD,4318,4318
+2024-08,Citywide,Noise (DEP),DEP,4030,4030
+2024-08,Citywide,Heat / Hot Water,HPD,3105,3105
+2024-08,Manhattan,Street Noise,NYPD,6089,6089
+2024-08,Manhattan,Illegal Parking,NYPD,5578,5578
+2024-08,Manhattan,Residential Noise,NYPD,4046,4046
+2024-08,Manhattan,Unsanitary Condition,HPD,2452,2452
+2024-08,Manhattan,Commercial Noise,NYPD,1847,1847
+2024-08,Manhattan,Paint / Plaster,HPD,1364,1364
+2024-08,Manhattan,Noise (DEP),DEP,1344,1344
+2024-08,Manhattan,Dirty Condition,DSNY,1322,1322
+2024-08,Manhattan,Water System,DEP,1225,1225
+2024-08,Manhattan,Plumbing,HPD,1123,1123
+2024-08,Manhattan,Vehicle Noise,NYPD,912,912
+2024-08,Manhattan,Street Condition,DOT,895,895
+2024-08,Manhattan,Heat / Hot Water,HPD,808,808
+2024-08,Manhattan,Blocked Driveway,NYPD,368,368
+2024-08,Manhattan,Abandoned Vehicle,NYPD,228,228
+2024-08,Queens,Illegal Parking,NYPD,11984,11984
+2024-08,Queens,Residential Noise,NYPD,6042,6042
+2024-08,Queens,Blocked Driveway,NYPD,5385,5385
+2024-08,Queens,Street Noise,NYPD,2780,2780
+2024-08,Queens,Abandoned Vehicle,NYPD,2560,2560
+2024-08,Queens,Street Condition,DOT,1990,1990
+2024-08,Queens,Unsanitary Condition,HPD,1855,1855
+2024-08,Queens,Water System,DEP,1521,1521
+2024-08,Queens,Dirty Condition,DSNY,1374,1374
+2024-08,Queens,Commercial Noise,NYPD,901,901
+2024-08,Queens,Vehicle Noise,NYPD,846,846
+2024-08,Queens,Noise (DEP),DEP,829,829
+2024-08,Queens,Plumbing,HPD,681,681
+2024-08,Queens,Paint / Plaster,HPD,677,677
+2024-08,Queens,Heat / Hot Water,HPD,403,403
+2024-08,Staten Island,Illegal Parking,NYPD,1216,1216
+2024-08,Staten Island,Residential Noise,NYPD,849,849
+2024-08,Staten Island,Street Condition,DOT,488,488
+2024-08,Staten Island,Abandoned Vehicle,NYPD,418,418
+2024-08,Staten Island,Dirty Condition,DSNY,313,313
+2024-08,Staten Island,Water System,DEP,313,313
+2024-08,Staten Island,Unsanitary Condition,HPD,308,308
+2024-08,Staten Island,Blocked Driveway,NYPD,305,305
+2024-08,Staten Island,Street Noise,NYPD,226,226
+2024-08,Staten Island,Commercial Noise,NYPD,137,137
+2024-08,Staten Island,Noise (DEP),DEP,124,124
+2024-08,Staten Island,Plumbing,HPD,111,111
+2024-08,Staten Island,Vehicle Noise,NYPD,99,99
+2024-08,Staten Island,Paint / Plaster,HPD,89,89
+2024-08,Staten Island,Heat / Hot Water,HPD,44,44
+2024-09,Bronx,Residential Noise,NYPD,22659,6754
+2024-09,Bronx,Illegal Parking,NYPD,6367,6367
+2024-09,Bronx,Street Noise,NYPD,5846,5846
+2024-09,Bronx,Unsanitary Condition,HPD,3689,3689
+2024-09,Bronx,Blocked Driveway,NYPD,2237,2237
+2024-09,Bronx,Paint / Plaster,HPD,2002,2002
+2024-09,Bronx,Plumbing,HPD,1932,1932
+2024-09,Bronx,Vehicle Noise,NYPD,1259,1259
+2024-09,Bronx,Heat / Hot Water,HPD,1227,1227
+2024-09,Bronx,Dirty Condition,DSNY,1201,1201
+2024-09,Bronx,Abandoned Vehicle,NYPD,807,807
+2024-09,Bronx,Commercial Noise,NYPD,749,749
+2024-09,Bronx,Water System,DEP,707,707
+2024-09,Bronx,Noise (DEP),DEP,499,499
+2024-09,Bronx,Street Condition,DOT,439,439
+2024-09,Brooklyn,Illegal Parking,NYPD,17838,17838
+2024-09,Brooklyn,Residential Noise,NYPD,9028,9028
+2024-09,Brooklyn,Blocked Driveway,NYPD,6072,6072
+2024-09,Brooklyn,Street Noise,NYPD,5879,5879
+2024-09,Brooklyn,Unsanitary Condition,HPD,3348,3348
+2024-09,Brooklyn,Dirty Condition,DSNY,2362,2362
+2024-09,Brooklyn,Commercial Noise,NYPD,2309,2309
+2024-09,Brooklyn,Abandoned Vehicle,NYPD,2299,2299
+2024-09,Brooklyn,Noise (DEP),DEP,1673,1673
+2024-09,Brooklyn,Plumbing,HPD,1510,1510
+2024-09,Brooklyn,Street Condition,DOT,1462,1462
+2024-09,Brooklyn,Vehicle Noise,NYPD,1458,1458
+2024-09,Brooklyn,Paint / Plaster,HPD,1400,1400
+2024-09,Brooklyn,Water System,DEP,1348,1348
+2024-09,Brooklyn,Heat / Hot Water,HPD,771,771
+2024-09,Citywide,Illegal Parking,NYPD,45809,45809
+2024-09,Citywide,Residential Noise,NYPD,45560,29655
+2024-09,Citywide,Street Noise,NYPD,21664,21664
+2024-09,Citywide,Blocked Driveway,NYPD,15333,15333
+2024-09,Citywide,Unsanitary Condition,HPD,11226,11226
+2024-09,Citywide,Commercial Noise,NYPD,7269,7269
+2024-09,Citywide,Dirty Condition,DSNY,6878,6878
+2024-09,Citywide,Abandoned Vehicle,NYPD,6289,6289
+2024-09,Citywide,Noise (DEP),DEP,5549,5549
+2024-09,Citywide,Paint / Plaster,HPD,5265,5265
+2024-09,Citywide,Plumbing,HPD,5222,5222
+2024-09,Citywide,Street Condition,DOT,5101,5101
+2024-09,Citywide,Vehicle Noise,NYPD,4840,4840
+2024-09,Citywide,Water System,DEP,4376,4376
+2024-09,Citywide,Heat / Hot Water,HPD,3350,3350
+2024-09,Manhattan,Illegal Parking,NYPD,6835,6835
+2024-09,Manhattan,Street Noise,NYPD,6579,6579
+2024-09,Manhattan,Residential Noise,NYPD,5574,5574
+2024-09,Manhattan,Commercial Noise,NYPD,2569,2569
+2024-09,Manhattan,Unsanitary Condition,HPD,2300,2300
+2024-09,Manhattan,Noise (DEP),DEP,1815,1815
+2024-09,Manhattan,Dirty Condition,DSNY,1439,1439
+2024-09,Manhattan,Paint / Plaster,HPD,1159,1159
+2024-09,Manhattan,Plumbing,HPD,1056,1056
+2024-09,Manhattan,Vehicle Noise,NYPD,1050,1050
+2024-09,Manhattan,Street Condition,DOT,974,974
+2024-09,Manhattan,Heat / Hot Water,HPD,949,949
+2024-09,Manhattan,Water System,DEP,623,623
+2024-09,Manhattan,Blocked Driveway,NYPD,446,446
+2024-09,Manhattan,Abandoned Vehicle,NYPD,287,287
+2024-09,Queens,Illegal Parking,NYPD,13458,13458
+2024-09,Queens,Residential Noise,NYPD,7373,7373
+2024-09,Queens,Blocked Driveway,NYPD,6195,6195
+2024-09,Queens,Street Noise,NYPD,3140,3140
+2024-09,Queens,Abandoned Vehicle,NYPD,2469,2469
+2024-09,Queens,Street Condition,DOT,1789,1789
+2024-09,Queens,Unsanitary Condition,HPD,1620,1620
+2024-09,Queens,Commercial Noise,NYPD,1489,1489
+2024-09,Queens,Dirty Condition,DSNY,1469,1469
+2024-09,Queens,Noise (DEP),DEP,1398,1398
+2024-09,Queens,Water System,DEP,1318,1318
+2024-09,Queens,Vehicle Noise,NYPD,986,986
+2024-09,Queens,Plumbing,HPD,620,620
+2024-09,Queens,Paint / Plaster,HPD,616,616
+2024-09,Queens,Heat / Hot Water,HPD,355,355
+2024-09,Staten Island,Illegal Parking,NYPD,1306,1306
+2024-09,Staten Island,Residential Noise,NYPD,925,925
+2024-09,Staten Island,Abandoned Vehicle,NYPD,425,425
+2024-09,Staten Island,Street Condition,DOT,422,422
+2024-09,Staten Island,Dirty Condition,DSNY,406,406
+2024-09,Staten Island,Blocked Driveway,NYPD,383,383
+2024-09,Staten Island,Water System,DEP,380,380
+2024-09,Staten Island,Unsanitary Condition,HPD,269,269
+2024-09,Staten Island,Street Noise,NYPD,219,219
+2024-09,Staten Island,Noise (DEP),DEP,164,164
+2024-09,Staten Island,Commercial Noise,NYPD,153,153
+2024-09,Staten Island,Plumbing,HPD,104,104
+2024-09,Staten Island,Paint / Plaster,HPD,88,88
+2024-09,Staten Island,Vehicle Noise,NYPD,87,87
+2024-09,Staten Island,Heat / Hot Water,HPD,48,48
+2024-10,Bronx,Residential Noise,NYPD,16015,7606
+2024-10,Bronx,Heat / Hot Water,HPD,6355,6355
+2024-10,Bronx,Illegal Parking,NYPD,6101,6101
+2024-10,Bronx,Street Noise,NYPD,4125,4125
+2024-10,Bronx,Unsanitary Condition,HPD,3525,3525
+2024-10,Bronx,Blocked Driveway,NYPD,2111,2111
+2024-10,Bronx,Paint / Plaster,HPD,1917,1917
+2024-10,Bronx,Plumbing,HPD,1881,1881
+2024-10,Bronx,Dirty Condition,DSNY,1000,1000
+2024-10,Bronx,Vehicle Noise,NYPD,969,969
+2024-10,Bronx,Abandoned Vehicle,NYPD,821,821
+2024-10,Bronx,Commercial Noise,NYPD,742,742
+2024-10,Bronx,Water System,DEP,700,700
+2024-10,Bronx,Noise (DEP),DEP,453,453
+2024-10,Bronx,Street Condition,DOT,371,371
+2024-10,Brooklyn,Illegal Parking,NYPD,16194,16194
+2024-10,Brooklyn,Residential Noise,NYPD,9316,9316
+2024-10,Brooklyn,Blocked Driveway,NYPD,5732,5732
+2024-10,Brooklyn,Heat / Hot Water,HPD,5483,5483
+2024-10,Brooklyn,Street Noise,NYPD,4698,4698
+2024-10,Brooklyn,Unsanitary Condition,HPD,3257,3257
+2024-10,Brooklyn,Commercial Noise,NYPD,2144,2144
+2024-10,Brooklyn,Abandoned Vehicle,NYPD,1985,1985
+2024-10,Brooklyn,Dirty Condition,DSNY,1844,1844
+2024-10,Brooklyn,Noise (DEP),DEP,1625,1625
+2024-10,Brooklyn,Plumbing,HPD,1584,1584
+2024-10,Brooklyn,Paint / Plaster,HPD,1492,1492
+2024-10,Brooklyn,Vehicle Noise,NYPD,1182,1182
+2024-10,Brooklyn,Water System,DEP,1133,1133
+2024-10,Brooklyn,Street Condition,DOT,1039,1039
+2024-10,Citywide,Illegal Parking,NYPD,42959,42959
+2024-10,Citywide,Residential Noise,NYPD,38628,30219
+2024-10,Citywide,Heat / Hot Water,HPD,19650,19650
+2024-10,Citywide,Street Noise,NYPD,18281,18281
+2024-10,Citywide,Blocked Driveway,NYPD,14635,14635
+2024-10,Citywide,Unsanitary Condition,HPD,10600,10600
+2024-10,Citywide,Commercial Noise,NYPD,6607,6607
+2024-10,Citywide,Abandoned Vehicle,NYPD,6084,6084
+2024-10,Citywide,Noise (DEP),DEP,5580,5580
+2024-10,Citywide,Dirty Condition,DSNY,5524,5524
+2024-10,Citywide,Plumbing,HPD,5318,5318
+2024-10,Citywide,Paint / Plaster,HPD,5137,5137
+2024-10,Citywide,Water System,DEP,4469,4469
+2024-10,Citywide,Vehicle Noise,NYPD,4284,4284
+2024-10,Citywide,Street Condition,DOT,4260,4260
+2024-10,Manhattan,Illegal Parking,NYPD,6675,6675
+2024-10,Manhattan,Street Noise,NYPD,6205,6205
+2024-10,Manhattan,Residential Noise,NYPD,5895,5895
+2024-10,Manhattan,Heat / Hot Water,HPD,5092,5092
+2024-10,Manhattan,Commercial Noise,NYPD,2314,2314
+2024-10,Manhattan,Unsanitary Condition,HPD,2156,2156
+2024-10,Manhattan,Noise (DEP),DEP,2151,2151
+2024-10,Manhattan,Dirty Condition,DSNY,1142,1142
+2024-10,Manhattan,Plumbing,HPD,1141,1141
+2024-10,Manhattan,Vehicle Noise,NYPD,1092,1092
+2024-10,Manhattan,Paint / Plaster,HPD,1058,1058
+2024-10,Manhattan,Street Condition,DOT,1021,1021
+2024-10,Manhattan,Water System,DEP,649,649
+2024-10,Manhattan,Blocked Driveway,NYPD,409,409
+2024-10,Manhattan,Abandoned Vehicle,NYPD,313,313
+2024-10,Queens,Illegal Parking,NYPD,12663,12663
+2024-10,Queens,Residential Noise,NYPD,6286,6286
+2024-10,Queens,Blocked Driveway,NYPD,6024,6024
+2024-10,Queens,Street Noise,NYPD,3050,3050
+2024-10,Queens,Abandoned Vehicle,NYPD,2538,2538
+2024-10,Queens,Heat / Hot Water,HPD,2532,2532
+2024-10,Queens,Water System,DEP,1563,1563
+2024-10,Queens,Unsanitary Condition,HPD,1437,1437
+2024-10,Queens,Street Condition,DOT,1422,1422
+2024-10,Queens,Commercial Noise,NYPD,1274,1274
+2024-10,Queens,Dirty Condition,DSNY,1237,1237
+2024-10,Queens,Noise (DEP),DEP,1174,1174
+2024-10,Queens,Vehicle Noise,NYPD,966,966
+2024-10,Queens,Plumbing,HPD,611,611
+2024-10,Queens,Paint / Plaster,HPD,595,595
+2024-10,Staten Island,Illegal Parking,NYPD,1326,1326
+2024-10,Staten Island,Residential Noise,NYPD,1114,1114
+2024-10,Staten Island,Abandoned Vehicle,NYPD,424,424
+2024-10,Staten Island,Water System,DEP,423,423
+2024-10,Staten Island,Street Condition,DOT,403,403
+2024-10,Staten Island,Blocked Driveway,NYPD,357,357
+2024-10,Staten Island,Dirty Condition,DSNY,301,301
+2024-10,Staten Island,Unsanitary Condition,HPD,225,225
+2024-10,Staten Island,Street Noise,NYPD,203,203
+2024-10,Staten Island,Heat / Hot Water,HPD,188,188
+2024-10,Staten Island,Noise (DEP),DEP,177,177
+2024-10,Staten Island,Commercial Noise,NYPD,133,133
+2024-10,Staten Island,Plumbing,HPD,101,101
+2024-10,Staten Island,Paint / Plaster,HPD,75,75
+2024-10,Staten Island,Vehicle Noise,NYPD,75,75
+2024-11,Bronx,Residential Noise,NYPD,19587,7086
+2024-11,Bronx,Heat / Hot Water,HPD,13709,13709
+2024-11,Bronx,Illegal Parking,NYPD,5685,5685
+2024-11,Bronx,Unsanitary Condition,HPD,3207,3207
+2024-11,Bronx,Blocked Driveway,NYPD,2307,2307
+2024-11,Bronx,Plumbing,HPD,1939,1939
+2024-11,Bronx,Paint / Plaster,HPD,1775,1775
+2024-11,Bronx,Street Noise,NYPD,1765,1765
+2024-11,Bronx,Water System,DEP,963,963
+2024-11,Bronx,Dirty Condition,DSNY,685,685
+2024-11,Bronx,Abandoned Vehicle,NYPD,573,573
+2024-11,Bronx,Commercial Noise,NYPD,482,482
+2024-11,Bronx,Vehicle Noise,NYPD,451,451
+2024-11,Bronx,Noise (DEP),DEP,425,425
+2024-11,Bronx,Street Condition,DOT,376,376
+2024-11,Brooklyn,Illegal Parking,NYPD,15835,15835
+2024-11,Brooklyn,Heat / Hot Water,HPD,10860,10860
+2024-11,Brooklyn,Residential Noise,NYPD,8001,8001
+2024-11,Brooklyn,Blocked Driveway,NYPD,5754,5754
+2024-11,Brooklyn,Unsanitary Condition,HPD,2660,2660
+2024-11,Brooklyn,Street Noise,NYPD,2356,2356
+2024-11,Brooklyn,Commercial Noise,NYPD,1753,1753
+2024-11,Brooklyn,Abandoned Vehicle,NYPD,1715,1715
+2024-11,Brooklyn,Plumbing,HPD,1465,1465
+2024-11,Brooklyn,Noise (DEP),DEP,1392,1392
+2024-11,Brooklyn,Dirty Condition,DSNY,1374,1374
+2024-11,Brooklyn,Paint / Plaster,HPD,1321,1321
+2024-11,Brooklyn,Water System,DEP,1281,1281
+2024-11,Brooklyn,Street Condition,DOT,1052,1052
+2024-11,Brooklyn,Vehicle Noise,NYPD,980,980
+2024-11,Citywide,Illegal Parking,NYPD,39784,39784
+2024-11,Citywide,Heat / Hot Water,HPD,39368,39368
+2024-11,Citywide,Residential Noise,NYPD,39103,26602
+2024-11,Citywide,Blocked Driveway,NYPD,15239,15239
+2024-11,Citywide,Street Noise,NYPD,9256,9256
+2024-11,Citywide,Unsanitary Condition,HPD,9194,9194
+2024-11,Citywide,Plumbing,HPD,5302,5302
+2024-11,Citywide,Commercial Noise,NYPD,5079,5079
+2024-11,Citywide,Abandoned Vehicle,NYPD,4900,4900
+2024-11,Citywide,Water System,DEP,4853,4853
+2024-11,Citywide,Paint / Plaster,HPD,4623,4623
+2024-11,Citywide,Noise (DEP),DEP,4573,4573
+2024-11,Citywide,Dirty Condition,DSNY,4226,4226
+2024-11,Citywide,Street Condition,DOT,3630,3630
+2024-11,Citywide,Vehicle Noise,NYPD,2901,2901
+2024-11,Manhattan,Heat / Hot Water,HPD,8905,8905
+2024-11,Manhattan,Residential Noise,NYPD,5684,5684
+2024-11,Manhattan,Illegal Parking,NYPD,5275,5275
+2024-11,Manhattan,Street Noise,NYPD,3535,3535
+2024-11,Manhattan,Unsanitary Condition,HPD,1817,1817
+2024-11,Manhattan,Noise (DEP),DEP,1775,1775
+2024-11,Manhattan,Commercial Noise,NYPD,1754,1754
+2024-11,Manhattan,Plumbing,HPD,1202,1202
+2024-11,Manhattan,Dirty Condition,DSNY,1075,1075
+2024-11,Manhattan,Paint / Plaster,HPD,909,909
+2024-11,Manhattan,Vehicle Noise,NYPD,803,803
+2024-11,Manhattan,Water System,DEP,726,726
+2024-11,Manhattan,Street Condition,DOT,660,660
+2024-11,Manhattan,Blocked Driveway,NYPD,460,460
+2024-11,Manhattan,Abandoned Vehicle,NYPD,284,284
+2024-11,Queens,Illegal Parking,NYPD,11777,11777
+2024-11,Queens,Blocked Driveway,NYPD,6314,6314
+2024-11,Queens,Heat / Hot Water,HPD,5528,5528
+2024-11,Queens,Residential Noise,NYPD,5123,5123
+2024-11,Queens,Abandoned Vehicle,NYPD,2013,2013
+2024-11,Queens,Street Noise,NYPD,1478,1478
+2024-11,Queens,Unsanitary Condition,HPD,1310,1310
+2024-11,Queens,Street Condition,DOT,1231,1231
+2024-11,Queens,Water System,DEP,1216,1216
+2024-11,Queens,Commercial Noise,NYPD,989,989
+2024-11,Queens,Dirty Condition,DSNY,881,881
+2024-11,Queens,Noise (DEP),DEP,834,834
+2024-11,Queens,Vehicle Noise,NYPD,608,608
+2024-11,Queens,Plumbing,HPD,568,568
+2024-11,Queens,Paint / Plaster,HPD,544,544
+2024-11,Staten Island,Illegal Parking,NYPD,1210,1210
+2024-11,Staten Island,Residential Noise,NYPD,708,708
+2024-11,Staten Island,Water System,DEP,665,665
+2024-11,Staten Island,Blocked Driveway,NYPD,404,404
+2024-11,Staten Island,Heat / Hot Water,HPD,366,366
+2024-11,Staten Island,Abandoned Vehicle,NYPD,315,315
+2024-11,Staten Island,Street Condition,DOT,307,307
+2024-11,Staten Island,Dirty Condition,DSNY,210,210
+2024-11,Staten Island,Unsanitary Condition,HPD,200,200
+2024-11,Staten Island,Noise (DEP),DEP,147,147
+2024-11,Staten Island,Plumbing,HPD,128,128
+2024-11,Staten Island,Street Noise,NYPD,122,122
+2024-11,Staten Island,Commercial Noise,NYPD,101,101
+2024-11,Staten Island,Paint / Plaster,HPD,74,74
+2024-11,Staten Island,Vehicle Noise,NYPD,59,59
+2024-12,Bronx,Residential Noise,NYPD,28249,7634
+2024-12,Bronx,Heat / Hot Water,HPD,23463,23463
+2024-12,Bronx,Illegal Parking,NYPD,5272,5272
+2024-12,Bronx,Unsanitary Condition,HPD,3264,3264
+2024-12,Bronx,Plumbing,HPD,2301,2301
+2024-12,Bronx,Blocked Driveway,NYPD,2275,2275
+2024-12,Bronx,Paint / Plaster,HPD,1925,1925
+2024-12,Bronx,Street Condition,DOT,788,788
+2024-12,Bronx,Street Noise,NYPD,726,726
+2024-12,Bronx,Water System,DEP,626,626
+2024-12,Bronx,Dirty Condition,DSNY,540,540
+2024-12,Bronx,Abandoned Vehicle,NYPD,497,497
+2024-12,Bronx,Commercial Noise,NYPD,431,431
+2024-12,Bronx,Noise (DEP),DEP,404,404
+2024-12,Bronx,Vehicle Noise,NYPD,267,267
+2024-12,Brooklyn,Illegal Parking,NYPD,16526,16526
+2024-12,Brooklyn,Heat / Hot Water,HPD,15843,15843
+2024-12,Brooklyn,Residential Noise,NYPD,7792,7792
+2024-12,Brooklyn,Blocked Driveway,NYPD,5589,5589
+2024-12,Brooklyn,Unsanitary Condition,HPD,2763,2763
+2024-12,Brooklyn,Water System,DEP,2366,2366
+2024-12,Brooklyn,Plumbing,HPD,1889,1889
+2024-12,Brooklyn,Abandoned Vehicle,NYPD,1810,1810
+2024-12,Brooklyn,Street Condition,DOT,1667,1667
+2024-12,Brooklyn,Commercial Noise,NYPD,1560,1560
+2024-12,Brooklyn,Paint / Plaster,HPD,1488,1488
+2024-12,Brooklyn,Street Noise,NYPD,1152,1152
+2024-12,Brooklyn,Dirty Condition,DSNY,1136,1136
+2024-12,Brooklyn,Noise (DEP),DEP,1088,1088
+2024-12,Brooklyn,Vehicle Noise,NYPD,868,868
+2024-12,Citywide,Heat / Hot Water,HPD,62918,62918
+2024-12,Citywide,Residential Noise,NYPD,47405,26790
+2024-12,Citywide,Illegal Parking,NYPD,39971,39971
+2024-12,Citywide,Blocked Driveway,NYPD,15256,15256
+2024-12,Citywide,Unsanitary Condition,HPD,9318,9318
+2024-12,Citywide,Plumbing,HPD,6427,6427
+2024-12,Citywide,Water System,DEP,5655,5655
+2024-12,Citywide,Street Condition,DOT,5225,5225
+2024-12,Citywide,Paint / Plaster,HPD,4990,4990
+2024-12,Citywide,Abandoned Vehicle,NYPD,4920,4920
+2024-12,Citywide,Street Noise,NYPD,4887,4887
+2024-12,Citywide,Commercial Noise,NYPD,4813,4813
+2024-12,Citywide,Noise (DEP),DEP,3930,3930
+2024-12,Citywide,Dirty Condition,DSNY,3535,3535
+2024-12,Citywide,Vehicle Noise,NYPD,2426,2426
+2024-12,Manhattan,Heat / Hot Water,HPD,14289,14289
+2024-12,Manhattan,Residential Noise,NYPD,5878,5878
+2024-12,Manhattan,Illegal Parking,NYPD,5081,5081
+2024-12,Manhattan,Street Noise,NYPD,2199,2199
+2024-12,Manhattan,Commercial Noise,NYPD,1776,1776
+2024-12,Manhattan,Unsanitary Condition,HPD,1697,1697
+2024-12,Manhattan,Noise (DEP),DEP,1475,1475
+2024-12,Manhattan,Plumbing,HPD,1367,1367
+2024-12,Manhattan,Paint / Plaster,HPD,954,954
+2024-12,Manhattan,Dirty Condition,DSNY,854,854
+2024-12,Manhattan,Vehicle Noise,NYPD,737,737
+2024-12,Manhattan,Street Condition,DOT,662,662
+2024-12,Manhattan,Water System,DEP,473,473
+2024-12,Manhattan,Blocked Driveway,NYPD,376,376
+2024-12,Manhattan,Abandoned Vehicle,NYPD,240,240
+2024-12,Queens,Illegal Parking,NYPD,11934,11934
+2024-12,Queens,Heat / Hot Water,HPD,8596,8596
+2024-12,Queens,Blocked Driveway,NYPD,6597,6597
+2024-12,Queens,Residential Noise,NYPD,4909,4909
+2024-12,Queens,Abandoned Vehicle,NYPD,2031,2031
+2024-12,Queens,Water System,DEP,1671,1671
+2024-12,Queens,Street Condition,DOT,1641,1641
+2024-12,Queens,Unsanitary Condition,HPD,1393,1393
+2024-12,Queens,Commercial Noise,NYPD,953,953
+2024-12,Queens,Noise (DEP),DEP,858,858
+2024-12,Queens,Plumbing,HPD,754,754
+2024-12,Queens,Street Noise,NYPD,742,742
+2024-12,Queens,Dirty Condition,DSNY,704,704
+2024-12,Queens,Paint / Plaster,HPD,558,558
+2024-12,Queens,Vehicle Noise,NYPD,490,490
+2024-12,Staten Island,Illegal Parking,NYPD,1157,1157
+2024-12,Staten Island,Heat / Hot Water,HPD,727,727
+2024-12,Staten Island,Residential Noise,NYPD,576,576
+2024-12,Staten Island,Water System,DEP,517,517
+2024-12,Staten Island,Street Condition,DOT,459,459
+2024-12,Staten Island,Blocked Driveway,NYPD,419,419
+2024-12,Staten Island,Abandoned Vehicle,NYPD,342,342
+2024-12,Staten Island,Dirty Condition,DSNY,299,299
+2024-12,Staten Island,Unsanitary Condition,HPD,201,201
+2024-12,Staten Island,Plumbing,HPD,116,116
+2024-12,Staten Island,Noise (DEP),DEP,105,105
+2024-12,Staten Island,Commercial Noise,NYPD,93,93
+2024-12,Staten Island,Street Noise,NYPD,67,67
+2024-12,Staten Island,Paint / Plaster,HPD,65,65
+2024-12,Staten Island,Vehicle Noise,NYPD,63,63
+2025-01,Bronx,Residential Noise,NYPD,52688,7301
+2025-01,Bronx,Heat / Hot Water,HPD,25341,25341
+2025-01,Bronx,Illegal Parking,NYPD,5921,5921
+2025-01,Bronx,Unsanitary Condition,HPD,3536,3536
+2025-01,Bronx,Plumbing,HPD,2543,2543
+2025-01,Bronx,Blocked Driveway,NYPD,2193,2193
+2025-01,Bronx,Paint / Plaster,HPD,2160,2160
+2025-01,Bronx,Water System,DEP,910,910
+2025-01,Bronx,Abandoned Vehicle,NYPD,672,672
+2025-01,Bronx,Dirty Condition,DSNY,639,639
+2025-01,Bronx,Street Condition,DOT,528,528
+2025-01,Bronx,Street Noise,NYPD,464,464
+2025-01,Bronx,Commercial Noise,NYPD,387,387
+2025-01,Bronx,Noise (DEP),DEP,368,368
+2025-01,Bronx,Vehicle Noise,NYPD,240,240
+2025-01,Brooklyn,Illegal Parking,NYPD,17849,17849
+2025-01,Brooklyn,Heat / Hot Water,HPD,16794,16794
+2025-01,Brooklyn,Residential Noise,NYPD,7114,7114
+2025-01,Brooklyn,Blocked Driveway,NYPD,5444,5444
+2025-01,Brooklyn,Unsanitary Condition,HPD,3067,3067
+2025-01,Brooklyn,Water System,DEP,2324,2324
+2025-01,Brooklyn,Plumbing,HPD,2107,2107
+2025-01,Brooklyn,Abandoned Vehicle,NYPD,1909,1909
+2025-01,Brooklyn,Paint / Plaster,HPD,1582,1582
+2025-01,Brooklyn,Street Condition,DOT,1464,1464
+2025-01,Brooklyn,Dirty Condition,DSNY,1373,1373
+2025-01,Brooklyn,Commercial Noise,NYPD,1339,1339
+2025-01,Brooklyn,Noise (DEP),DEP,1136,1136
+2025-01,Brooklyn,Street Noise,NYPD,889,889
+2025-01,Brooklyn,Vehicle Noise,NYPD,755,755
+2025-01,Citywide,Residential Noise,NYPD,70837,25450
+2025-01,Citywide,Heat / Hot Water,HPD,67229,67229
+2025-01,Citywide,Illegal Parking,NYPD,43139,43139
+2025-01,Citywide,Blocked Driveway,NYPD,14661,14661
+2025-01,Citywide,Unsanitary Condition,HPD,10000,10000
+2025-01,Citywide,Plumbing,HPD,7409,7409
+2025-01,Citywide,Water System,DEP,6685,6685
+2025-01,Citywide,Abandoned Vehicle,NYPD,5626,5626
+2025-01,Citywide,Paint / Plaster,HPD,5588,5588
+2025-01,Citywide,Street Condition,DOT,5474,5474
+2025-01,Citywide,Commercial Noise,NYPD,4363,4363
+2025-01,Citywide,Noise (DEP),DEP,4232,4232
+2025-01,Citywide,Dirty Condition,DSNY,3994,3994
+2025-01,Citywide,Street Noise,NYPD,3757,3757
+2025-01,Citywide,Vehicle Noise,NYPD,1979,1979
+2025-01,Manhattan,Heat / Hot Water,HPD,15538,15538
+2025-01,Manhattan,Residential Noise,NYPD,5666,5666
+2025-01,Manhattan,Illegal Parking,NYPD,4903,4903
+2025-01,Manhattan,Unsanitary Condition,HPD,1853,1853
+2025-01,Manhattan,Commercial Noise,NYPD,1843,1843
+2025-01,Manhattan,Noise (DEP),DEP,1748,1748
+2025-01,Manhattan,Plumbing,HPD,1698,1698
+2025-01,Manhattan,Street Noise,NYPD,1630,1630
+2025-01,Manhattan,Paint / Plaster,HPD,1147,1147
+2025-01,Manhattan,Street Condition,DOT,907,907
+2025-01,Manhattan,Dirty Condition,DSNY,861,861
+2025-01,Manhattan,Water System,DEP,608,608
+2025-01,Manhattan,Vehicle Noise,NYPD,465,465
+2025-01,Manhattan,Blocked Driveway,NYPD,343,343
+2025-01,Manhattan,Abandoned Vehicle,NYPD,215,215
+2025-01,Queens,Illegal Parking,NYPD,13285,13285
+2025-01,Queens,Heat / Hot Water,HPD,8927,8927
+2025-01,Queens,Blocked Driveway,NYPD,6282,6282
+2025-01,Queens,Residential Noise,NYPD,4728,4728
+2025-01,Queens,Abandoned Vehicle,NYPD,2440,2440
+2025-01,Queens,Water System,DEP,2232,2232
+2025-01,Queens,Street Condition,DOT,1903,1903
+2025-01,Queens,Unsanitary Condition,HPD,1336,1336
+2025-01,Queens,Plumbing,HPD,927,927
+2025-01,Queens,Noise (DEP),DEP,877,877
+2025-01,Queens,Dirty Condition,DSNY,807,807
+2025-01,Queens,Commercial Noise,NYPD,711,711
+2025-01,Queens,Street Noise,NYPD,684,684
+2025-01,Queens,Paint / Plaster,HPD,621,621
+2025-01,Queens,Vehicle Noise,NYPD,459,459
+2025-01,Staten Island,Illegal Parking,NYPD,1181,1181
+2025-01,Staten Island,Street Condition,DOT,664,664
+2025-01,Staten Island,Residential Noise,NYPD,640,640
+2025-01,Staten Island,Heat / Hot Water,HPD,629,629
+2025-01,Staten Island,Water System,DEP,610,610
+2025-01,Staten Island,Blocked Driveway,NYPD,398,398
+2025-01,Staten Island,Abandoned Vehicle,NYPD,388,388
+2025-01,Staten Island,Dirty Condition,DSNY,313,313
+2025-01,Staten Island,Unsanitary Condition,HPD,208,208
+2025-01,Staten Island,Plumbing,HPD,134,134
+2025-01,Staten Island,Noise (DEP),DEP,103,103
+2025-01,Staten Island,Street Noise,NYPD,90,90
+2025-01,Staten Island,Commercial Noise,NYPD,83,83
+2025-01,Staten Island,Paint / Plaster,HPD,78,78
+2025-01,Staten Island,Vehicle Noise,NYPD,60,60
+2025-02,Bronx,Heat / Hot Water,HPD,15172,15172
+2025-02,Bronx,Residential Noise,NYPD,10872,6336
+2025-02,Bronx,Illegal Parking,NYPD,6044,6044
+2025-02,Bronx,Unsanitary Condition,HPD,2707,2707
+2025-02,Bronx,Plumbing,HPD,1946,1946
+2025-02,Bronx,Blocked Driveway,NYPD,1908,1908
+2025-02,Bronx,Paint / Plaster,HPD,1688,1688
+2025-02,Bronx,Abandoned Vehicle,NYPD,667,667
+2025-02,Bronx,Dirty Condition,DSNY,596,596
+2025-02,Bronx,Street Condition,DOT,568,568
+2025-02,Bronx,Street Noise,NYPD,492,492
+2025-02,Bronx,Water System,DEP,492,492
+2025-02,Bronx,Commercial Noise,NYPD,400,400
+2025-02,Bronx,Noise (DEP),DEP,364,364
+2025-02,Bronx,Vehicle Noise,NYPD,287,287
+2025-02,Brooklyn,Illegal Parking,NYPD,17633,17633
+2025-02,Brooklyn,Heat / Hot Water,HPD,10026,10026
+2025-02,Brooklyn,Residential Noise,NYPD,6411,6411
+2025-02,Brooklyn,Blocked Driveway,NYPD,4624,4624
+2025-02,Brooklyn,Unsanitary Condition,HPD,2194,2194
+2025-02,Brooklyn,Plumbing,HPD,1686,1686
+2025-02,Brooklyn,Water System,DEP,1659,1659
+2025-02,Brooklyn,Abandoned Vehicle,NYPD,1563,1563
+2025-02,Brooklyn,Street Condition,DOT,1449,1449
+2025-02,Brooklyn,Commercial Noise,NYPD,1448,1448
+2025-02,Brooklyn,Paint / Plaster,HPD,1306,1306
+2025-02,Brooklyn,Dirty Condition,DSNY,1262,1262
+2025-02,Brooklyn,Noise (DEP),DEP,1083,1083
+2025-02,Brooklyn,Street Noise,NYPD,943,943
+2025-02,Brooklyn,Vehicle Noise,NYPD,567,567
+2025-02,Citywide,Illegal Parking,NYPD,42267,42267
+2025-02,Citywide,Heat / Hot Water,HPD,40699,40699
+2025-02,Citywide,Residential Noise,NYPD,26945,22409
+2025-02,Citywide,Blocked Driveway,NYPD,12516,12516
+2025-02,Citywide,Unsanitary Condition,HPD,7581,7581
+2025-02,Citywide,Plumbing,HPD,5762,5762
+2025-02,Citywide,Street Condition,DOT,5623,5623
+2025-02,Citywide,Water System,DEP,5263,5263
+2025-02,Citywide,Abandoned Vehicle,NYPD,4886,4886
+2025-02,Citywide,Paint / Plaster,HPD,4451,4451
+2025-02,Citywide,Commercial Noise,NYPD,4063,4063
+2025-02,Citywide,Noise (DEP),DEP,3885,3885
+2025-02,Citywide,Street Noise,NYPD,3881,3881
+2025-02,Citywide,Dirty Condition,DSNY,3782,3782
+2025-02,Citywide,Vehicle Noise,NYPD,1762,1762
+2025-02,Manhattan,Heat / Hot Water,HPD,9796,9796
+2025-02,Manhattan,Residential Noise,NYPD,4989,4989
+2025-02,Manhattan,Illegal Parking,NYPD,4338,4338
+2025-02,Manhattan,Street Noise,NYPD,1704,1704
+2025-02,Manhattan,Noise (DEP),DEP,1559,1559
+2025-02,Manhattan,Unsanitary Condition,HPD,1482,1482
+2025-02,Manhattan,Commercial Noise,NYPD,1417,1417
+2025-02,Manhattan,Plumbing,HPD,1390,1390
+2025-02,Manhattan,Street Condition,DOT,897,897
+2025-02,Manhattan,Paint / Plaster,HPD,889,889
+2025-02,Manhattan,Dirty Condition,DSNY,817,817
+2025-02,Manhattan,Water System,DEP,446,446
+2025-02,Manhattan,Vehicle Noise,NYPD,439,439
+2025-02,Manhattan,Blocked Driveway,NYPD,341,341
+2025-02,Manhattan,Abandoned Vehicle,NYPD,206,206
+2025-02,Queens,Illegal Parking,NYPD,13018,13018
+2025-02,Queens,Heat / Hot Water,HPD,5282,5282
+2025-02,Queens,Blocked Driveway,NYPD,5254,5254
+2025-02,Queens,Residential Noise,NYPD,4065,4065
+2025-02,Queens,Water System,DEP,2218,2218
+2025-02,Queens,Abandoned Vehicle,NYPD,2114,2114
+2025-02,Queens,Street Condition,DOT,1952,1952
+2025-02,Queens,Unsanitary Condition,HPD,1044,1044
+2025-02,Queens,Dirty Condition,DSNY,828,828
+2025-02,Queens,Noise (DEP),DEP,776,776
+2025-02,Queens,Commercial Noise,NYPD,726,726
+2025-02,Queens,Street Noise,NYPD,664,664
+2025-02,Queens,Plumbing,HPD,600,600
+2025-02,Queens,Paint / Plaster,HPD,481,481
+2025-02,Queens,Vehicle Noise,NYPD,396,396
+2025-02,Staten Island,Illegal Parking,NYPD,1233,1233
+2025-02,Staten Island,Street Condition,DOT,749,749
+2025-02,Staten Island,Residential Noise,NYPD,608,608
+2025-02,Staten Island,Water System,DEP,448,448
+2025-02,Staten Island,Heat / Hot Water,HPD,423,423
+2025-02,Staten Island,Blocked Driveway,NYPD,389,389
+2025-02,Staten Island,Abandoned Vehicle,NYPD,336,336
+2025-02,Staten Island,Dirty Condition,DSNY,278,278
+2025-02,Staten Island,Unsanitary Condition,HPD,154,154
+2025-02,Staten Island,Plumbing,HPD,140,140
+2025-02,Staten Island,Noise (DEP),DEP,103,103
+2025-02,Staten Island,Paint / Plaster,HPD,87,87
+2025-02,Staten Island,Street Noise,NYPD,78,78
+2025-02,Staten Island,Vehicle Noise,NYPD,73,73
+2025-02,Staten Island,Commercial Noise,NYPD,72,72
+2025-03,Bronx,Heat / Hot Water,HPD,9657,9657
+2025-03,Bronx,Residential Noise,NYPD,9352,7018
+2025-03,Bronx,Illegal Parking,NYPD,7954,7954
+2025-03,Bronx,Unsanitary Condition,HPD,2831,2831
+2025-03,Bronx,Blocked Driveway,NYPD,2224,2224
+2025-03,Bronx,Plumbing,HPD,1906,1906
+2025-03,Bronx,Paint / Plaster,HPD,1736,1736
+2025-03,Bronx,Street Noise,NYPD,1564,1564
+2025-03,Bronx,Abandoned Vehicle,NYPD,875,875
+2025-03,Bronx,Dirty Condition,DSNY,780,780
+2025-03,Bronx,Street Condition,DOT,732,732
+2025-03,Bronx,Commercial Noise,NYPD,594,594
+2025-03,Bronx,Vehicle Noise,NYPD,473,473
+2025-03,Bronx,Noise (DEP),DEP,451,451
+2025-03,Bronx,Water System,DEP,387,387
+2025-03,Brooklyn,Illegal Parking,NYPD,22401,22401
+2025-03,Brooklyn,Residential Noise,NYPD,7988,7988
+2025-03,Brooklyn,Heat / Hot Water,HPD,6916,6916
+2025-03,Brooklyn,Blocked Driveway,NYPD,5300,5300
+2025-03,Brooklyn,Unsanitary Condition,HPD,2523,2523
+2025-03,Brooklyn,Street Noise,NYPD,2047,2047
+2025-03,Brooklyn,Abandoned Vehicle,NYPD,1964,1964
+2025-03,Brooklyn,Commercial Noise,NYPD,1912,1912
+2025-03,Brooklyn,Street Condition,DOT,1815,1815
+2025-03,Brooklyn,Plumbing,HPD,1675,1675
+2025-03,Brooklyn,Dirty Condition,DSNY,1577,1577
+2025-03,Brooklyn,Noise (DEP),DEP,1522,1522
+2025-03,Brooklyn,Paint / Plaster,HPD,1384,1384
+2025-03,Brooklyn,Water System,DEP,1228,1228
+2025-03,Brooklyn,Vehicle Noise,NYPD,963,963
+2025-03,Citywide,Illegal Parking,NYPD,53740,53740
+2025-03,Citywide,Residential Noise,NYPD,28850,26516
+2025-03,Citywide,Heat / Hot Water,HPD,26276,26276
+2025-03,Citywide,Blocked Driveway,NYPD,14150,14150
+2025-03,Citywide,Unsanitary Condition,HPD,8401,8401
+2025-03,Citywide,Street Noise,NYPD,8320,8320
+2025-03,Citywide,Street Condition,DOT,7035,7035
+2025-03,Citywide,Abandoned Vehicle,NYPD,6108,6108
+2025-03,Citywide,Plumbing,HPD,5668,5668
+2025-03,Citywide,Commercial Noise,NYPD,5477,5477
+2025-03,Citywide,Noise (DEP),DEP,4932,4932
+2025-03,Citywide,Dirty Condition,DSNY,4812,4812
+2025-03,Citywide,Paint / Plaster,HPD,4690,4690
+2025-03,Citywide,Water System,DEP,3989,3989
+2025-03,Citywide,Vehicle Noise,NYPD,3026,3026
+2025-03,Manhattan,Heat / Hot Water,HPD,5804,5804
+2025-03,Manhattan,Residential Noise,NYPD,5757,5757
+2025-03,Manhattan,Illegal Parking,NYPD,5538,5538
+2025-03,Manhattan,Street Noise,NYPD,3094,3094
+2025-03,Manhattan,Noise (DEP),DEP,1921,1921
+2025-03,Manhattan,Commercial Noise,NYPD,1823,1823
+2025-03,Manhattan,Unsanitary Condition,HPD,1698,1698
+2025-03,Manhattan,Street Condition,DOT,1372,1372
+2025-03,Manhattan,Plumbing,HPD,1342,1342
+2025-03,Manhattan,Paint / Plaster,HPD,991,991
+2025-03,Manhattan,Dirty Condition,DSNY,977,977
+2025-03,Manhattan,Vehicle Noise,NYPD,724,724
+2025-03,Manhattan,Water System,DEP,396,396
+2025-03,Manhattan,Blocked Driveway,NYPD,361,361
+2025-03,Manhattan,Abandoned Vehicle,NYPD,241,241
+2025-03,Queens,Illegal Parking,NYPD,16065,16065
+2025-03,Queens,Blocked Driveway,NYPD,5856,5856
+2025-03,Queens,Residential Noise,NYPD,5058,5058
+2025-03,Queens,Heat / Hot Water,HPD,3531,3531
+2025-03,Queens,Abandoned Vehicle,NYPD,2563,2563
+2025-03,Queens,Street Condition,DOT,2423,2423
+2025-03,Queens,Water System,DEP,1580,1580
+2025-03,Queens,Street Noise,NYPD,1505,1505
+2025-03,Queens,Unsanitary Condition,HPD,1184,1184
+2025-03,Queens,Commercial Noise,NYPD,1063,1063
+2025-03,Queens,Dirty Condition,DSNY,1062,1062
+2025-03,Queens,Noise (DEP),DEP,870,870
+2025-03,Queens,Vehicle Noise,NYPD,737,737
+2025-03,Queens,Plumbing,HPD,631,631
+2025-03,Queens,Paint / Plaster,HPD,502,502
+2025-03,Staten Island,Illegal Parking,NYPD,1781,1781
+2025-03,Staten Island,Residential Noise,NYPD,695,695
+2025-03,Staten Island,Street Condition,DOT,672,672
+2025-03,Staten Island,Abandoned Vehicle,NYPD,465,465
+2025-03,Staten Island,Dirty Condition,DSNY,416,416
+2025-03,Staten Island,Blocked Driveway,NYPD,409,409
+2025-03,Staten Island,Water System,DEP,398,398
+2025-03,Staten Island,Heat / Hot Water,HPD,368,368
+2025-03,Staten Island,Noise (DEP),DEP,168,168
+2025-03,Staten Island,Unsanitary Condition,HPD,165,165
+2025-03,Staten Island,Vehicle Noise,NYPD,129,129
+2025-03,Staten Island,Plumbing,HPD,114,114
+2025-03,Staten Island,Street Noise,NYPD,110,110
+2025-03,Staten Island,Commercial Noise,NYPD,85,85
+2025-03,Staten Island,Paint / Plaster,HPD,77,77
+2025-04,Bronx,Residential Noise,NYPD,7986,6638
+2025-04,Bronx,Illegal Parking,NYPD,7110,7110
+2025-04,Bronx,Heat / Hot Water,HPD,5841,5841
+2025-04,Bronx,Street Noise,NYPD,3236,3236
+2025-04,Bronx,Unsanitary Condition,HPD,2596,2596
+2025-04,Bronx,Blocked Driveway,NYPD,2093,2093
+2025-04,Bronx,Plumbing,HPD,1737,1737
+2025-04,Bronx,Paint / Plaster,HPD,1671,1671
+2025-04,Bronx,Vehicle Noise,NYPD,870,870
+2025-04,Bronx,Street Condition,DOT,737,737
+2025-04,Bronx,Dirty Condition,DSNY,702,702
+2025-04,Bronx,Abandoned Vehicle,NYPD,687,687
+2025-04,Bronx,Commercial Noise,NYPD,636,636
+2025-04,Bronx,Noise (DEP),DEP,514,514
+2025-04,Bronx,Water System,DEP,441,441
+2025-04,Brooklyn,Illegal Parking,NYPD,19471,19471
+2025-04,Brooklyn,Residential Noise,NYPD,8181,8181
+2025-04,Brooklyn,Blocked Driveway,NYPD,4500,4500
+2025-04,Brooklyn,Heat / Hot Water,HPD,4395,4395
+2025-04,Brooklyn,Street Noise,NYPD,3150,3150
+2025-04,Brooklyn,Unsanitary Condition,HPD,2602,2602
+2025-04,Brooklyn,Commercial Noise,NYPD,1904,1904
+2025-04,Brooklyn,Abandoned Vehicle,NYPD,1875,1875
+2025-04,Brooklyn,Street Condition,DOT,1641,1641
+2025-04,Brooklyn,Plumbing,HPD,1634,1634
+2025-04,Brooklyn,Dirty Condition,DSNY,1550,1550
+2025-04,Brooklyn,Noise (DEP),DEP,1408,1408
+2025-04,Brooklyn,Paint / Plaster,HPD,1299,1299
+2025-04,Brooklyn,Vehicle Noise,NYPD,1114,1114
+2025-04,Brooklyn,Water System,DEP,982,982
+2025-04,Citywide,Illegal Parking,NYPD,47358,47358
+2025-04,Citywide,Residential Noise,NYPD,28019,26671
+2025-04,Citywide,Heat / Hot Water,HPD,16824,16824
+2025-04,Citywide,Street Noise,NYPD,13519,13519
+2025-04,Citywide,Blocked Driveway,NYPD,12960,12960
+2025-04,Citywide,Unsanitary Condition,HPD,8394,8394
+2025-04,Citywide,Street Condition,DOT,6659,6659
+2025-04,Citywide,Commercial Noise,NYPD,5924,5924
+2025-04,Citywide,Abandoned Vehicle,NYPD,5645,5645
+2025-04,Citywide,Plumbing,HPD,5316,5316
+2025-04,Citywide,Noise (DEP),DEP,5115,5115
+2025-04,Citywide,Paint / Plaster,HPD,4745,4745
+2025-04,Citywide,Dirty Condition,DSNY,4544,4544
+2025-04,Citywide,Vehicle Noise,NYPD,3863,3863
+2025-04,Citywide,Water System,DEP,3517,3517
+2025-04,Manhattan,Residential Noise,NYPD,5524,5524
+2025-04,Manhattan,Illegal Parking,NYPD,5066,5066
+2025-04,Manhattan,Street Noise,NYPD,4472,4472
+2025-04,Manhattan,Heat / Hot Water,HPD,4369,4369
+2025-04,Manhattan,Commercial Noise,NYPD,2083,2083
+2025-04,Manhattan,Noise (DEP),DEP,2075,2075
+2025-04,Manhattan,Unsanitary Condition,HPD,1828,1828
+2025-04,Manhattan,Plumbing,HPD,1256,1256
+2025-04,Manhattan,Street Condition,DOT,1200,1200
+2025-04,Manhattan,Paint / Plaster,HPD,1104,1104
+2025-04,Manhattan,Dirty Condition,DSNY,973,973
+2025-04,Manhattan,Vehicle Noise,NYPD,900,900
+2025-04,Manhattan,Water System,DEP,522,522
+2025-04,Manhattan,Blocked Driveway,NYPD,263,263
+2025-04,Manhattan,Abandoned Vehicle,NYPD,242,242
+2025-04,Queens,Illegal Parking,NYPD,14092,14092
+2025-04,Queens,Blocked Driveway,NYPD,5680,5680
+2025-04,Queens,Residential Noise,NYPD,5576,5576
+2025-04,Queens,Street Noise,NYPD,2489,2489
+2025-04,Queens,Street Condition,DOT,2426,2426
+2025-04,Queens,Abandoned Vehicle,NYPD,2379,2379
+2025-04,Queens,Heat / Hot Water,HPD,2025,2025
+2025-04,Queens,Unsanitary Condition,HPD,1187,1187
+2025-04,Queens,Water System,DEP,1180,1180
+2025-04,Queens,Commercial Noise,NYPD,1169,1169
+2025-04,Queens,Dirty Condition,DSNY,990,990
+2025-04,Queens,Noise (DEP),DEP,896,896
+2025-04,Queens,Vehicle Noise,NYPD,872,872
+2025-04,Queens,Paint / Plaster,HPD,607,607
+2025-04,Queens,Plumbing,HPD,588,588
+2025-04,Staten Island,Illegal Parking,NYPD,1617,1617
+2025-04,Staten Island,Residential Noise,NYPD,752,752
+2025-04,Staten Island,Street Condition,DOT,646,646
+2025-04,Staten Island,Abandoned Vehicle,NYPD,460,460
+2025-04,Staten Island,Blocked Driveway,NYPD,424,424
+2025-04,Staten Island,Water System,DEP,392,392
+2025-04,Staten Island,Dirty Condition,DSNY,327,327
+2025-04,Staten Island,Noise (DEP),DEP,222,222
+2025-04,Staten Island,Heat / Hot Water,HPD,194,194
+2025-04,Staten Island,Unsanitary Condition,HPD,181,181
+2025-04,Staten Island,Street Noise,NYPD,172,172
+2025-04,Staten Island,Commercial Noise,NYPD,132,132
+2025-04,Staten Island,Vehicle Noise,NYPD,107,107
+2025-04,Staten Island,Plumbing,HPD,101,101
+2025-04,Staten Island,Paint / Plaster,HPD,64,64
+2025-05,Bronx,Residential Noise,NYPD,8001,7993
+2025-05,Bronx,Illegal Parking,NYPD,7142,7142
+2025-05,Bronx,Street Noise,NYPD,5782,5782
+2025-05,Bronx,Unsanitary Condition,HPD,3022,3022
+2025-05,Bronx,Blocked Driveway,NYPD,2326,2326
+2025-05,Bronx,Heat / Hot Water,HPD,2226,2226
+2025-05,Bronx,Plumbing,HPD,1855,1855
+2025-05,Bronx,Paint / Plaster,HPD,1775,1775
+2025-05,Bronx,Vehicle Noise,NYPD,1252,1252
+2025-05,Bronx,Abandoned Vehicle,NYPD,880,880
+2025-05,Bronx,Commercial Noise,NYPD,859,859
+2025-05,Bronx,Dirty Condition,DSNY,832,832
+2025-05,Bronx,Street Condition,DOT,686,686
+2025-05,Bronx,Water System,DEP,504,504
+2025-05,Bronx,Noise (DEP),DEP,493,493
+2025-05,Brooklyn,Illegal Parking,NYPD,21456,21456
+2025-05,Brooklyn,Residential Noise,NYPD,10190,10190
+2025-05,Brooklyn,Blocked Driveway,NYPD,5078,5078
+2025-05,Brooklyn,Street Noise,NYPD,4979,4979
+2025-05,Brooklyn,Unsanitary Condition,HPD,2567,2567
+2025-05,Brooklyn,Commercial Noise,NYPD,2513,2513
+2025-05,Brooklyn,Abandoned Vehicle,NYPD,2108,2108
+2025-05,Brooklyn,Heat / Hot Water,HPD,1951,1951
+2025-05,Brooklyn,Street Condition,DOT,1672,1672
+2025-05,Brooklyn,Dirty Condition,DSNY,1635,1635
+2025-05,Brooklyn,Noise (DEP),DEP,1564,1564
+2025-05,Brooklyn,Plumbing,HPD,1377,1377
+2025-05,Brooklyn,Vehicle Noise,NYPD,1374,1374
+2025-05,Brooklyn,Paint / Plaster,HPD,1197,1197
+2025-05,Brooklyn,Water System,DEP,963,963
+2025-05,Citywide,Illegal Parking,NYPD,51557,51557
+2025-05,Citywide,Residential Noise,NYPD,32905,32897
+2025-05,Citywide,Street Noise,NYPD,20870,20870
+2025-05,Citywide,Blocked Driveway,NYPD,14256,14256
+2025-05,Citywide,Unsanitary Condition,HPD,8893,8893
+2025-05,Citywide,Heat / Hot Water,HPD,7463,7463
+2025-05,Citywide,Street Condition,DOT,7449,7449
+2025-05,Citywide,Commercial Noise,NYPD,7345,7345
+2025-05,Citywide,Abandoned Vehicle,NYPD,6257,6257
+2025-05,Citywide,Vehicle Noise,NYPD,5327,5327
+2025-05,Citywide,Noise (DEP),DEP,5064,5064
+2025-05,Citywide,Dirty Condition,DSNY,4993,4993
+2025-05,Citywide,Plumbing,HPD,4993,4993
+2025-05,Citywide,Paint / Plaster,HPD,4638,4638
+2025-05,Citywide,Water System,DEP,3585,3585
+2025-05,Manhattan,Street Noise,NYPD,6016,6016
+2025-05,Manhattan,Illegal Parking,NYPD,5960,5960
+2025-05,Manhattan,Residential Noise,NYPD,5828,5828
+2025-05,Manhattan,Commercial Noise,NYPD,2339,2339
+2025-05,Manhattan,Heat / Hot Water,HPD,2259,2259
+2025-05,Manhattan,Unsanitary Condition,HPD,1847,1847
+2025-05,Manhattan,Noise (DEP),DEP,1813,1813
+2025-05,Manhattan,Street Condition,DOT,1292,1292
+2025-05,Manhattan,Vehicle Noise,NYPD,1238,1238
+2025-05,Manhattan,Dirty Condition,DSNY,1159,1159
+2025-05,Manhattan,Plumbing,HPD,1068,1068
+2025-05,Manhattan,Paint / Plaster,HPD,1044,1044
+2025-05,Manhattan,Water System,DEP,428,428
+2025-05,Manhattan,Blocked Driveway,NYPD,365,365
+2025-05,Manhattan,Abandoned Vehicle,NYPD,228,228
+2025-05,Queens,Illegal Parking,NYPD,15399,15399
+2025-05,Queens,Residential Noise,NYPD,7829,7829
+2025-05,Queens,Blocked Driveway,NYPD,6076,6076
+2025-05,Queens,Street Noise,NYPD,3842,3842
+2025-05,Queens,Street Condition,DOT,3112,3112
+2025-05,Queens,Abandoned Vehicle,NYPD,2583,2583
+2025-05,Queens,Commercial Noise,NYPD,1460,1460
+2025-05,Queens,Vehicle Noise,NYPD,1280,1280
+2025-05,Queens,Unsanitary Condition,HPD,1278,1278
+2025-05,Queens,Dirty Condition,DSNY,1079,1079
+2025-05,Queens,Water System,DEP,1006,1006
+2025-05,Queens,Noise (DEP),DEP,913,913
+2025-05,Queens,Heat / Hot Water,HPD,876,876
+2025-05,Queens,Plumbing,HPD,587,587
+2025-05,Queens,Paint / Plaster,HPD,541,541
+2025-05,Staten Island,Illegal Parking,NYPD,1597,1597
+2025-05,Staten Island,Residential Noise,NYPD,1056,1056
+2025-05,Staten Island,Water System,DEP,684,684
+2025-05,Staten Island,Street Condition,DOT,675,675
+2025-05,Staten Island,Abandoned Vehicle,NYPD,458,458
+2025-05,Staten Island,Blocked Driveway,NYPD,411,411
+2025-05,Staten Island,Dirty Condition,DSNY,288,288
+2025-05,Staten Island,Noise (DEP),DEP,281,281
+2025-05,Staten Island,Street Noise,NYPD,249,249
+2025-05,Staten Island,Vehicle Noise,NYPD,183,183
+2025-05,Staten Island,Unsanitary Condition,HPD,179,179
+2025-05,Staten Island,Commercial Noise,NYPD,174,174
+2025-05,Staten Island,Heat / Hot Water,HPD,150,150
+2025-05,Staten Island,Plumbing,HPD,106,106
+2025-05,Staten Island,Paint / Plaster,HPD,81,81
+2025-06,Bronx,Street Noise,NYPD,7823,7823
+2025-06,Bronx,Water System,DEP,7701,7701
+2025-06,Bronx,Illegal Parking,NYPD,6855,6855
+2025-06,Bronx,Residential Noise,NYPD,6705,6694
+2025-06,Bronx,Unsanitary Condition,HPD,3237,3237
+2025-06,Bronx,Plumbing,HPD,2849,2849
+2025-06,Bronx,Blocked Driveway,NYPD,2162,2162
+2025-06,Bronx,Paint / Plaster,HPD,1807,1807
+2025-06,Bronx,Heat / Hot Water,HPD,1313,1313
+2025-06,Bronx,Vehicle Noise,NYPD,1229,1229
+2025-06,Bronx,Dirty Condition,DSNY,1120,1120
+2025-06,Bronx,Abandoned Vehicle,NYPD,827,827
+2025-06,Bronx,Commercial Noise,NYPD,671,671
+2025-06,Bronx,Street Condition,DOT,650,650
+2025-06,Bronx,Noise (DEP),DEP,459,459
+2025-06,Brooklyn,Illegal Parking,NYPD,18057,18057
+2025-06,Brooklyn,Residential Noise,NYPD,9235,9235
+2025-06,Brooklyn,Street Noise,NYPD,5319,5319
+2025-06,Brooklyn,Blocked Driveway,NYPD,4946,4946
+2025-06,Brooklyn,Unsanitary Condition,HPD,2848,2848
+2025-06,Brooklyn,Water System,DEP,2552,2552
+2025-06,Brooklyn,Dirty Condition,DSNY,2201,2201
+2025-06,Brooklyn,Commercial Noise,NYPD,2168,2168
+2025-06,Brooklyn,Street Condition,DOT,2009,2009
+2025-06,Brooklyn,Abandoned Vehicle,NYPD,1659,1659
+2025-06,Brooklyn,Plumbing,HPD,1471,1471
+2025-06,Brooklyn,Noise (DEP),DEP,1311,1311
+2025-06,Brooklyn,Vehicle Noise,NYPD,1209,1209
+2025-06,Brooklyn,Heat / Hot Water,HPD,1164,1164
+2025-06,Brooklyn,Paint / Plaster,HPD,1160,1160
+2025-06,Citywide,Illegal Parking,NYPD,48032,48032
+2025-06,Citywide,Residential Noise,NYPD,29740,29729
+2025-06,Citywide,Street Noise,NYPD,24081,24081
+2025-06,Citywide,Water System,DEP,15215,15215
+2025-06,Citywide,Blocked Driveway,NYPD,14254,14254
+2025-06,Citywide,Unsanitary Condition,HPD,9607,9607
+2025-06,Citywide,Street Condition,DOT,7243,7243
+2025-06,Citywide,Dirty Condition,DSNY,6337,6337
+2025-06,Citywide,Plumbing,HPD,6156,6156
+2025-06,Citywide,Abandoned Vehicle,NYPD,5943,5943
+2025-06,Citywide,Commercial Noise,NYPD,5840,5840
+2025-06,Citywide,Vehicle Noise,NYPD,4779,4779
+2025-06,Citywide,Paint / Plaster,HPD,4574,4574
+2025-06,Citywide,Noise (DEP),DEP,4448,4448
+2025-06,Citywide,Heat / Hot Water,HPD,4217,4217
+2025-06,Manhattan,Street Noise,NYPD,6971,6971
+2025-06,Manhattan,Illegal Parking,NYPD,5682,5682
+2025-06,Manhattan,Residential Noise,NYPD,5519,5519
+2025-06,Manhattan,Water System,DEP,2587,2587
+2025-06,Manhattan,Unsanitary Condition,HPD,2052,2052
+2025-06,Manhattan,Commercial Noise,NYPD,1660,1660
+2025-06,Manhattan,Noise (DEP),DEP,1625,1625
+2025-06,Manhattan,Dirty Condition,DSNY,1386,1386
+2025-06,Manhattan,Street Condition,DOT,1244,1244
+2025-06,Manhattan,Heat / Hot Water,HPD,1233,1233
+2025-06,Manhattan,Vehicle Noise,NYPD,1071,1071
+2025-06,Manhattan,Plumbing,HPD,1060,1060
+2025-06,Manhattan,Paint / Plaster,HPD,1055,1055
+2025-06,Manhattan,Blocked Driveway,NYPD,342,342
+2025-06,Manhattan,Abandoned Vehicle,NYPD,256,256
+2025-06,Queens,Illegal Parking,NYPD,15954,15954
+2025-06,Queens,Residential Noise,NYPD,7141,7141
+2025-06,Queens,Blocked Driveway,NYPD,6346,6346
+2025-06,Queens,Street Noise,NYPD,3654,3654
+2025-06,Queens,Street Condition,DOT,2729,2729
+2025-06,Queens,Abandoned Vehicle,NYPD,2681,2681
+2025-06,Queens,Water System,DEP,1947,1947
+2025-06,Queens,Unsanitary Condition,HPD,1270,1270
+2025-06,Queens,Dirty Condition,DSNY,1265,1265
+2025-06,Queens,Commercial Noise,NYPD,1214,1214
+2025-06,Queens,Vehicle Noise,NYPD,1147,1147
+2025-06,Queens,Noise (DEP),DEP,819,819
+2025-06,Queens,Plumbing,HPD,668,668
+2025-06,Queens,Paint / Plaster,HPD,494,494
+2025-06,Queens,Heat / Hot Water,HPD,408,408
+2025-06,Staten Island,Illegal Parking,NYPD,1482,1482
+2025-06,Staten Island,Residential Noise,NYPD,1138,1138
+2025-06,Staten Island,Street Condition,DOT,600,600
+2025-06,Staten Island,Abandoned Vehicle,NYPD,519,519
+2025-06,Staten Island,Blocked Driveway,NYPD,458,458
+2025-06,Staten Island,Water System,DEP,427,427
+2025-06,Staten Island,Dirty Condition,DSNY,363,363
+2025-06,Staten Island,Street Noise,NYPD,313,313
+2025-06,Staten Island,Noise (DEP),DEP,233,233
+2025-06,Staten Island,Unsanitary Condition,HPD,200,200
+2025-06,Staten Island,Commercial Noise,NYPD,127,127
+2025-06,Staten Island,Vehicle Noise,NYPD,123,123
+2025-06,Staten Island,Plumbing,HPD,108,108
+2025-06,Staten Island,Heat / Hot Water,HPD,99,99
+2025-06,Staten Island,Paint / Plaster,HPD,58,58
+2025-07,Bronx,Street Noise,NYPD,9143,9143
+2025-07,Bronx,Illegal Parking,NYPD,6961,6961
+2025-07,Bronx,Residential Noise,NYPD,6449,6342
+2025-07,Bronx,Water System,DEP,5606,5606
+2025-07,Bronx,Unsanitary Condition,HPD,3892,3892
+2025-07,Bronx,Blocked Driveway,NYPD,2237,2237
+2025-07,Bronx,Paint / Plaster,HPD,1969,1969
+2025-07,Bronx,Plumbing,HPD,1873,1873
+2025-07,Bronx,Dirty Condition,DSNY,1362,1362
+2025-07,Bronx,Vehicle Noise,NYPD,1038,1038
+2025-07,Bronx,Abandoned Vehicle,NYPD,987,987
+2025-07,Bronx,Heat / Hot Water,HPD,939,939
+2025-07,Bronx,Street Condition,DOT,686,686
+2025-07,Bronx,Commercial Noise,NYPD,601,601
+2025-07,Bronx,Noise (DEP),DEP,369,369
+2025-07,Brooklyn,Illegal Parking,NYPD,17706,17706
+2025-07,Brooklyn,Residential Noise,NYPD,8164,8164
+2025-07,Brooklyn,Street Noise,NYPD,5051,5051
+2025-07,Brooklyn,Blocked Driveway,NYPD,4405,4405
+2025-07,Brooklyn,Unsanitary Condition,HPD,3588,3588
+2025-07,Brooklyn,Water System,DEP,3037,3037
+2025-07,Brooklyn,Dirty Condition,DSNY,2237,2237
+2025-07,Brooklyn,Street Condition,DOT,1714,1714
+2025-07,Brooklyn,Abandoned Vehicle,NYPD,1675,1675
+2025-07,Brooklyn,Paint / Plaster,HPD,1541,1541
+2025-07,Brooklyn,Plumbing,HPD,1527,1527
+2025-07,Brooklyn,Commercial Noise,NYPD,1345,1345
+2025-07,Brooklyn,Noise (DEP),DEP,1102,1102
+2025-07,Brooklyn,Vehicle Noise,NYPD,996,996
+2025-07,Brooklyn,Heat / Hot Water,HPD,814,814
+2025-07,Citywide,Illegal Parking,NYPD,47001,47001
+2025-07,Citywide,Residential Noise,NYPD,26659,26552
+2025-07,Citywide,Street Noise,NYPD,23287,23287
+2025-07,Citywide,Water System,DEP,15125,15125
+2025-07,Citywide,Blocked Driveway,NYPD,13401,13401
+2025-07,Citywide,Unsanitary Condition,HPD,11867,11867
+2025-07,Citywide,Dirty Condition,DSNY,6870,6870
+2025-07,Citywide,Abandoned Vehicle,NYPD,6470,6470
+2025-07,Citywide,Street Condition,DOT,6138,6138
+2025-07,Citywide,Plumbing,HPD,5378,5378
+2025-07,Citywide,Paint / Plaster,HPD,5265,5265
+2025-07,Citywide,Commercial Noise,NYPD,3978,3978
+2025-07,Citywide,Vehicle Noise,NYPD,3725,3725
+2025-07,Citywide,Noise (DEP),DEP,3606,3606
+2025-07,Citywide,Heat / Hot Water,HPD,3008,3008
+2025-07,Manhattan,Street Noise,NYPD,5831,5831
+2025-07,Manhattan,Illegal Parking,NYPD,4906,4906
+2025-07,Manhattan,Residential Noise,NYPD,4296,4296
+2025-07,Manhattan,Water System,DEP,3520,3520
+2025-07,Manhattan,Unsanitary Condition,HPD,2523,2523
+2025-07,Manhattan,Dirty Condition,DSNY,1358,1358
+2025-07,Manhattan,Plumbing,HPD,1194,1194
+2025-07,Manhattan,Noise (DEP),DEP,1164,1164
+2025-07,Manhattan,Street Condition,DOT,1093,1093
+2025-07,Manhattan,Paint / Plaster,HPD,1082,1082
+2025-07,Manhattan,Commercial Noise,NYPD,1035,1035
+2025-07,Manhattan,Heat / Hot Water,HPD,876,876
+2025-07,Manhattan,Vehicle Noise,NYPD,709,709
+2025-07,Manhattan,Blocked Driveway,NYPD,356,356
+2025-07,Manhattan,Abandoned Vehicle,NYPD,298,298
+2025-07,Queens,Illegal Parking,NYPD,16049,16049
+2025-07,Queens,Residential Noise,NYPD,6731,6731
+2025-07,Queens,Blocked Driveway,NYPD,6003,6003
+2025-07,Queens,Street Noise,NYPD,2971,2971
+2025-07,Queens,Abandoned Vehicle,NYPD,2970,2970
+2025-07,Queens,Water System,DEP,2415,2415
+2025-07,Queens,Street Condition,DOT,2117,2117
+2025-07,Queens,Unsanitary Condition,HPD,1591,1591
+2025-07,Queens,Dirty Condition,DSNY,1574,1574
+2025-07,Queens,Commercial Noise,NYPD,920,920
+2025-07,Queens,Vehicle Noise,NYPD,893,893
+2025-07,Queens,Noise (DEP),DEP,807,807
+2025-07,Queens,Plumbing,HPD,689,689
+2025-07,Queens,Paint / Plaster,HPD,605,605
+2025-07,Queens,Heat / Hot Water,HPD,331,331
+2025-07,Staten Island,Illegal Parking,NYPD,1376,1376
+2025-07,Staten Island,Residential Noise,NYPD,1001,1001
+2025-07,Staten Island,Water System,DEP,547,547
+2025-07,Staten Island,Abandoned Vehicle,NYPD,537,537
+2025-07,Staten Island,Street Condition,DOT,506,506
+2025-07,Staten Island,Blocked Driveway,NYPD,400,400
+2025-07,Staten Island,Dirty Condition,DSNY,339,339
+2025-07,Staten Island,Street Noise,NYPD,284,284
+2025-07,Staten Island,Unsanitary Condition,HPD,273,273
+2025-07,Staten Island,Noise (DEP),DEP,164,164
+2025-07,Staten Island,Plumbing,HPD,95,95
+2025-07,Staten Island,Vehicle Noise,NYPD,89,89
+2025-07,Staten Island,Commercial Noise,NYPD,75,75
+2025-07,Staten Island,Paint / Plaster,HPD,68,68
+2025-07,Staten Island,Heat / Hot Water,HPD,48,48
+2025-08,Bronx,Residential Noise,NYPD,7959,7295
+2025-08,Bronx,Street Noise,NYPD,7929,7929
+2025-08,Bronx,Illegal Parking,NYPD,7116,7116
+2025-08,Bronx,Unsanitary Condition,HPD,3384,3384
+2025-08,Bronx,Blocked Driveway,NYPD,2173,2173
+2025-08,Bronx,Water System,DEP,2171,2171
+2025-08,Bronx,Plumbing,HPD,1668,1668
+2025-08,Bronx,Paint / Plaster,HPD,1659,1659
+2025-08,Bronx,Dirty Condition,DSNY,1165,1165
+2025-08,Bronx,Abandoned Vehicle,NYPD,1082,1082
+2025-08,Bronx,Vehicle Noise,NYPD,1054,1054
+2025-08,Bronx,Heat / Hot Water,HPD,945,945
+2025-08,Bronx,Commercial Noise,NYPD,809,809
+2025-08,Bronx,Street Condition,DOT,557,557
+2025-08,Bronx,Noise (DEP),DEP,529,529
+2025-08,Brooklyn,Illegal Parking,NYPD,17030,17030
+2025-08,Brooklyn,Residential Noise,NYPD,9996,9996
+2025-08,Brooklyn,Street Noise,NYPD,6192,6192
+2025-08,Brooklyn,Blocked Driveway,NYPD,4300,4300
+2025-08,Brooklyn,Unsanitary Condition,HPD,3335,3335
+2025-08,Brooklyn,Dirty Condition,DSNY,2077,2077
+2025-08,Brooklyn,Commercial Noise,NYPD,1978,1978
+2025-08,Brooklyn,Water System,DEP,1797,1797
+2025-08,Brooklyn,Street Condition,DOT,1654,1654
+2025-08,Brooklyn,Abandoned Vehicle,NYPD,1559,1559
+2025-08,Brooklyn,Paint / Plaster,HPD,1315,1315
+2025-08,Brooklyn,Plumbing,HPD,1296,1296
+2025-08,Brooklyn,Noise (DEP),DEP,1279,1279
+2025-08,Brooklyn,Vehicle Noise,NYPD,1142,1142
+2025-08,Brooklyn,Heat / Hot Water,HPD,785,785
+2025-08,Citywide,Illegal Parking,NYPD,47243,47243
+2025-08,Citywide,Residential Noise,NYPD,32756,32092
+2025-08,Citywide,Street Noise,NYPD,25205,25205
+2025-08,Citywide,Blocked Driveway,NYPD,13282,13282
+2025-08,Citywide,Unsanitary Condition,HPD,10842,10842
+2025-08,Citywide,Water System,DEP,7151,7151
+2025-08,Citywide,Abandoned Vehicle,NYPD,6452,6452
+2025-08,Citywide,Dirty Condition,DSNY,6414,6414
+2025-08,Citywide,Commercial Noise,NYPD,5812,5812
+2025-08,Citywide,Street Condition,DOT,5590,5590
+2025-08,Citywide,Noise (DEP),DEP,4813,4813
+2025-08,Citywide,Paint / Plaster,HPD,4765,4765
+2025-08,Citywide,Plumbing,HPD,4747,4747
+2025-08,Citywide,Vehicle Noise,NYPD,4288,4288
+2025-08,Citywide,Heat / Hot Water,HPD,2929,2929
+2025-08,Manhattan,Street Noise,NYPD,6971,6971
+2025-08,Manhattan,Illegal Parking,NYPD,5052,5052
+2025-08,Manhattan,Residential Noise,NYPD,4941,4941
+2025-08,Manhattan,Unsanitary Condition,HPD,2366,2366
+2025-08,Manhattan,Noise (DEP),DEP,1644,1644
+2025-08,Manhattan,Commercial Noise,NYPD,1613,1613
+2025-08,Manhattan,Dirty Condition,DSNY,1277,1277
+2025-08,Manhattan,Water System,DEP,1191,1191
+2025-08,Manhattan,Paint / Plaster,HPD,1145,1145
+2025-08,Manhattan,Plumbing,HPD,1001,1001
+2025-08,Manhattan,Street Condition,DOT,982,982
+2025-08,Manhattan,Vehicle Noise,NYPD,887,887
+2025-08,Manhattan,Heat / Hot Water,HPD,827,827
+2025-08,Manhattan,Blocked Driveway,NYPD,338,338
+2025-08,Manhattan,Abandoned Vehicle,NYPD,257,257
+2025-08,Queens,Illegal Parking,NYPD,16554,16554
+2025-08,Queens,Residential Noise,NYPD,8686,8686
+2025-08,Queens,Blocked Driveway,NYPD,6029,6029
+2025-08,Queens,Street Noise,NYPD,3838,3838
+2025-08,Queens,Abandoned Vehicle,NYPD,3044,3044
+2025-08,Queens,Street Condition,DOT,1968,1968
+2025-08,Queens,Water System,DEP,1561,1561
+2025-08,Queens,Dirty Condition,DSNY,1523,1523
+2025-08,Queens,Unsanitary Condition,HPD,1494,1494
+2025-08,Queens,Commercial Noise,NYPD,1277,1277
+2025-08,Queens,Noise (DEP),DEP,1161,1161
+2025-08,Queens,Vehicle Noise,NYPD,1119,1119
+2025-08,Queens,Plumbing,HPD,642,642
+2025-08,Queens,Paint / Plaster,HPD,578,578
+2025-08,Queens,Heat / Hot Water,HPD,315,315
+2025-08,Staten Island,Illegal Parking,NYPD,1490,1490
+2025-08,Staten Island,Residential Noise,NYPD,1174,1174
+2025-08,Staten Island,Abandoned Vehicle,NYPD,510,510
+2025-08,Staten Island,Blocked Driveway,NYPD,442,442
+2025-08,Staten Island,Water System,DEP,431,431
+2025-08,Staten Island,Street Condition,DOT,424,424
+2025-08,Staten Island,Dirty Condition,DSNY,372,372
+2025-08,Staten Island,Street Noise,NYPD,274,274
+2025-08,Staten Island,Unsanitary Condition,HPD,263,263
+2025-08,Staten Island,Noise (DEP),DEP,200,200
+2025-08,Staten Island,Plumbing,HPD,140,140
+2025-08,Staten Island,Commercial Noise,NYPD,135,135
+2025-08,Staten Island,Vehicle Noise,NYPD,86,86
+2025-08,Staten Island,Paint / Plaster,HPD,68,68
+2025-08,Staten Island,Heat / Hot Water,HPD,57,57
+2025-09,Bronx,Residential Noise,NYPD,13695,7561
+2025-09,Bronx,Illegal Parking,NYPD,8053,8053
+2025-09,Bronx,Street Noise,NYPD,5157,5157
+2025-09,Bronx,Unsanitary Condition,HPD,3486,3486
+2025-09,Bronx,Blocked Driveway,NYPD,2382,2382
+2025-09,Bronx,Paint / Plaster,HPD,1797,1797
+2025-09,Bronx,Plumbing,HPD,1738,1738
+2025-09,Bronx,Heat / Hot Water,HPD,1160,1160
+2025-09,Bronx,Dirty Condition,DSNY,958,958
+2025-09,Bronx,Abandoned Vehicle,NYPD,901,901
+2025-09,Bronx,Water System,DEP,729,729
+2025-09,Bronx,Vehicle Noise,NYPD,697,697
+2025-09,Bronx,Commercial Noise,NYPD,618,618
+2025-09,Bronx,Noise (DEP),DEP,545,545
+2025-09,Bronx,Street Condition,DOT,514,514
+2025-09,Brooklyn,Illegal Parking,NYPD,21295,21295
+2025-09,Brooklyn,Residential Noise,NYPD,9291,9291
+2025-09,Brooklyn,Blocked Driveway,NYPD,5532,5532
+2025-09,Brooklyn,Street Noise,NYPD,5280,5280
+2025-09,Brooklyn,Unsanitary Condition,HPD,3437,3437
+2025-09,Brooklyn,Dirty Condition,DSNY,2176,2176
+2025-09,Brooklyn,Commercial Noise,NYPD,2025,2025
+2025-09,Brooklyn,Street Condition,DOT,1471,1471
+2025-09,Brooklyn,Plumbing,HPD,1425,1425
+2025-09,Brooklyn,Paint / Plaster,HPD,1409,1409
+2025-09,Brooklyn,Abandoned Vehicle,NYPD,1403,1403
+2025-09,Brooklyn,Noise (DEP),DEP,1390,1390
+2025-09,Brooklyn,Vehicle Noise,NYPD,1132,1132
+2025-09,Brooklyn,Water System,DEP,1083,1083
+2025-09,Brooklyn,Heat / Hot Water,HPD,772,772
+2025-09,Citywide,Illegal Parking,NYPD,54313,54313
+2025-09,Citywide,Residential Noise,NYPD,36142,30008
+2025-09,Citywide,Street Noise,NYPD,19799,19799
+2025-09,Citywide,Blocked Driveway,NYPD,15363,15363
+2025-09,Citywide,Unsanitary Condition,HPD,11238,11238
+2025-09,Citywide,Dirty Condition,DSNY,6338,6338
+2025-09,Citywide,Commercial Noise,NYPD,6227,6227
+2025-09,Citywide,Abandoned Vehicle,NYPD,5746,5746
+2025-09,Citywide,Street Condition,DOT,5411,5411
+2025-09,Citywide,Plumbing,HPD,5265,5265
+2025-09,Citywide,Noise (DEP),DEP,5197,5197
+2025-09,Citywide,Paint / Plaster,HPD,5117,5117
+2025-09,Citywide,Water System,DEP,4218,4218
+2025-09,Citywide,Vehicle Noise,NYPD,4204,4204
+2025-09,Citywide,Heat / Hot Water,HPD,3597,3597
+2025-09,Manhattan,Illegal Parking,NYPD,6133,6133
+2025-09,Manhattan,Street Noise,NYPD,5894,5894
+2025-09,Manhattan,Residential Noise,NYPD,5094,5094
+2025-09,Manhattan,Unsanitary Condition,HPD,2371,2371
+2025-09,Manhattan,Commercial Noise,NYPD,1991,1991
+2025-09,Manhattan,Noise (DEP),DEP,1948,1948
+2025-09,Manhattan,Plumbing,HPD,1242,1242
+2025-09,Manhattan,Dirty Condition,DSNY,1227,1227
+2025-09,Manhattan,Heat / Hot Water,HPD,1193,1193
+2025-09,Manhattan,Paint / Plaster,HPD,1136,1136
+2025-09,Manhattan,Street Condition,DOT,939,939
+2025-09,Manhattan,Vehicle Noise,NYPD,868,868
+2025-09,Manhattan,Water System,DEP,677,677
+2025-09,Manhattan,Blocked Driveway,NYPD,417,417
+2025-09,Manhattan,Abandoned Vehicle,NYPD,317,317
+2025-09,Queens,Illegal Parking,NYPD,17259,17259
+2025-09,Queens,Residential Noise,NYPD,7146,7146
+2025-09,Queens,Blocked Driveway,NYPD,6555,6555
+2025-09,Queens,Street Noise,NYPD,3245,3245
+2025-09,Queens,Abandoned Vehicle,NYPD,2699,2699
+2025-09,Queens,Street Condition,DOT,2120,2120
+2025-09,Queens,Unsanitary Condition,HPD,1666,1666
+2025-09,Queens,Dirty Condition,DSNY,1604,1604
+2025-09,Queens,Commercial Noise,NYPD,1485,1485
+2025-09,Queens,Vehicle Noise,NYPD,1410,1410
+2025-09,Queens,Water System,DEP,1297,1297
+2025-09,Queens,Noise (DEP),DEP,1114,1114
+2025-09,Queens,Plumbing,HPD,757,757
+2025-09,Queens,Paint / Plaster,HPD,683,683
+2025-09,Queens,Heat / Hot Water,HPD,421,421
+2025-09,Staten Island,Illegal Parking,NYPD,1571,1571
+2025-09,Staten Island,Residential Noise,NYPD,916,916
+2025-09,Staten Island,Blocked Driveway,NYPD,477,477
+2025-09,Staten Island,Water System,DEP,432,432
+2025-09,Staten Island,Abandoned Vehicle,NYPD,426,426
+2025-09,Staten Island,Dirty Condition,DSNY,372,372
+2025-09,Staten Island,Street Condition,DOT,353,353
+2025-09,Staten Island,Unsanitary Condition,HPD,278,278
+2025-09,Staten Island,Street Noise,NYPD,222,222
+2025-09,Staten Island,Noise (DEP),DEP,200,200
+2025-09,Staten Island,Commercial Noise,NYPD,108,108
+2025-09,Staten Island,Plumbing,HPD,103,103
+2025-09,Staten Island,Vehicle Noise,NYPD,97,97
+2025-09,Staten Island,Paint / Plaster,HPD,92,92
+2025-09,Staten Island,Heat / Hot Water,HPD,51,51
+2025-10,Bronx,Residential Noise,NYPD,25986,7310
+2025-10,Bronx,Heat / Hot Water,HPD,10316,10316
+2025-10,Bronx,Illegal Parking,NYPD,7907,7907
+2025-10,Bronx,Unsanitary Condition,HPD,3778,3778
+2025-10,Bronx,Street Noise,NYPD,3053,3053
+2025-10,Bronx,Blocked Driveway,NYPD,2448,2448
+2025-10,Bronx,Paint / Plaster,HPD,2081,2081
+2025-10,Bronx,Plumbing,HPD,2027,2027
+2025-10,Bronx,Abandoned Vehicle,NYPD,795,795
+2025-10,Bronx,Water System,DEP,720,720
+2025-10,Bronx,Dirty Condition,DSNY,713,713
+2025-10,Bronx,Commercial Noise,NYPD,539,539
+2025-10,Bronx,Vehicle Noise,NYPD,514,514
+2025-10,Bronx,Noise (DEP),DEP,512,512
+2025-10,Bronx,Street Condition,DOT,444,444
+2025-10,Brooklyn,Illegal Parking,NYPD,19577,19577
+2025-10,Brooklyn,Residential Noise,NYPD,9728,9728
+2025-10,Brooklyn,Heat / Hot Water,HPD,9182,9182
+2025-10,Brooklyn,Blocked Driveway,NYPD,5496,5496
+2025-10,Brooklyn,Street Noise,NYPD,3652,3652
+2025-10,Brooklyn,Unsanitary Condition,HPD,3339,3339
+2025-10,Brooklyn,Commercial Noise,NYPD,1923,1923
+2025-10,Brooklyn,Plumbing,HPD,1753,1753
+2025-10,Brooklyn,Dirty Condition,DSNY,1742,1742
+2025-10,Brooklyn,Noise (DEP),DEP,1593,1593
+2025-10,Brooklyn,Paint / Plaster,HPD,1577,1577
+2025-10,Brooklyn,Abandoned Vehicle,NYPD,1428,1428
+2025-10,Brooklyn,Street Condition,DOT,1246,1246
+2025-10,Brooklyn,Water System,DEP,959,959
+2025-10,Brooklyn,Vehicle Noise,NYPD,887,887
+2025-10,Citywide,Illegal Parking,NYPD,51073,51073
+2025-10,Citywide,Residential Noise,NYPD,49182,30506
+2025-10,Citywide,Heat / Hot Water,HPD,31858,31858
+2025-10,Citywide,Street Noise,NYPD,15538,15538
+2025-10,Citywide,Blocked Driveway,NYPD,15481,15481
+2025-10,Citywide,Unsanitary Condition,HPD,11569,11569
+2025-10,Citywide,Plumbing,HPD,6262,6262
+2025-10,Citywide,Commercial Noise,NYPD,5856,5856
+2025-10,Citywide,Noise (DEP),DEP,5720,5720
+2025-10,Citywide,Paint / Plaster,HPD,5531,5531
+2025-10,Citywide,Abandoned Vehicle,NYPD,5276,5276
+2025-10,Citywide,Water System,DEP,5077,5077
+2025-10,Citywide,Dirty Condition,DSNY,5066,5066
+2025-10,Citywide,Street Condition,DOT,4829,4829
+2025-10,Citywide,Vehicle Noise,NYPD,3801,3801
+2025-10,Manhattan,Heat / Hot Water,HPD,7828,7828
+2025-10,Manhattan,Illegal Parking,NYPD,6224,6224
+2025-10,Manhattan,Residential Noise,NYPD,6088,6088
+2025-10,Manhattan,Street Noise,NYPD,4801,4801
+2025-10,Manhattan,Unsanitary Condition,HPD,2584,2584
+2025-10,Manhattan,Noise (DEP),DEP,2365,2365
+2025-10,Manhattan,Commercial Noise,NYPD,1986,1986
+2025-10,Manhattan,Water System,DEP,1944,1944
+2025-10,Manhattan,Plumbing,HPD,1758,1758
+2025-10,Manhattan,Paint / Plaster,HPD,1216,1216
+2025-10,Manhattan,Dirty Condition,DSNY,1033,1033
+2025-10,Manhattan,Street Condition,DOT,913,913
+2025-10,Manhattan,Vehicle Noise,NYPD,772,772
+2025-10,Manhattan,Blocked Driveway,NYPD,432,432
+2025-10,Manhattan,Abandoned Vehicle,NYPD,278,278
+2025-10,Queens,Illegal Parking,NYPD,15891,15891
+2025-10,Queens,Blocked Driveway,NYPD,6659,6659
+2025-10,Queens,Residential Noise,NYPD,6482,6482
+2025-10,Queens,Heat / Hot Water,HPD,4232,4232
+2025-10,Queens,Street Noise,NYPD,3831,3831
+2025-10,Queens,Abandoned Vehicle,NYPD,2357,2357
+2025-10,Queens,Street Condition,DOT,1853,1853
+2025-10,Queens,Unsanitary Condition,HPD,1616,1616
+2025-10,Queens,Vehicle Noise,NYPD,1551,1551
+2025-10,Queens,Commercial Noise,NYPD,1304,1304
+2025-10,Queens,Dirty Condition,DSNY,1282,1282
+2025-10,Queens,Water System,DEP,1047,1047
+2025-10,Queens,Noise (DEP),DEP,1044,1044
+2025-10,Queens,Plumbing,HPD,612,612
+2025-10,Queens,Paint / Plaster,HPD,587,587
+2025-10,Staten Island,Illegal Parking,NYPD,1474,1474
+2025-10,Staten Island,Residential Noise,NYPD,898,898
+2025-10,Staten Island,Blocked Driveway,NYPD,446,446
+2025-10,Staten Island,Abandoned Vehicle,NYPD,418,418
+2025-10,Staten Island,Water System,DEP,406,406
+2025-10,Staten Island,Street Condition,DOT,367,367
+2025-10,Staten Island,Heat / Hot Water,HPD,300,300
+2025-10,Staten Island,Dirty Condition,DSNY,296,296
+2025-10,Staten Island,Unsanitary Condition,HPD,252,252
+2025-10,Staten Island,Noise (DEP),DEP,206,206
+2025-10,Staten Island,Street Noise,NYPD,201,201
+2025-10,Staten Island,Plumbing,HPD,112,112
+2025-10,Staten Island,Commercial Noise,NYPD,104,104
+2025-10,Staten Island,Vehicle Noise,NYPD,76,76
+2025-10,Staten Island,Paint / Plaster,HPD,70,70
+2025-11,Bronx,Residential Noise,NYPD,22216,7556
+2025-11,Bronx,Heat / Hot Water,HPD,16671,16671
+2025-11,Bronx,Illegal Parking,NYPD,6900,6900
+2025-11,Bronx,Unsanitary Condition,HPD,3148,3148
+2025-11,Bronx,Blocked Driveway,NYPD,2527,2527
+2025-11,Bronx,Plumbing,HPD,1936,1936
+2025-11,Bronx,Paint / Plaster,HPD,1687,1687
+2025-11,Bronx,Street Noise,NYPD,1471,1471
+2025-11,Bronx,Abandoned Vehicle,NYPD,709,709
+2025-11,Bronx,Dirty Condition,DSNY,641,641
+2025-11,Bronx,Water System,DEP,526,526
+2025-11,Bronx,Commercial Noise,NYPD,502,502
+2025-11,Bronx,Noise (DEP),DEP,496,496
+2025-11,Bronx,Vehicle Noise,NYPD,344,344
+2025-11,Bronx,Street Condition,DOT,314,314
+2025-11,Brooklyn,Illegal Parking,NYPD,18460,18460
+2025-11,Brooklyn,Heat / Hot Water,HPD,12582,12582
+2025-11,Brooklyn,Residential Noise,NYPD,9075,9075
+2025-11,Brooklyn,Blocked Driveway,NYPD,6061,6061
+2025-11,Brooklyn,Unsanitary Condition,HPD,2990,2990
+2025-11,Brooklyn,Street Noise,NYPD,2062,2062
+2025-11,Brooklyn,Plumbing,HPD,1648,1648
+2025-11,Brooklyn,Commercial Noise,NYPD,1615,1615
+2025-11,Brooklyn,Noise (DEP),DEP,1460,1460
+2025-11,Brooklyn,Abandoned Vehicle,NYPD,1434,1434
+2025-11,Brooklyn,Dirty Condition,DSNY,1385,1385
+2025-11,Brooklyn,Paint / Plaster,HPD,1370,1370
+2025-11,Brooklyn,Street Condition,DOT,1033,1033
+2025-11,Brooklyn,Water System,DEP,953,953
+2025-11,Brooklyn,Vehicle Noise,NYPD,656,656
+2025-11,Citywide,Heat / Hot Water,HPD,47946,47946
+2025-11,Citywide,Illegal Parking,NYPD,47373,47373
+2025-11,Citywide,Residential Noise,NYPD,43928,29268
+2025-11,Citywide,Blocked Driveway,NYPD,15990,15990
+2025-11,Citywide,Street Noise,NYPD,10005,10005
+2025-11,Citywide,Unsanitary Condition,HPD,9677,9677
+2025-11,Citywide,Plumbing,HPD,5761,5761
+2025-11,Citywide,Commercial Noise,NYPD,5109,5109
+2025-11,Citywide,Abandoned Vehicle,NYPD,4918,4918
+2025-11,Citywide,Noise (DEP),DEP,4869,4869
+2025-11,Citywide,Paint / Plaster,HPD,4701,4701
+2025-11,Citywide,Dirty Condition,DSNY,4077,4077
+2025-11,Citywide,Street Condition,DOT,4049,4049
+2025-11,Citywide,Water System,DEP,3682,3682
+2025-11,Citywide,Vehicle Noise,NYPD,3343,3343
+2025-11,Manhattan,Heat / Hot Water,HPD,11438,11438
+2025-11,Manhattan,Residential Noise,NYPD,6024,6024
+2025-11,Manhattan,Illegal Parking,NYPD,5910,5910
+2025-11,Manhattan,Street Noise,NYPD,3029,3029
+2025-11,Manhattan,Unsanitary Condition,HPD,2068,2068
+2025-11,Manhattan,Noise (DEP),DEP,1927,1927
+2025-11,Manhattan,Commercial Noise,NYPD,1808,1808
+2025-11,Manhattan,Plumbing,HPD,1422,1422
+2025-11,Manhattan,Paint / Plaster,HPD,1064,1064
+2025-11,Manhattan,Dirty Condition,DSNY,828,828
+2025-11,Manhattan,Street Condition,DOT,826,826
+2025-11,Manhattan,Vehicle Noise,NYPD,750,750
+2025-11,Manhattan,Water System,DEP,599,599
+2025-11,Manhattan,Blocked Driveway,NYPD,419,419
+2025-11,Manhattan,Abandoned Vehicle,NYPD,242,242
+2025-11,Queens,Illegal Parking,NYPD,14779,14779
+2025-11,Queens,Heat / Hot Water,HPD,6907,6907
+2025-11,Queens,Blocked Driveway,NYPD,6591,6591
+2025-11,Queens,Residential Noise,NYPD,5844,5844
+2025-11,Queens,Street Noise,NYPD,3303,3303
+2025-11,Queens,Abandoned Vehicle,NYPD,2148,2148
+2025-11,Queens,Street Condition,DOT,1562,1562
+2025-11,Queens,Vehicle Noise,NYPD,1539,1539
+2025-11,Queens,Unsanitary Condition,HPD,1272,1272
+2025-11,Queens,Commercial Noise,NYPD,1069,1069
+2025-11,Queens,Water System,DEP,998,998
+2025-11,Queens,Dirty Condition,DSNY,988,988
+2025-11,Queens,Noise (DEP),DEP,848,848
+2025-11,Queens,Plumbing,HPD,648,648
+2025-11,Queens,Paint / Plaster,HPD,523,523
+2025-11,Staten Island,Illegal Parking,NYPD,1323,1323
+2025-11,Staten Island,Residential Noise,NYPD,768,768
+2025-11,Staten Island,Water System,DEP,606,606
+2025-11,Staten Island,Blocked Driveway,NYPD,392,392
+2025-11,Staten Island,Abandoned Vehicle,NYPD,383,383
+2025-11,Staten Island,Heat / Hot Water,HPD,348,348
+2025-11,Staten Island,Street Condition,DOT,310,310
+2025-11,Staten Island,Dirty Condition,DSNY,235,235
+2025-11,Staten Island,Unsanitary Condition,HPD,199,199
+2025-11,Staten Island,Street Noise,NYPD,140,140
+2025-11,Staten Island,Noise (DEP),DEP,138,138
+2025-11,Staten Island,Commercial Noise,NYPD,115,115
+2025-11,Staten Island,Plumbing,HPD,107,107
+2025-11,Staten Island,Paint / Plaster,HPD,57,57
+2025-11,Staten Island,Vehicle Noise,NYPD,54,54
+2025-12,Bronx,Residential Noise,NYPD,37472,7553
+2025-12,Bronx,Heat / Hot Water,HPD,22787,22787
+2025-12,Bronx,Illegal Parking,NYPD,6455,6455
+2025-12,Bronx,Unsanitary Condition,HPD,3216,3216
+2025-12,Bronx,Blocked Driveway,NYPD,2440,2440
+2025-12,Bronx,Plumbing,HPD,2378,2378
+2025-12,Bronx,Paint / Plaster,HPD,1870,1870
+2025-12,Bronx,Dirty Condition,DSNY,652,652
+2025-12,Bronx,Street Noise,NYPD,648,648
+2025-12,Bronx,Abandoned Vehicle,NYPD,594,594
+2025-12,Bronx,Street Condition,DOT,541,541
+2025-12,Bronx,Noise (DEP),DEP,511,511
+2025-12,Bronx,Water System,DEP,490,490
+2025-12,Bronx,Commercial Noise,NYPD,413,413
+2025-12,Bronx,Vehicle Noise,NYPD,277,277
+2025-12,Brooklyn,Illegal Parking,NYPD,17623,17623
+2025-12,Brooklyn,Heat / Hot Water,HPD,16868,16868
+2025-12,Brooklyn,Residential Noise,NYPD,8313,8313
+2025-12,Brooklyn,Blocked Driveway,NYPD,6154,6154
+2025-12,Brooklyn,Unsanitary Condition,HPD,2988,2988
+2025-12,Brooklyn,Plumbing,HPD,2054,2054
+2025-12,Brooklyn,Paint / Plaster,HPD,1614,1614
+2025-12,Brooklyn,Abandoned Vehicle,NYPD,1404,1404
+2025-12,Brooklyn,Dirty Condition,DSNY,1255,1255
+2025-12,Brooklyn,Noise (DEP),DEP,1224,1224
+2025-12,Brooklyn,Street Condition,DOT,1208,1208
+2025-12,Brooklyn,Water System,DEP,1184,1184
+2025-12,Brooklyn,Commercial Noise,NYPD,1133,1133
+2025-12,Brooklyn,Street Noise,NYPD,1125,1125
+2025-12,Brooklyn,Vehicle Noise,NYPD,572,572
+2025-12,Citywide,Heat / Hot Water,HPD,63902,63902
+2025-12,Citywide,Residential Noise,NYPD,57386,27467
+2025-12,Citywide,Illegal Parking,NYPD,44161,44161
+2025-12,Citywide,Blocked Driveway,NYPD,16409,16409
+2025-12,Citywide,Unsanitary Condition,HPD,9690,9690
+2025-12,Citywide,Plumbing,HPD,6838,6838
+2025-12,Citywide,Paint / Plaster,HPD,5183,5183
+2025-12,Citywide,Street Condition,DOT,4830,4830
+2025-12,Citywide,Street Noise,NYPD,4787,4787
+2025-12,Citywide,Abandoned Vehicle,NYPD,4576,4576
+2025-12,Citywide,Water System,DEP,4221,4221
+2025-12,Citywide,Commercial Noise,NYPD,3964,3964
+2025-12,Citywide,Noise (DEP),DEP,3860,3860
+2025-12,Citywide,Dirty Condition,DSNY,3820,3820
+2025-12,Citywide,Vehicle Noise,NYPD,3126,3126
+2025-12,Manhattan,Heat / Hot Water,HPD,15586,15586
+2025-12,Manhattan,Residential Noise,NYPD,5609,5609
+2025-12,Manhattan,Illegal Parking,NYPD,4922,4922
+2025-12,Manhattan,Unsanitary Condition,HPD,1976,1976
+2025-12,Manhattan,Street Noise,NYPD,1634,1634
+2025-12,Manhattan,Commercial Noise,NYPD,1549,1549
+2025-12,Manhattan,Plumbing,HPD,1476,1476
+2025-12,Manhattan,Noise (DEP),DEP,1302,1302
+2025-12,Manhattan,Paint / Plaster,HPD,1075,1075
+2025-12,Manhattan,Street Condition,DOT,722,722
+2025-12,Manhattan,Dirty Condition,DSNY,718,718
+2025-12,Manhattan,Vehicle Noise,NYPD,630,630
+2025-12,Manhattan,Water System,DEP,537,537
+2025-12,Manhattan,Blocked Driveway,NYPD,417,417
+2025-12,Manhattan,Abandoned Vehicle,NYPD,229,229
+2025-12,Queens,Illegal Parking,NYPD,13828,13828
+2025-12,Queens,Heat / Hot Water,HPD,8141,8141
+2025-12,Queens,Blocked Driveway,NYPD,6886,6886
+2025-12,Queens,Residential Noise,NYPD,5346,5346
+2025-12,Queens,Abandoned Vehicle,NYPD,1999,1999
+2025-12,Queens,Street Condition,DOT,1816,1816
+2025-12,Queens,Vehicle Noise,NYPD,1578,1578
+2025-12,Queens,Water System,DEP,1495,1495
+2025-12,Queens,Unsanitary Condition,HPD,1314,1314
+2025-12,Queens,Street Noise,NYPD,1313,1313
+2025-12,Queens,Dirty Condition,DSNY,932,932
+2025-12,Queens,Commercial Noise,NYPD,805,805
+2025-12,Queens,Plumbing,HPD,796,796
+2025-12,Queens,Noise (DEP),DEP,697,697
+2025-12,Queens,Paint / Plaster,HPD,559,559
+2025-12,Staten Island,Illegal Parking,NYPD,1331,1331
+2025-12,Staten Island,Residential Noise,NYPD,646,646
+2025-12,Staten Island,Street Condition,DOT,531,531
+2025-12,Staten Island,Heat / Hot Water,HPD,520,520
+2025-12,Staten Island,Water System,DEP,514,514
+2025-12,Staten Island,Blocked Driveway,NYPD,511,511
+2025-12,Staten Island,Abandoned Vehicle,NYPD,350,350
+2025-12,Staten Island,Dirty Condition,DSNY,263,263
+2025-12,Staten Island,Unsanitary Condition,HPD,196,196
+2025-12,Staten Island,Plumbing,HPD,133,133
+2025-12,Staten Island,Noise (DEP),DEP,126,126
+2025-12,Staten Island,Vehicle Noise,NYPD,69,69
+2025-12,Staten Island,Street Noise,NYPD,67,67
+2025-12,Staten Island,Paint / Plaster,HPD,65,65
+2025-12,Staten Island,Commercial Noise,NYPD,64,64
+2026-01,Bronx,Heat / Hot Water,HPD,27176,27176
+2026-01,Bronx,Residential Noise,NYPD,9046,9046
+2026-01,Bronx,Illegal Parking,NYPD,6924,6924
+2026-01,Bronx,Unsanitary Condition,HPD,3653,3653
+2026-01,Bronx,Plumbing,HPD,2890,2890
+2026-01,Bronx,Blocked Driveway,NYPD,2849,2849
+2026-01,Bronx,Paint / Plaster,HPD,2138,2138
+2026-01,Bronx,Dirty Condition,DSNY,725,725
+2026-01,Bronx,Abandoned Vehicle,NYPD,612,612
+2026-01,Bronx,Water System,DEP,595,595
+2026-01,Bronx,Street Noise,NYPD,594,594
+2026-01,Bronx,Street Condition,DOT,575,575
+2026-01,Bronx,Noise (DEP),DEP,470,470
+2026-01,Bronx,Commercial Noise,NYPD,378,378
+2026-01,Bronx,Vehicle Noise,NYPD,278,278
+2026-01,Brooklyn,Heat / Hot Water,HPD,21945,21945
+2026-01,Brooklyn,Illegal Parking,NYPD,20386,20386
+2026-01,Brooklyn,Residential Noise,NYPD,7980,7980
+2026-01,Brooklyn,Blocked Driveway,NYPD,6370,6370
+2026-01,Brooklyn,Unsanitary Condition,HPD,3178,3178
+2026-01,Brooklyn,Plumbing,HPD,2439,2439
+2026-01,Brooklyn,Paint / Plaster,HPD,1743,1743
+2026-01,Brooklyn,Water System,DEP,1660,1660
+2026-01,Brooklyn,Dirty Condition,DSNY,1440,1440
+2026-01,Brooklyn,Abandoned Vehicle,NYPD,1363,1363
+2026-01,Brooklyn,Noise (DEP),DEP,1256,1256
+2026-01,Brooklyn,Street Condition,DOT,1159,1159
+2026-01,Brooklyn,Commercial Noise,NYPD,1114,1114
+2026-01,Brooklyn,Street Noise,NYPD,862,862
+2026-01,Brooklyn,Vehicle Noise,NYPD,547,547
+2026-01,Citywide,Heat / Hot Water,HPD,79928,79928
+2026-01,Citywide,Illegal Parking,NYPD,48717,48717
+2026-01,Citywide,Residential Noise,NYPD,28739,28739
+2026-01,Citywide,Blocked Driveway,NYPD,17407,17407
+2026-01,Citywide,Unsanitary Condition,HPD,10960,10960
+2026-01,Citywide,Plumbing,HPD,8693,8693
+2026-01,Citywide,Water System,DEP,6337,6337
+2026-01,Citywide,Paint / Plaster,HPD,6029,6029
+2026-01,Citywide,Street Condition,DOT,5141,5141
+2026-01,Citywide,Abandoned Vehicle,NYPD,4549,4549
+2026-01,Citywide,Street Noise,NYPD,4418,4418
+2026-01,Citywide,Dirty Condition,DSNY,4135,4135
+2026-01,Citywide,Noise (DEP),DEP,3873,3873
+2026-01,Citywide,Commercial Noise,NYPD,3790,3790
+2026-01,Citywide,Vehicle Noise,NYPD,2906,2906
+2026-01,Manhattan,Heat / Hot Water,HPD,19252,19252
+2026-01,Manhattan,Residential Noise,NYPD,5822,5822
+2026-01,Manhattan,Illegal Parking,NYPD,4647,4647
+2026-01,Manhattan,Unsanitary Condition,HPD,2414,2414
+2026-01,Manhattan,Plumbing,HPD,1976,1976
+2026-01,Manhattan,Street Noise,NYPD,1601,1601
+2026-01,Manhattan,Commercial Noise,NYPD,1528,1528
+2026-01,Manhattan,Noise (DEP),DEP,1367,1367
+2026-01,Manhattan,Paint / Plaster,HPD,1319,1319
+2026-01,Manhattan,Dirty Condition,DSNY,759,759
+2026-01,Manhattan,Street Condition,DOT,725,725
+2026-01,Manhattan,Water System,DEP,587,587
+2026-01,Manhattan,Vehicle Noise,NYPD,514,514
+2026-01,Manhattan,Blocked Driveway,NYPD,353,353
+2026-01,Manhattan,Abandoned Vehicle,NYPD,199,199
+2026-01,Queens,Illegal Parking,NYPD,15290,15290
+2026-01,Queens,Heat / Hot Water,HPD,10740,10740
+2026-01,Queens,Blocked Driveway,NYPD,7265,7265
+2026-01,Queens,Residential Noise,NYPD,5196,5196
+2026-01,Queens,Water System,DEP,2577,2577
+2026-01,Queens,Street Condition,DOT,2053,2053
+2026-01,Queens,Abandoned Vehicle,NYPD,2012,2012
+2026-01,Queens,Vehicle Noise,NYPD,1520,1520
+2026-01,Queens,Unsanitary Condition,HPD,1488,1488
+2026-01,Queens,Street Noise,NYPD,1289,1289
+2026-01,Queens,Plumbing,HPD,1151,1151
+2026-01,Queens,Dirty Condition,DSNY,970,970
+2026-01,Queens,Paint / Plaster,HPD,732,732
+2026-01,Queens,Commercial Noise,NYPD,719,719
+2026-01,Queens,Noise (DEP),DEP,675,675
+2026-01,Staten Island,Illegal Parking,NYPD,1468,1468
+2026-01,Staten Island,Water System,DEP,918,918
+2026-01,Staten Island,Heat / Hot Water,HPD,814,814
+2026-01,Staten Island,Residential Noise,NYPD,695,695
+2026-01,Staten Island,Street Condition,DOT,616,616
+2026-01,Staten Island,Blocked Driveway,NYPD,570,570
+2026-01,Staten Island,Abandoned Vehicle,NYPD,362,362
+2026-01,Staten Island,Dirty Condition,DSNY,241,241
+2026-01,Staten Island,Plumbing,HPD,237,237
+2026-01,Staten Island,Unsanitary Condition,HPD,227,227
+2026-01,Staten Island,Noise (DEP),DEP,105,105
+2026-01,Staten Island,Paint / Plaster,HPD,97,97
+2026-01,Staten Island,Street Noise,NYPD,71,71
+2026-01,Staten Island,Commercial Noise,NYPD,51,51
+2026-01,Staten Island,Vehicle Noise,NYPD,47,47
+2026-02,Bronx,Heat / Hot Water,HPD,20348,20348
+2026-02,Bronx,Residential Noise,NYPD,8540,8540
+2026-02,Bronx,Illegal Parking,NYPD,6703,6703
+2026-02,Bronx,Unsanitary Condition,HPD,3281,3281
+2026-02,Bronx,Blocked Driveway,NYPD,3090,3090
+2026-02,Bronx,Plumbing,HPD,2970,2970
+2026-02,Bronx,Paint / Plaster,HPD,2199,2199
+2026-02,Bronx,Water System,DEP,1001,1001
+2026-02,Bronx,Dirty Condition,DSNY,957,957
+2026-02,Bronx,Street Condition,DOT,704,704
+2026-02,Bronx,Street Noise,NYPD,541,541
+2026-02,Bronx,Abandoned Vehicle,NYPD,444,444
+2026-02,Bronx,Noise (DEP),DEP,394,394
+2026-02,Bronx,Commercial Noise,NYPD,332,332
+2026-02,Bronx,Vehicle Noise,NYPD,230,230
+2026-02,Brooklyn,Illegal Parking,NYPD,19483,19483
+2026-02,Brooklyn,Heat / Hot Water,HPD,16628,16628
+2026-02,Brooklyn,Residential Noise,NYPD,7625,7625
+2026-02,Brooklyn,Blocked Driveway,NYPD,7219,7219
+2026-02,Brooklyn,Plumbing,HPD,3164,3164
+2026-02,Brooklyn,Unsanitary Condition,HPD,2858,2858
+2026-02,Brooklyn,Water System,DEP,2705,2705
+2026-02,Brooklyn,Paint / Plaster,HPD,1806,1806
+2026-02,Brooklyn,Dirty Condition,DSNY,1776,1776
+2026-02,Brooklyn,Street Condition,DOT,1549,1549
+2026-02,Brooklyn,Noise (DEP),DEP,1206,1206
+2026-02,Brooklyn,Commercial Noise,NYPD,1058,1058
+2026-02,Brooklyn,Abandoned Vehicle,NYPD,994,994
+2026-02,Brooklyn,Street Noise,NYPD,883,883
+2026-02,Brooklyn,Vehicle Noise,NYPD,448,448
+2026-02,Citywide,Heat / Hot Water,HPD,59031,59031
+2026-02,Citywide,Illegal Parking,NYPD,47781,47781
+2026-02,Citywide,Residential Noise,NYPD,26949,26949
+2026-02,Citywide,Blocked Driveway,NYPD,19909,19909
+2026-02,Citywide,Plumbing,HPD,9705,9705
+2026-02,Citywide,Unsanitary Condition,HPD,9661,9661
+2026-02,Citywide,Water System,DEP,8036,8036
+2026-02,Citywide,Street Condition,DOT,6913,6913
+2026-02,Citywide,Paint / Plaster,HPD,6198,6198
+2026-02,Citywide,Dirty Condition,DSNY,5042,5042
+2026-02,Citywide,Street Noise,NYPD,4139,4139
+2026-02,Citywide,Noise (DEP),DEP,3972,3972
+2026-02,Citywide,Abandoned Vehicle,NYPD,3457,3457
+2026-02,Citywide,Commercial Noise,NYPD,3336,3336
+2026-02,Citywide,Vehicle Noise,NYPD,2184,2184
+2026-02,Manhattan,Heat / Hot Water,HPD,13773,13773
+2026-02,Manhattan,Residential Noise,NYPD,5589,5589
+2026-02,Manhattan,Illegal Parking,NYPD,4482,4482
+2026-02,Manhattan,Unsanitary Condition,HPD,2075,2075
+2026-02,Manhattan,Plumbing,HPD,1971,1971
+2026-02,Manhattan,Noise (DEP),DEP,1579,1579
+2026-02,Manhattan,Street Noise,NYPD,1540,1540
+2026-02,Manhattan,Paint / Plaster,HPD,1373,1373
+2026-02,Manhattan,Dirty Condition,DSNY,1200,1200
+2026-02,Manhattan,Commercial Noise,NYPD,1177,1177
+2026-02,Manhattan,Street Condition,DOT,1050,1050
+2026-02,Manhattan,Water System,DEP,757,757
+2026-02,Manhattan,Vehicle Noise,NYPD,441,441
+2026-02,Manhattan,Blocked Driveway,NYPD,370,370
+2026-02,Manhattan,Abandoned Vehicle,NYPD,164,164
+2026-02,Queens,Illegal Parking,NYPD,15326,15326
+2026-02,Queens,Blocked Driveway,NYPD,8334,8334
+2026-02,Queens,Heat / Hot Water,HPD,7501,7501
+2026-02,Queens,Residential Noise,NYPD,4602,4602
+2026-02,Queens,Water System,DEP,2862,2862
+2026-02,Queens,Street Condition,DOT,2821,2821
+2026-02,Queens,Abandoned Vehicle,NYPD,1498,1498
+2026-02,Queens,Plumbing,HPD,1363,1363
+2026-02,Queens,Unsanitary Condition,HPD,1235,1235
+2026-02,Queens,Street Noise,NYPD,1123,1123
+2026-02,Queens,Vehicle Noise,NYPD,1020,1020
+2026-02,Queens,Dirty Condition,DSNY,946,946
+2026-02,Queens,Commercial Noise,NYPD,699,699
+2026-02,Queens,Paint / Plaster,HPD,689,689
+2026-02,Queens,Noise (DEP),DEP,686,686
+2026-02,Staten Island,Illegal Parking,NYPD,1786,1786
+2026-02,Staten Island,Blocked Driveway,NYPD,894,894
+2026-02,Staten Island,Heat / Hot Water,HPD,781,781
+2026-02,Staten Island,Street Condition,DOT,776,776
+2026-02,Staten Island,Water System,DEP,711,711
+2026-02,Staten Island,Residential Noise,NYPD,592,592
+2026-02,Staten Island,Abandoned Vehicle,NYPD,357,357
+2026-02,Staten Island,Plumbing,HPD,237,237
+2026-02,Staten Island,Unsanitary Condition,HPD,212,212
+2026-02,Staten Island,Dirty Condition,DSNY,163,163
+2026-02,Staten Island,Paint / Plaster,HPD,131,131
+2026-02,Staten Island,Noise (DEP),DEP,107,107
+2026-02,Staten Island,Commercial Noise,NYPD,70,70
+2026-02,Staten Island,Street Noise,NYPD,52,52
+2026-02,Staten Island,Vehicle Noise,NYPD,44,44
+2026-03,Bronx,Heat / Hot Water,HPD,10787,10787
+2026-03,Bronx,Residential Noise,NYPD,9944,9944
+2026-03,Bronx,Illegal Parking,NYPD,8740,8740
+2026-03,Bronx,Street Condition,DOT,3869,3869
+2026-03,Bronx,Unsanitary Condition,HPD,3505,3505
+2026-03,Bronx,Blocked Driveway,NYPD,2783,2783
+2026-03,Bronx,Plumbing,HPD,2281,2281
+2026-03,Bronx,Paint / Plaster,HPD,2146,2146
+2026-03,Bronx,Street Noise,NYPD,2134,2134
+2026-03,Bronx,Dirty Condition,DSNY,1470,1470
+2026-03,Bronx,Abandoned Vehicle,NYPD,994,994
+2026-03,Bronx,Commercial Noise,NYPD,653,653
+2026-03,Bronx,Water System,DEP,646,646
+2026-03,Bronx,Vehicle Noise,NYPD,616,616
+2026-03,Bronx,Noise (DEP),DEP,596,596
+2026-03,Brooklyn,Illegal Parking,NYPD,21335,21335
+2026-03,Brooklyn,Residential Noise,NYPD,9464,9464
+2026-03,Brooklyn,Heat / Hot Water,HPD,7978,7978
+2026-03,Brooklyn,Blocked Driveway,NYPD,6012,6012
+2026-03,Brooklyn,Street Condition,DOT,5512,5512
+2026-03,Brooklyn,Unsanitary Condition,HPD,2987,2987
+2026-03,Brooklyn,Dirty Condition,DSNY,2841,2841
+2026-03,Brooklyn,Street Noise,NYPD,2707,2707
+2026-03,Brooklyn,Abandoned Vehicle,NYPD,2531,2531
+2026-03,Brooklyn,Plumbing,HPD,2032,2032
+2026-03,Brooklyn,Noise (DEP),DEP,1928,1928
+2026-03,Brooklyn,Water System,DEP,1908,1908
+2026-03,Brooklyn,Paint / Plaster,HPD,1768,1768
+2026-03,Brooklyn,Commercial Noise,NYPD,1691,1691
+2026-03,Brooklyn,Vehicle Noise,NYPD,866,866
+2026-03,Citywide,Illegal Parking,NYPD,54104,54104
+2026-03,Citywide,Residential Noise,NYPD,31823,31823
+2026-03,Citywide,Heat / Hot Water,HPD,29783,29783
+2026-03,Citywide,Street Condition,DOT,28690,28690
+2026-03,Citywide,Blocked Driveway,NYPD,16388,16388
+2026-03,Citywide,Street Noise,NYPD,10865,10865
+2026-03,Citywide,Unsanitary Condition,HPD,10345,10345
+2026-03,Citywide,Dirty Condition,DSNY,7826,7826
+2026-03,Citywide,Abandoned Vehicle,NYPD,7660,7660
+2026-03,Citywide,Plumbing,HPD,6925,6925
+2026-03,Citywide,Paint / Plaster,HPD,6014,6014
+2026-03,Citywide,Noise (DEP),DEP,5992,5992
+2026-03,Citywide,Water System,DEP,5529,5529
+2026-03,Citywide,Commercial Noise,NYPD,5199,5199
+2026-03,Citywide,Vehicle Noise,NYPD,4306,4306
+2026-03,Manhattan,Heat / Hot Water,HPD,6940,6940
+2026-03,Manhattan,Illegal Parking,NYPD,5992,5992
+2026-03,Manhattan,Residential Noise,NYPD,5886,5886
+2026-03,Manhattan,Street Condition,DOT,4293,4293
+2026-03,Manhattan,Street Noise,NYPD,3568,3568
+2026-03,Manhattan,Noise (DEP),DEP,2325,2325
+2026-03,Manhattan,Unsanitary Condition,HPD,2212,2212
+2026-03,Manhattan,Commercial Noise,NYPD,1843,1843
+2026-03,Manhattan,Plumbing,HPD,1577,1577
+2026-03,Manhattan,Paint / Plaster,HPD,1329,1329
+2026-03,Manhattan,Dirty Condition,DSNY,1149,1149
+2026-03,Manhattan,Vehicle Noise,NYPD,997,997
+2026-03,Manhattan,Water System,DEP,545,545
+2026-03,Manhattan,Blocked Driveway,NYPD,400,400
+2026-03,Manhattan,Abandoned Vehicle,NYPD,295,295
+2026-03,Queens,Illegal Parking,NYPD,16419,16419
+2026-03,Queens,Street Condition,DOT,11994,11994
+2026-03,Queens,Blocked Driveway,NYPD,6656,6656
+2026-03,Queens,Residential Noise,NYPD,5743,5743
+2026-03,Queens,Heat / Hot Water,HPD,3683,3683
+2026-03,Queens,Abandoned Vehicle,NYPD,3240,3240
+2026-03,Queens,Street Noise,NYPD,2277,2277
+2026-03,Queens,Water System,DEP,1953,1953
+2026-03,Queens,Dirty Condition,DSNY,1916,1916
+2026-03,Queens,Vehicle Noise,NYPD,1722,1722
+2026-03,Queens,Unsanitary Condition,HPD,1375,1375
+2026-03,Queens,Noise (DEP),DEP,977,977
+2026-03,Queens,Commercial Noise,NYPD,948,948
+2026-03,Queens,Plumbing,HPD,874,874
+2026-03,Queens,Paint / Plaster,HPD,690,690
+2026-03,Staten Island,Street Condition,DOT,2896,2896
+2026-03,Staten Island,Illegal Parking,NYPD,1618,1618
+2026-03,Staten Island,Residential Noise,NYPD,786,786
+2026-03,Staten Island,Abandoned Vehicle,NYPD,600,600
+2026-03,Staten Island,Blocked Driveway,NYPD,537,537
+2026-03,Staten Island,Water System,DEP,477,477
+2026-03,Staten Island,Dirty Condition,DSNY,450,450
+2026-03,Staten Island,Heat / Hot Water,HPD,395,395
+2026-03,Staten Island,Unsanitary Condition,HPD,266,266
+2026-03,Staten Island,Street Noise,NYPD,179,179
+2026-03,Staten Island,Noise (DEP),DEP,166,166
+2026-03,Staten Island,Plumbing,HPD,161,161
+2026-03,Staten Island,Vehicle Noise,NYPD,104,104
+2026-03,Staten Island,Paint / Plaster,HPD,81,81
+2026-03,Staten Island,Commercial Noise,NYPD,64,64
+2026-04,Bronx,Residential Noise,NYPD,9103,9103
+2026-04,Bronx,Illegal Parking,NYPD,8027,8027
+2026-04,Bronx,Heat / Hot Water,HPD,6316,6316
+2026-04,Bronx,Unsanitary Condition,HPD,3367,3367
+2026-04,Bronx,Street Noise,NYPD,3089,3089
+2026-04,Bronx,Blocked Driveway,NYPD,2263,2263
+2026-04,Bronx,Plumbing,HPD,2243,2243
+2026-04,Bronx,Street Condition,DOT,2029,2029
+2026-04,Bronx,Paint / Plaster,HPD,1920,1920
+2026-04,Bronx,Abandoned Vehicle,NYPD,963,963
+2026-04,Bronx,Dirty Condition,DSNY,927,927
+2026-04,Bronx,Vehicle Noise,NYPD,819,819
+2026-04,Bronx,Water System,DEP,772,772
+2026-04,Bronx,Commercial Noise,NYPD,641,641
+2026-04,Bronx,Noise (DEP),DEP,575,575
+2026-04,Brooklyn,Illegal Parking,NYPD,20111,20111
+2026-04,Brooklyn,Residential Noise,NYPD,9097,9097
+2026-04,Brooklyn,Heat / Hot Water,HPD,5812,5812
+2026-04,Brooklyn,Blocked Driveway,NYPD,5147,5147
+2026-04,Brooklyn,Street Condition,DOT,3523,3523
+2026-04,Brooklyn,Street Noise,NYPD,3049,3049
+2026-04,Brooklyn,Unsanitary Condition,HPD,3027,3027
+2026-04,Brooklyn,Abandoned Vehicle,NYPD,2195,2195
+2026-04,Brooklyn,Plumbing,HPD,1881,1881
+2026-04,Brooklyn,Noise (DEP),DEP,1856,1856
+2026-04,Brooklyn,Dirty Condition,DSNY,1817,1817
+2026-04,Brooklyn,Commercial Noise,NYPD,1695,1695
+2026-04,Brooklyn,Water System,DEP,1687,1687
+2026-04,Brooklyn,Paint / Plaster,HPD,1605,1605
+2026-04,Brooklyn,Vehicle Noise,NYPD,901,901
+2026-04,Citywide,Illegal Parking,NYPD,51438,51438
+2026-04,Citywide,Residential Noise,NYPD,30922,30922
+2026-04,Citywide,Heat / Hot Water,HPD,19553,19553
+2026-04,Citywide,Street Condition,DOT,15850,15850
+2026-04,Citywide,Blocked Driveway,NYPD,14436,14436
+2026-04,Citywide,Street Noise,NYPD,12689,12689
+2026-04,Citywide,Unsanitary Condition,HPD,10124,10124
+2026-04,Citywide,Abandoned Vehicle,NYPD,6950,6950
+2026-04,Citywide,Plumbing,HPD,6266,6266
+2026-04,Citywide,Noise (DEP),DEP,5836,5836
+2026-04,Citywide,Water System,DEP,5739,5739
+2026-04,Citywide,Dirty Condition,DSNY,5469,5469
+2026-04,Citywide,Paint / Plaster,HPD,5291,5291
+2026-04,Citywide,Commercial Noise,NYPD,5108,5108
+2026-04,Citywide,Vehicle Noise,NYPD,4285,4285
+2026-04,Manhattan,Illegal Parking,NYPD,6184,6184
+2026-04,Manhattan,Residential Noise,NYPD,5663,5663
+2026-04,Manhattan,Heat / Hot Water,HPD,4705,4705
+2026-04,Manhattan,Street Noise,NYPD,4126,4126
+2026-04,Manhattan,Street Condition,DOT,2442,2442
+2026-04,Manhattan,Unsanitary Condition,HPD,2167,2167
+2026-04,Manhattan,Noise (DEP),DEP,2137,2137
+2026-04,Manhattan,Commercial Noise,NYPD,1741,1741
+2026-04,Manhattan,Plumbing,HPD,1368,1368
+2026-04,Manhattan,Paint / Plaster,HPD,1152,1152
+2026-04,Manhattan,Vehicle Noise,NYPD,1006,1006
+2026-04,Manhattan,Dirty Condition,DSNY,995,995
+2026-04,Manhattan,Water System,DEP,636,636
+2026-04,Manhattan,Blocked Driveway,NYPD,406,406
+2026-04,Manhattan,Abandoned Vehicle,NYPD,274,274
+2026-04,Queens,Illegal Parking,NYPD,15721,15721
+2026-04,Queens,Street Condition,DOT,6428,6428
+2026-04,Queens,Blocked Driveway,NYPD,6188,6188
+2026-04,Queens,Residential Noise,NYPD,6166,6166
+2026-04,Queens,Abandoned Vehicle,NYPD,3007,3007
+2026-04,Queens,Heat / Hot Water,HPD,2531,2531
+2026-04,Queens,Street Noise,NYPD,2165,2165
+2026-04,Queens,Water System,DEP,1956,1956
+2026-04,Queens,Vehicle Noise,NYPD,1470,1470
+2026-04,Queens,Dirty Condition,DSNY,1381,1381
+2026-04,Queens,Unsanitary Condition,HPD,1309,1309
+2026-04,Queens,Noise (DEP),DEP,1067,1067
+2026-04,Queens,Commercial Noise,NYPD,960,960
+2026-04,Queens,Plumbing,HPD,662,662
+2026-04,Queens,Paint / Plaster,HPD,532,532
+2026-04,Staten Island,Illegal Parking,NYPD,1392,1392
+2026-04,Staten Island,Street Condition,DOT,1366,1366
+2026-04,Staten Island,Residential Noise,NYPD,893,893
+2026-04,Staten Island,Water System,DEP,687,687
+2026-04,Staten Island,Abandoned Vehicle,NYPD,511,511
+2026-04,Staten Island,Blocked Driveway,NYPD,432,432
+2026-04,Staten Island,Dirty Condition,DSNY,347,347
+2026-04,Staten Island,Street Noise,NYPD,259,259
+2026-04,Staten Island,Unsanitary Condition,HPD,254,254
+2026-04,Staten Island,Noise (DEP),DEP,200,200
+2026-04,Staten Island,Heat / Hot Water,HPD,189,189
+2026-04,Staten Island,Plumbing,HPD,112,112
+2026-04,Staten Island,Vehicle Noise,NYPD,89,89
+2026-04,Staten Island,Paint / Plaster,HPD,82,82
+2026-04,Staten Island,Commercial Noise,NYPD,71,71
+2026-05,Bronx,Residential Noise,NYPD,9127,9127
+2026-05,Bronx,Illegal Parking,NYPD,8651,8651
+2026-05,Bronx,Street Noise,NYPD,5781,5781
+2026-05,Bronx,Unsanitary Condition,HPD,3507,3507
+2026-05,Bronx,Heat / Hot Water,HPD,3080,3080
+2026-05,Bronx,Blocked Driveway,NYPD,2621,2621
+2026-05,Bronx,Plumbing,HPD,2312,2312
+2026-05,Bronx,Paint / Plaster,HPD,1894,1894
+2026-05,Bronx,Water System,DEP,1458,1458
+2026-05,Bronx,Vehicle Noise,NYPD,1144,1144
+2026-05,Bronx,Street Condition,DOT,990,990
+2026-05,Bronx,Dirty Condition,DSNY,969,969
+2026-05,Bronx,Commercial Noise,NYPD,876,876
+2026-05,Bronx,Abandoned Vehicle,NYPD,871,871
+2026-05,Bronx,Noise (DEP),DEP,558,558
+2026-05,Brooklyn,Illegal Parking,NYPD,21957,21957
+2026-05,Brooklyn,Residential Noise,NYPD,11414,11414
+2026-05,Brooklyn,Blocked Driveway,NYPD,6018,6018
+2026-05,Brooklyn,Street Noise,NYPD,5401,5401
+2026-05,Brooklyn,Unsanitary Condition,HPD,3577,3577
+2026-05,Brooklyn,Heat / Hot Water,HPD,3039,3039
+2026-05,Brooklyn,Street Condition,DOT,2912,2912
+2026-05,Brooklyn,Commercial Noise,NYPD,2422,2422
+2026-05,Brooklyn,Abandoned Vehicle,NYPD,2344,2344
+2026-05,Brooklyn,Noise (DEP),DEP,2031,2031
+2026-05,Brooklyn,Dirty Condition,DSNY,1984,1984
+2026-05,Brooklyn,Water System,DEP,1984,1984
+2026-05,Brooklyn,Plumbing,HPD,1895,1895
+2026-05,Brooklyn,Paint / Plaster,HPD,1660,1660
+2026-05,Brooklyn,Vehicle Noise,NYPD,1278,1278
+2026-05,Citywide,Illegal Parking,NYPD,56372,56372
+2026-05,Citywide,Residential Noise,NYPD,37268,37268
+2026-05,Citywide,Street Noise,NYPD,20021,20021
+2026-05,Citywide,Blocked Driveway,NYPD,16311,16311
+2026-05,Citywide,Street Condition,DOT,11777,11777
+2026-05,Citywide,Unsanitary Condition,HPD,11202,11202
+2026-05,Citywide,Heat / Hot Water,HPD,9823,9823
+2026-05,Citywide,Commercial Noise,NYPD,7065,7065
+2026-05,Citywide,Abandoned Vehicle,NYPD,6817,6817
+2026-05,Citywide,Plumbing,HPD,6552,6552
+2026-05,Citywide,Water System,DEP,6453,6453
+2026-05,Citywide,Noise (DEP),DEP,5986,5986
+2026-05,Citywide,Vehicle Noise,NYPD,5909,5909
+2026-05,Citywide,Dirty Condition,DSNY,5750,5750
+2026-05,Citywide,Paint / Plaster,HPD,5415,5415
+2026-05,Manhattan,Illegal Parking,NYPD,7128,7128
+2026-05,Manhattan,Residential Noise,NYPD,6716,6716
+2026-05,Manhattan,Street Noise,NYPD,5690,5690
+2026-05,Manhattan,Heat / Hot Water,HPD,2466,2466
+2026-05,Manhattan,Unsanitary Condition,HPD,2375,2375
+2026-05,Manhattan,Commercial Noise,NYPD,2324,2324
+2026-05,Manhattan,Noise (DEP),DEP,2063,2063
+2026-05,Manhattan,Street Condition,DOT,1605,1605
+2026-05,Manhattan,Plumbing,HPD,1397,1397
+2026-05,Manhattan,Paint / Plaster,HPD,1227,1227
+2026-05,Manhattan,Dirty Condition,DSNY,1111,1111
+2026-05,Manhattan,Vehicle Noise,NYPD,1022,1022
+2026-05,Manhattan,Water System,DEP,900,900
+2026-05,Manhattan,Blocked Driveway,NYPD,441,441
+2026-05,Manhattan,Abandoned Vehicle,NYPD,254,254
+2026-05,Queens,Illegal Parking,NYPD,16999,16999
+2026-05,Queens,Residential Noise,NYPD,8714,8714
+2026-05,Queens,Blocked Driveway,NYPD,6788,6788
+2026-05,Queens,Street Condition,DOT,5307,5307
+2026-05,Queens,Abandoned Vehicle,NYPD,2868,2868
+2026-05,Queens,Street Noise,NYPD,2634,2634
+2026-05,Queens,Vehicle Noise,NYPD,2326,2326
+2026-05,Queens,Water System,DEP,1689,1689
+2026-05,Queens,Unsanitary Condition,HPD,1502,1502
+2026-05,Queens,Dirty Condition,DSNY,1348,1348
+2026-05,Queens,Commercial Noise,NYPD,1300,1300
+2026-05,Queens,Heat / Hot Water,HPD,1163,1163
+2026-05,Queens,Noise (DEP),DEP,1150,1150
+2026-05,Queens,Plumbing,HPD,856,856
+2026-05,Queens,Paint / Plaster,HPD,580,580
+2026-05,Staten Island,Illegal Parking,NYPD,1634,1634
+2026-05,Staten Island,Residential Noise,NYPD,1295,1295
+2026-05,Staten Island,Street Condition,DOT,931,931
+2026-05,Staten Island,Street Noise,NYPD,515,515
+2026-05,Staten Island,Abandoned Vehicle,NYPD,480,480
+2026-05,Staten Island,Blocked Driveway,NYPD,443,443
+2026-05,Staten Island,Water System,DEP,421,421
+2026-05,Staten Island,Dirty Condition,DSNY,337,337
+2026-05,Staten Island,Unsanitary Condition,HPD,241,241
+2026-05,Staten Island,Noise (DEP),DEP,184,184
+2026-05,Staten Island,Commercial Noise,NYPD,143,143
+2026-05,Staten Island,Vehicle Noise,NYPD,138,138
+2026-05,Staten Island,Plumbing,HPD,92,92
+2026-05,Staten Island,Heat / Hot Water,HPD,75,75
+2026-05,Staten Island,Paint / Plaster,HPD,54,54
+2026-06,Bronx,Street Noise,NYPD,8555,8555
+2026-06,Bronx,Illegal Parking,NYPD,8253,8253
+2026-06,Bronx,Residential Noise,NYPD,7843,7843
+2026-06,Bronx,Unsanitary Condition,HPD,3483,3483
+2026-06,Bronx,Water System,DEP,2929,2929
+2026-06,Bronx,Blocked Driveway,NYPD,2613,2613
+2026-06,Bronx,Plumbing,HPD,2225,2225
+2026-06,Bronx,Paint / Plaster,HPD,1869,1869
+2026-06,Bronx,Heat / Hot Water,HPD,1290,1290
+2026-06,Bronx,Vehicle Noise,NYPD,1211,1211
+2026-06,Bronx,Dirty Condition,DSNY,1047,1047
+2026-06,Bronx,Abandoned Vehicle,NYPD,933,933
+2026-06,Bronx,Street Condition,DOT,884,884
+2026-06,Bronx,Commercial Noise,NYPD,612,612
+2026-06,Bronx,Noise (DEP),DEP,513,513
+2026-06,Brooklyn,Illegal Parking,NYPD,22224,22224
+2026-06,Brooklyn,Residential Noise,NYPD,10238,10238
+2026-06,Brooklyn,Blocked Driveway,NYPD,5830,5830
+2026-06,Brooklyn,Street Noise,NYPD,5470,5470
+2026-06,Brooklyn,Unsanitary Condition,HPD,3590,3590
+2026-06,Brooklyn,Street Condition,DOT,3039,3039
+2026-06,Brooklyn,Water System,DEP,2473,2473
+2026-06,Brooklyn,Dirty Condition,DSNY,2287,2287
+2026-06,Brooklyn,Abandoned Vehicle,NYPD,2186,2186
+2026-06,Brooklyn,Commercial Noise,NYPD,1990,1990
+2026-06,Brooklyn,Plumbing,HPD,1702,1702
+2026-06,Brooklyn,Noise (DEP),DEP,1668,1668
+2026-06,Brooklyn,Paint / Plaster,HPD,1501,1501
+2026-06,Brooklyn,Heat / Hot Water,HPD,1429,1429
+2026-06,Brooklyn,Vehicle Noise,NYPD,1319,1319
+2026-06,Citywide,Illegal Parking,NYPD,56689,56689
+2026-06,Citywide,Residential Noise,NYPD,34039,34039
+2026-06,Citywide,Street Noise,NYPD,23790,23790
+2026-06,Citywide,Blocked Driveway,NYPD,16688,16688
+2026-06,Citywide,Unsanitary Condition,HPD,11501,11501
+2026-06,Citywide,Street Condition,DOT,10852,10852
+2026-06,Citywide,Water System,DEP,9169,9169
+2026-06,Citywide,Abandoned Vehicle,NYPD,6834,6834
+2026-06,Citywide,Dirty Condition,DSNY,6621,6621
+2026-06,Citywide,Plumbing,HPD,6142,6142
+2026-06,Citywide,Vehicle Noise,NYPD,6024,6024
+2026-06,Citywide,Commercial Noise,NYPD,5625,5625
+2026-06,Citywide,Paint / Plaster,HPD,5180,5180
+2026-06,Citywide,Noise (DEP),DEP,5151,5151
+2026-06,Citywide,Heat / Hot Water,HPD,4388,4388
+2026-06,Manhattan,Illegal Parking,NYPD,6779,6779
+2026-06,Manhattan,Street Noise,NYPD,6171,6171
+2026-06,Manhattan,Residential Noise,NYPD,4884,4884
+2026-06,Manhattan,Unsanitary Condition,HPD,2441,2441
+2026-06,Manhattan,Commercial Noise,NYPD,1770,1770
+2026-06,Manhattan,Noise (DEP),DEP,1764,1764
+2026-06,Manhattan,Water System,DEP,1548,1548
+2026-06,Manhattan,Street Condition,DOT,1477,1477
+2026-06,Manhattan,Plumbing,HPD,1399,1399
+2026-06,Manhattan,Dirty Condition,DSNY,1352,1352
+2026-06,Manhattan,Paint / Plaster,HPD,1199,1199
+2026-06,Manhattan,Heat / Hot Water,HPD,1132,1132
+2026-06,Manhattan,Vehicle Noise,NYPD,919,919
+2026-06,Manhattan,Blocked Driveway,NYPD,450,450
+2026-06,Manhattan,Abandoned Vehicle,NYPD,231,231
+2026-06,Queens,Illegal Parking,NYPD,17842,17842
+2026-06,Queens,Residential Noise,NYPD,9773,9773
+2026-06,Queens,Blocked Driveway,NYPD,7311,7311
+2026-06,Queens,Street Condition,DOT,4880,4880
+2026-06,Queens,Street Noise,NYPD,3031,3031
+2026-06,Queens,Abandoned Vehicle,NYPD,2970,2970
+2026-06,Queens,Vehicle Noise,NYPD,2458,2458
+2026-06,Queens,Water System,DEP,1819,1819
+2026-06,Queens,Unsanitary Condition,HPD,1738,1738
+2026-06,Queens,Dirty Condition,DSNY,1534,1534
+2026-06,Queens,Commercial Noise,NYPD,1167,1167
+2026-06,Queens,Noise (DEP),DEP,1024,1024
+2026-06,Queens,Plumbing,HPD,684,684
+2026-06,Queens,Paint / Plaster,HPD,540,540
+2026-06,Queens,Heat / Hot Water,HPD,468,468
+2026-06,Staten Island,Illegal Parking,NYPD,1588,1588
+2026-06,Staten Island,Residential Noise,NYPD,1299,1299
+2026-06,Staten Island,Street Noise,NYPD,562,562
+2026-06,Staten Island,Street Condition,DOT,545,545
+2026-06,Staten Island,Abandoned Vehicle,NYPD,514,514
+2026-06,Staten Island,Blocked Driveway,NYPD,483,483
+2026-06,Staten Island,Dirty Condition,DSNY,401,401
+2026-06,Staten Island,Water System,DEP,400,400
+2026-06,Staten Island,Unsanitary Condition,HPD,249,249
+2026-06,Staten Island,Noise (DEP),DEP,182,182
+2026-06,Staten Island,Plumbing,HPD,132,132
+2026-06,Staten Island,Vehicle Noise,NYPD,117,117
+2026-06,Staten Island,Commercial Noise,NYPD,86,86
+2026-06,Staten Island,Paint / Plaster,HPD,71,71
+2026-06,Staten Island,Heat / Hot Water,HPD,69,69
+2026-07,Bronx,Street Noise,NYPD,10573,10573
+2026-07,Bronx,Residential Noise,NYPD,7842,7842
+2026-07,Bronx,Illegal Parking,NYPD,7556,7556
+2026-07,Bronx,Water System,DEP,7490,7490
+2026-07,Bronx,Unsanitary Condition,HPD,4050,4050
+2026-07,Bronx,Plumbing,HPD,3626,3626
+2026-07,Bronx,Blocked Driveway,NYPD,2511,2511
+2026-07,Bronx,Paint / Plaster,HPD,1978,1978
+2026-07,Bronx,Heat / Hot Water,HPD,1423,1423
+2026-07,Bronx,Vehicle Noise,NYPD,1373,1373
+2026-07,Bronx,Dirty Condition,DSNY,1214,1214
+2026-07,Bronx,Abandoned Vehicle,NYPD,868,868
+2026-07,Bronx,Street Condition,DOT,850,850
+2026-07,Bronx,Commercial Noise,NYPD,781,781
+2026-07,Bronx,Noise (DEP),DEP,455,455
+2026-07,Brooklyn,Illegal Parking,NYPD,18063,18063
+2026-07,Brooklyn,Residential Noise,NYPD,9628,9628
+2026-07,Brooklyn,Street Noise,NYPD,5189,5189
+2026-07,Brooklyn,Blocked Driveway,NYPD,4893,4893
+2026-07,Brooklyn,Water System,DEP,4406,4406
+2026-07,Brooklyn,Unsanitary Condition,HPD,4051,4051
+2026-07,Brooklyn,Street Condition,DOT,2847,2847
+2026-07,Brooklyn,Dirty Condition,DSNY,2304,2304
+2026-07,Brooklyn,Abandoned Vehicle,NYPD,2300,2300
+2026-07,Brooklyn,Plumbing,HPD,2017,2017
+2026-07,Brooklyn,Paint / Plaster,HPD,1730,1730
+2026-07,Brooklyn,Noise (DEP),DEP,1365,1365
+2026-07,Brooklyn,Commercial Noise,NYPD,1321,1321
+2026-07,Brooklyn,Heat / Hot Water,HPD,1316,1316
+2026-07,Brooklyn,Vehicle Noise,NYPD,800,800
+2026-07,Citywide,Illegal Parking,NYPD,49082,49082
+2026-07,Citywide,Residential Noise,NYPD,29971,29971
+2026-07,Citywide,Street Noise,NYPD,25405,25405
+2026-07,Citywide,Water System,DEP,18172,18172
+2026-07,Citywide,Blocked Driveway,NYPD,14686,14686
+2026-07,Citywide,Unsanitary Condition,HPD,13187,13187
+2026-07,Citywide,Street Condition,DOT,10145,10145
+2026-07,Citywide,Plumbing,HPD,7980,7980
+2026-07,Citywide,Abandoned Vehicle,NYPD,6962,6962
+2026-07,Citywide,Dirty Condition,DSNY,6810,6810
+2026-07,Citywide,Paint / Plaster,HPD,5633,5633
+2026-07,Citywide,Vehicle Noise,NYPD,5088,5088
+2026-07,Citywide,Commercial Noise,NYPD,4363,4363
+2026-07,Citywide,Heat / Hot Water,HPD,4331,4331
+2026-07,Citywide,Noise (DEP),DEP,4203,4203
+2026-07,Manhattan,Street Noise,NYPD,6229,6229
+2026-07,Manhattan,Illegal Parking,NYPD,5909,5909
+2026-07,Manhattan,Residential Noise,NYPD,4221,4221
+2026-07,Manhattan,Water System,DEP,3031,3031
+2026-07,Manhattan,Unsanitary Condition,HPD,2837,2837
+2026-07,Manhattan,Noise (DEP),DEP,1418,1418
+2026-07,Manhattan,Plumbing,HPD,1367,1367
+2026-07,Manhattan,Street Condition,DOT,1358,1358
+2026-07,Manhattan,Commercial Noise,NYPD,1286,1286
+2026-07,Manhattan,Paint / Plaster,HPD,1222,1222
+2026-07,Manhattan,Dirty Condition,DSNY,1213,1213
+2026-07,Manhattan,Heat / Hot Water,HPD,1089,1089
+2026-07,Manhattan,Vehicle Noise,NYPD,858,858
+2026-07,Manhattan,Blocked Driveway,NYPD,377,377
+2026-07,Manhattan,Abandoned Vehicle,NYPD,216,216
+2026-07,Queens,Illegal Parking,NYPD,16183,16183
+2026-07,Queens,Residential Noise,NYPD,7205,7205
+2026-07,Queens,Blocked Driveway,NYPD,6450,6450
+2026-07,Queens,Street Condition,DOT,4454,4454
+2026-07,Queens,Abandoned Vehicle,NYPD,3025,3025
+2026-07,Queens,Street Noise,NYPD,2987,2987
+2026-07,Queens,Water System,DEP,2778,2778
+2026-07,Queens,Unsanitary Condition,HPD,2016,2016
+2026-07,Queens,Vehicle Noise,NYPD,1984,1984
+2026-07,Queens,Dirty Condition,DSNY,1729,1729
+2026-07,Queens,Commercial Noise,NYPD,878,878
+2026-07,Queens,Plumbing,HPD,874,874
+2026-07,Queens,Noise (DEP),DEP,792,792
+2026-07,Queens,Paint / Plaster,HPD,639,639
+2026-07,Queens,Heat / Hot Water,HPD,443,443
+2026-07,Staten Island,Illegal Parking,NYPD,1369,1369
+2026-07,Staten Island,Residential Noise,NYPD,1073,1073
+2026-07,Staten Island,Street Condition,DOT,624,624
+2026-07,Staten Island,Abandoned Vehicle,NYPD,553,553
+2026-07,Staten Island,Water System,DEP,466,466
+2026-07,Staten Island,Blocked Driveway,NYPD,455,455
+2026-07,Staten Island,Street Noise,NYPD,426,426
+2026-07,Staten Island,Dirty Condition,DSNY,348,348
+2026-07,Staten Island,Unsanitary Condition,HPD,233,233
+2026-07,Staten Island,Noise (DEP),DEP,173,173
+2026-07,Staten Island,Commercial Noise,NYPD,97,97
+2026-07,Staten Island,Plumbing,HPD,96,96
+2026-07,Staten Island,Vehicle Noise,NYPD,72,72
+2026-07,Staten Island,Paint / Plaster,HPD,64,64
+2026-07,Staten Island,Heat / Hot Water,HPD,60,60
+2026-08,Bronx,Street Noise,NYPD,8415,8415
+2026-08,Bronx,Illegal Parking,NYPD,7732,7732
+2026-08,Bronx,Residential Noise,NYPD,7519,7519
+2026-08,Bronx,Unsanitary Condition,HPD,4395,4395
+2026-08,Bronx,Blocked Driveway,NYPD,2456,2456
+2026-08,Bronx,Paint / Plaster,HPD,2282,2282
+2026-08,Bronx,Plumbing,HPD,2273,2273
+2026-08,Bronx,Water System,DEP,2273,2273
+2026-08,Bronx,Vehicle Noise,NYPD,1328,1328
+2026-08,Bronx,Dirty Condition,DSNY,1194,1194
+2026-08,Bronx,Heat / Hot Water,HPD,1056,1056
+2026-08,Bronx,Abandoned Vehicle,NYPD,900,900
+2026-08,Bronx,Street Condition,DOT,860,860
+2026-08,Bronx,Commercial Noise,NYPD,734,734
+2026-08,Bronx,Noise (DEP),DEP,474,474
+2026-08,Brooklyn,Illegal Parking,NYPD,19509,19509
+2026-08,Brooklyn,Residential Noise,NYPD,10205,10205
+2026-08,Brooklyn,Street Noise,NYPD,5703,5703
+2026-08,Brooklyn,Blocked Driveway,NYPD,5088,5088
+2026-08,Brooklyn,Unsanitary Condition,HPD,4595,4595
+2026-08,Brooklyn,Street Condition,DOT,3005,3005
+2026-08,Brooklyn,Water System,DEP,2608,2608
+2026-08,Brooklyn,Dirty Condition,DSNY,2449,2449
+2026-08,Brooklyn,Abandoned Vehicle,NYPD,2145,2145
+2026-08,Brooklyn,Paint / Plaster,HPD,2007,2007
+2026-08,Brooklyn,Plumbing,HPD,1972,1972
+2026-08,Brooklyn,Commercial Noise,NYPD,1696,1696
+2026-08,Brooklyn,Noise (DEP),DEP,1599,1599
+2026-08,Brooklyn,Heat / Hot Water,HPD,1205,1205
+2026-08,Brooklyn,Vehicle Noise,NYPD,858,858
+2026-08,Citywide,Illegal Parking,NYPD,51216,51216
+2026-08,Citywide,Residential Noise,NYPD,30622,30622
+2026-08,Citywide,Street Noise,NYPD,23644,23644
+2026-08,Citywide,Unsanitary Condition,HPD,14680,14680
+2026-08,Citywide,Blocked Driveway,NYPD,14636,14636
+2026-08,Citywide,Street Condition,DOT,9552,9552
+2026-08,Citywide,Water System,DEP,8925,8925
+2026-08,Citywide,Dirty Condition,DSNY,7153,7153
+2026-08,Citywide,Abandoned Vehicle,NYPD,6815,6815
+2026-08,Citywide,Plumbing,HPD,6701,6701
+2026-08,Citywide,Paint / Plaster,HPD,6629,6629
+2026-08,Citywide,Vehicle Noise,NYPD,5030,5030
+2026-08,Citywide,Commercial Noise,NYPD,4955,4955
+2026-08,Citywide,Noise (DEP),DEP,4581,4581
+2026-08,Citywide,Heat / Hot Water,HPD,3682,3682
+2026-08,Manhattan,Illegal Parking,NYPD,6118,6118
+2026-08,Manhattan,Street Noise,NYPD,5909,5909
+2026-08,Manhattan,Residential Noise,NYPD,4168,4168
+2026-08,Manhattan,Unsanitary Condition,HPD,3151,3151
+2026-08,Manhattan,Water System,DEP,1941,1941
+2026-08,Manhattan,Noise (DEP),DEP,1554,1554
+2026-08,Manhattan,Plumbing,HPD,1483,1483
+2026-08,Manhattan,Paint / Plaster,HPD,1455,1455
+2026-08,Manhattan,Street Condition,DOT,1455,1455
+2026-08,Manhattan,Commercial Noise,NYPD,1427,1427
+2026-08,Manhattan,Dirty Condition,DSNY,1302,1302
+2026-08,Manhattan,Heat / Hot Water,HPD,991,991
+2026-08,Manhattan,Vehicle Noise,NYPD,988,988
+2026-08,Manhattan,Blocked Driveway,NYPD,366,366
+2026-08,Manhattan,Abandoned Vehicle,NYPD,227,227
+2026-08,Queens,Illegal Parking,NYPD,16460,16460
+2026-08,Queens,Residential Noise,NYPD,7504,7504
+2026-08,Queens,Blocked Driveway,NYPD,6321,6321
+2026-08,Queens,Street Condition,DOT,3638,3638
+2026-08,Queens,Street Noise,NYPD,3283,3283
+2026-08,Queens,Abandoned Vehicle,NYPD,3012,3012
+2026-08,Queens,Unsanitary Condition,HPD,2214,2214
+2026-08,Queens,Dirty Condition,DSNY,1825,1825
+2026-08,Queens,Vehicle Noise,NYPD,1783,1783
+2026-08,Queens,Water System,DEP,1659,1659
+2026-08,Queens,Commercial Noise,NYPD,997,997
+2026-08,Queens,Plumbing,HPD,842,842
+2026-08,Queens,Paint / Plaster,HPD,773,773
+2026-08,Queens,Noise (DEP),DEP,759,759
+2026-08,Queens,Heat / Hot Water,HPD,387,387
+2026-08,Staten Island,Illegal Parking,NYPD,1395,1395
+2026-08,Staten Island,Residential Noise,NYPD,1226,1226
+2026-08,Staten Island,Street Condition,DOT,581,581
+2026-08,Staten Island,Abandoned Vehicle,NYPD,531,531
+2026-08,Staten Island,Water System,DEP,442,442
+2026-08,Staten Island,Blocked Driveway,NYPD,404,404
+2026-08,Staten Island,Dirty Condition,DSNY,383,383
+2026-08,Staten Island,Street Noise,NYPD,333,333
+2026-08,Staten Island,Unsanitary Condition,HPD,325,325
+2026-08,Staten Island,Noise (DEP),DEP,195,195
+2026-08,Staten Island,Plumbing,HPD,131,131
+2026-08,Staten Island,Paint / Plaster,HPD,112,112
+2026-08,Staten Island,Commercial Noise,NYPD,100,100
+2026-08,Staten Island,Vehicle Noise,NYPD,73,73
+2026-08,Staten Island,Heat / Hot Water,HPD,43,43
+2026-09,Bronx,Illegal Parking,NYPD,8173,8173
+2026-09,Bronx,Residential Noise,NYPD,7705,7705
+2026-09,Bronx,Street Noise,NYPD,5418,5418
+2026-09,Bronx,Unsanitary Condition,HPD,4423,4423
+2026-09,Bronx,Blocked Driveway,NYPD,2622,2622
+2026-09,Bronx,Paint / Plaster,HPD,2288,2288
+2026-09,Bronx,Plumbing,HPD,2202,2202
+2026-09,Bronx,Heat / Hot Water,HPD,1346,1346
+2026-09,Bronx,Dirty Condition,DSNY,1121,1121
+2026-09,Bronx,Water System,DEP,943,943
+2026-09,Bronx,Street Condition,DOT,888,888
+2026-09,Bronx,Vehicle Noise,NYPD,853,853
+2026-09,Bronx,Abandoned Vehicle,NYPD,793,793
+2026-09,Bronx,Commercial Noise,NYPD,652,652
+2026-09,Bronx,Noise (DEP),DEP,543,543
+2026-09,Brooklyn,Illegal Parking,NYPD,20788,20788
+2026-09,Brooklyn,Residential Noise,NYPD,10614,10614
+2026-09,Brooklyn,Blocked Driveway,NYPD,6225,6225
+2026-09,Brooklyn,Street Noise,NYPD,5272,5272
+2026-09,Brooklyn,Unsanitary Condition,HPD,4398,4398
+2026-09,Brooklyn,Dirty Condition,DSNY,2520,2520
+2026-09,Brooklyn,Street Condition,DOT,2437,2437
+2026-09,Brooklyn,Abandoned Vehicle,NYPD,2320,2320
+2026-09,Brooklyn,Noise (DEP),DEP,2076,2076
+2026-09,Brooklyn,Commercial Noise,NYPD,2048,2048
+2026-09,Brooklyn,Plumbing,HPD,2000,2000
+2026-09,Brooklyn,Paint / Plaster,HPD,1950,1950
+2026-09,Brooklyn,Water System,DEP,1782,1782
+2026-09,Brooklyn,Heat / Hot Water,HPD,1536,1536
+2026-09,Brooklyn,Vehicle Noise,NYPD,1000,1000
+2026-09,Citywide,Illegal Parking,NYPD,53276,53276
+2026-09,Citywide,Residential Noise,NYPD,31602,31602
+2026-09,Citywide,Street Noise,NYPD,19039,19039
+2026-09,Citywide,Blocked Driveway,NYPD,16331,16331
+2026-09,Citywide,Unsanitary Condition,HPD,14139,14139
+2026-09,Citywide,Street Condition,DOT,8027,8027
+2026-09,Citywide,Dirty Condition,DSNY,6962,6962
+2026-09,Citywide,Paint / Plaster,HPD,6582,6582
+2026-09,Citywide,Plumbing,HPD,6565,6565
+2026-09,Citywide,Abandoned Vehicle,NYPD,6476,6476
+2026-09,Citywide,Noise (DEP),DEP,5915,5915
+2026-09,Citywide,Commercial Noise,NYPD,5874,5874
+2026-09,Citywide,Vehicle Noise,NYPD,5414,5414
+2026-09,Citywide,Water System,DEP,5381,5381
+2026-09,Citywide,Heat / Hot Water,HPD,4862,4862
+2026-09,Manhattan,Illegal Parking,NYPD,6843,6843
+2026-09,Manhattan,Street Noise,NYPD,5514,5514
+2026-09,Manhattan,Residential Noise,NYPD,5264,5264
+2026-09,Manhattan,Unsanitary Condition,HPD,3055,3055
+2026-09,Manhattan,Noise (DEP),DEP,2199,2199
+2026-09,Manhattan,Commercial Noise,NYPD,1832,1832
+2026-09,Manhattan,Paint / Plaster,HPD,1503,1503
+2026-09,Manhattan,Plumbing,HPD,1492,1492
+2026-09,Manhattan,Heat / Hot Water,HPD,1353,1353
+2026-09,Manhattan,Dirty Condition,DSNY,1340,1340
+2026-09,Manhattan,Street Condition,DOT,1257,1257
+2026-09,Manhattan,Water System,DEP,940,940
+2026-09,Manhattan,Vehicle Noise,NYPD,903,903
+2026-09,Manhattan,Blocked Driveway,NYPD,442,442
+2026-09,Manhattan,Abandoned Vehicle,NYPD,238,238
+2026-09,Queens,Illegal Parking,NYPD,15995,15995
+2026-09,Queens,Residential Noise,NYPD,7038,7038
+2026-09,Queens,Blocked Driveway,NYPD,6584,6584
+2026-09,Queens,Street Condition,DOT,2936,2936
+2026-09,Queens,Abandoned Vehicle,NYPD,2650,2650
+2026-09,Queens,Street Noise,NYPD,2608,2608
+2026-09,Queens,Vehicle Noise,NYPD,2562,2562
+2026-09,Queens,Unsanitary Condition,HPD,1977,1977
+2026-09,Queens,Dirty Condition,DSNY,1595,1595
+2026-09,Queens,Water System,DEP,1345,1345
+2026-09,Queens,Commercial Noise,NYPD,1231,1231
+2026-09,Queens,Noise (DEP),DEP,921,921
+2026-09,Queens,Plumbing,HPD,778,778
+2026-09,Queens,Paint / Plaster,HPD,721,721
+2026-09,Queens,Heat / Hot Water,HPD,560,560
+2026-09,Staten Island,Illegal Parking,NYPD,1473,1473
+2026-09,Staten Island,Residential Noise,NYPD,981,981
+2026-09,Staten Island,Street Condition,DOT,498,498
+2026-09,Staten Island,Abandoned Vehicle,NYPD,474,474
+2026-09,Staten Island,Blocked Driveway,NYPD,458,458
+2026-09,Staten Island,Dirty Condition,DSNY,386,386
+2026-09,Staten Island,Water System,DEP,371,371
+2026-09,Staten Island,Unsanitary Condition,HPD,286,286
+2026-09,Staten Island,Street Noise,NYPD,227,227
+2026-09,Staten Island,Noise (DEP),DEP,176,176
+2026-09,Staten Island,Paint / Plaster,HPD,120,120
+2026-09,Staten Island,Commercial Noise,NYPD,111,111
+2026-09,Staten Island,Vehicle Noise,NYPD,96,96
+2026-09,Staten Island,Plumbing,HPD,93,93
+2026-09,Staten Island,Heat / Hot Water,HPD,67,67
+2026-10,Bronx,Illegal Parking,NYPD,8766,8766
+2026-10,Bronx,Residential Noise,NYPD,8460,8460
+2026-10,Bronx,Heat / Hot Water,HPD,7680,7680
+2026-10,Bronx,Unsanitary Condition,HPD,4540,4540
+2026-10,Bronx,Street Noise,NYPD,3501,3501
+2026-10,Bronx,Blocked Driveway,NYPD,2723,2723
+2026-10,Bronx,Plumbing,HPD,2452,2452
+2026-10,Bronx,Paint / Plaster,HPD,2418,2418
+2026-10,Bronx,Dirty Condition,DSNY,950,950
+2026-10,Bronx,Water System,DEP,919,919
+2026-10,Bronx,Abandoned Vehicle,NYPD,864,864
+2026-10,Bronx,Commercial Noise,NYPD,705,705
+2026-10,Bronx,Street Condition,DOT,696,696
+2026-10,Bronx,Vehicle Noise,NYPD,664,664
+2026-10,Bronx,Noise (DEP),DEP,624,624
+2026-10,Brooklyn,Illegal Parking,NYPD,24278,24278
+2026-10,Brooklyn,Residential Noise,NYPD,11861,11861
+2026-10,Brooklyn,Heat / Hot Water,HPD,7827,7827
+2026-10,Brooklyn,Blocked Driveway,NYPD,6505,6505
+2026-10,Brooklyn,Street Noise,NYPD,4539,4539
+2026-10,Brooklyn,Unsanitary Condition,HPD,4295,4295
+2026-10,Brooklyn,Noise (DEP),DEP,2363,2363
+2026-10,Brooklyn,Commercial Noise,NYPD,2285,2285
+2026-10,Brooklyn,Abandoned Vehicle,NYPD,2181,2181
+2026-10,Brooklyn,Dirty Condition,DSNY,2177,2177
+2026-10,Brooklyn,Street Condition,DOT,2160,2160
+2026-10,Brooklyn,Plumbing,HPD,2023,2023
+2026-10,Brooklyn,Paint / Plaster,HPD,1957,1957
+2026-10,Brooklyn,Water System,DEP,1864,1864
+2026-10,Brooklyn,Vehicle Noise,NYPD,971,971
+2026-10,Citywide,Illegal Parking,NYPD,59708,59708
+2026-10,Citywide,Residential Noise,NYPD,35425,35425
+2026-10,Citywide,Heat / Hot Water,HPD,26454,26454
+2026-10,Citywide,Blocked Driveway,NYPD,17440,17440
+2026-10,Citywide,Street Noise,NYPD,16813,16813
+2026-10,Citywide,Unsanitary Condition,HPD,14014,14014
+2026-10,Citywide,Street Condition,DOT,7506,7506
+2026-10,Citywide,Noise (DEP),DEP,7215,7215
+2026-10,Citywide,Plumbing,HPD,6981,6981
+2026-10,Citywide,Commercial Noise,NYPD,6763,6763
+2026-10,Citywide,Abandoned Vehicle,NYPD,6453,6453
+2026-10,Citywide,Paint / Plaster,HPD,6453,6453
+2026-10,Citywide,Dirty Condition,DSNY,6087,6087
+2026-10,Citywide,Water System,DEP,5219,5219
+2026-10,Citywide,Vehicle Noise,NYPD,4955,4955
+2026-10,Manhattan,Illegal Parking,NYPD,7444,7444
+2026-10,Manhattan,Residential Noise,NYPD,7101,7101
+2026-10,Manhattan,Heat / Hot Water,HPD,7073,7073
+2026-10,Manhattan,Street Noise,NYPD,5785,5785
+2026-10,Manhattan,Unsanitary Condition,HPD,2978,2978
+2026-10,Manhattan,Noise (DEP),DEP,2798,2798
+2026-10,Manhattan,Commercial Noise,NYPD,2282,2282
+2026-10,Manhattan,Plumbing,HPD,1540,1540
+2026-10,Manhattan,Street Condition,DOT,1467,1467
+2026-10,Manhattan,Dirty Condition,DSNY,1266,1266
+2026-10,Manhattan,Paint / Plaster,HPD,1253,1253
+2026-10,Manhattan,Vehicle Noise,NYPD,1147,1147
+2026-10,Manhattan,Water System,DEP,687,687
+2026-10,Manhattan,Blocked Driveway,NYPD,510,510
+2026-10,Manhattan,Abandoned Vehicle,NYPD,234,234
+2026-10,Queens,Illegal Parking,NYPD,17538,17538
+2026-10,Queens,Blocked Driveway,NYPD,7187,7187
+2026-10,Queens,Residential Noise,NYPD,6793,6793
+2026-10,Queens,Heat / Hot Water,HPD,3622,3622
+2026-10,Queens,Street Noise,NYPD,2787,2787
+2026-10,Queens,Street Condition,DOT,2623,2623
+2026-10,Queens,Abandoned Vehicle,NYPD,2574,2574
+2026-10,Queens,Vehicle Noise,NYPD,2046,2046
+2026-10,Queens,Unsanitary Condition,HPD,1932,1932
+2026-10,Queens,Commercial Noise,NYPD,1378,1378
+2026-10,Queens,Dirty Condition,DSNY,1361,1361
+2026-10,Queens,Noise (DEP),DEP,1213,1213
+2026-10,Queens,Water System,DEP,1181,1181
+2026-10,Queens,Plumbing,HPD,855,855
+2026-10,Queens,Paint / Plaster,HPD,728,728
+2026-10,Staten Island,Illegal Parking,NYPD,1681,1681
+2026-10,Staten Island,Residential Noise,NYPD,1210,1210
+2026-10,Staten Island,Abandoned Vehicle,NYPD,600,600
+2026-10,Staten Island,Water System,DEP,568,568
+2026-10,Staten Island,Street Condition,DOT,554,554
+2026-10,Staten Island,Blocked Driveway,NYPD,515,515
+2026-10,Staten Island,Dirty Condition,DSNY,331,331
+2026-10,Staten Island,Unsanitary Condition,HPD,269,269
+2026-10,Staten Island,Heat / Hot Water,HPD,252,252
+2026-10,Staten Island,Noise (DEP),DEP,217,217
+2026-10,Staten Island,Street Noise,NYPD,200,200
+2026-10,Staten Island,Vehicle Noise,NYPD,127,127
+2026-10,Staten Island,Commercial Noise,NYPD,112,112
+2026-10,Staten Island,Plumbing,HPD,111,111
+2026-10,Staten Island,Paint / Plaster,HPD,97,97

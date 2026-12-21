@@ -23,6 +23,7 @@
 | `prep/build_dataset.py` | Merges renamed categories, reshapes to tidy rows, builds the adjusted series |
 | `altair/static_charts.ipynb` | The static Altair charts: bump chart, "who's #1" heatmap, annotated volumes |
 | `observable/race.js` | The D3 animation (bar chart race + linked borough map) |
+| `observable/notebook/` | The Observable notebook file (`nyc-311-race.html`) and its two data files |
 | `observable/index.html` | The animation exported as one self-contained HTML file |
 | `observable/race_animation.mp4` | A screen recording of the full animation |
 | `REPORT.pdf`, `REPORT.md` | The project report (PDF and Markdown) |

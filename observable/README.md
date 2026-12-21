@@ -1,10 +1,18 @@
 # Observable notebook
 
 - **`index.html`**: the finished animation, exported as one self-contained HTML file (D3, data and map are inlined). Open it in any browser; no server needed.
+- **`notebook/`**: the Observable notebook as a file you can upload or open in Observable: `nyc-311-race.html` (Observable Notebooks 2.0 format) plus its two data files.
 - **`race.js`**: the D3 code for the animation. The same `createRace()` function runs in the HTML export and in the Observable notebook.
 - **Published notebook:** _add the link after you publish on observablehq.com_
 
-## Notebook cells
+## Opening the notebook file
+
+`notebook/nyc-311-race.html` uses Observable's open notebook file format (one `<script>` element per cell). Keep the three files in `notebook/` together, because the notebook loads the CSV and GeoJSON by file name.
+
+- **Observable Desktop:** open `nyc-311-race.html`, then publish it to your workspace on observablehq.com.
+- **Preview as a web page:** `npx @observablehq/notebook-kit preview --root observable/notebook`
+
+## Notebook cells (to rebuild it by hand on observablehq.com)
 
 The published notebook has these cells, in order. Attach `data/complaints_monthly.csv` and `data/nyc_boroughs.geojson` as file attachments (paperclip icon in the right sidebar).
 
